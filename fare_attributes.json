@@ -1,0 +1,47 @@
+[
+  {
+    "fare_id": "F1",
+    "price": "220",
+    "currency_type": "JPY",
+    "payment_method": "1",
+    "transfers": "0",
+    "agency_id": "2000020261009",
+    "transfer_duration": ""
+  },
+  {
+    "fare_id": "F2",
+    "price": "260",
+    "currency_type": "JPY",
+    "payment_method": "1",
+    "transfers": "0",
+    "agency_id": "2000020261009",
+    "transfer_duration": ""
+  },
+  {
+    "fare_id": "F3",
+    "price": "290",
+    "currency_type": "JPY",
+    "payment_method": "1",
+    "transfers": "0",
+    "agency_id": "2000020261009",
+    "transfer_duration": ""
+  },
+  {
+    "fare_id": "F4",
+    "price": "330",
+    "currency_type": "JPY",
+    "payment_method": "1",
+    "transfers": "0",
+    "agency_id": "2000020261009",
+    "transfer_duration": ""
+  },
+  {
+    "fare_id": "F5",
+    "price": "360",
+    "currency_type": "JPY",
+    "payment_method": "1",
+    "transfers": "0",
+    "agency_id": "2000020261009",
+    "transfer_duration": ""
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "agency": "json_export\\agency.json",
+  "calendar": "json_export\\calendar.json",
+  "calendar_dates": "json_export\\calendar_dates.json",
+  "fare_attributes": "json_export\\fare_attributes.json",
+  "fare_rules": "json_export\\fare_rules.json",
+  "feed_info": "json_export\\feed_info.json",
+  "levels": "json_export\\levels.json",
+  "office_jp": "json_export\\office_jp.json",
+  "pattern_jp": "json_export\\pattern_jp.json",
+  "routes": "json_export\\routes.json",
+  "shapes": "json_export\\shapes.json",
+  "stop_times": "json_export\\stop_times.json",
+  "stops": "json_export\\stops.json",
+  "transfers": "json_export\\transfers.json",
+  "translations": "json_export\\translations.json",
+  "trips": "json_export\\trips.json"
+}

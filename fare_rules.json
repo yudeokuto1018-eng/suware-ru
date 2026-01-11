@@ -1,0 +1,5942 @@
+[
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0211",
+    "destination_id": "0212"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0212",
+    "destination_id": "0211"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0211",
+    "destination_id": "0213"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0213",
+    "destination_id": "0211"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0211",
+    "destination_id": "0214"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0214",
+    "destination_id": "0211"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0211",
+    "destination_id": "0215"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0215",
+    "destination_id": "0211"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0211",
+    "destination_id": "0216"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0216",
+    "destination_id": "0211"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0211",
+    "destination_id": "0217"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0217",
+    "destination_id": "0211"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0211",
+    "destination_id": "0218"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0218",
+    "destination_id": "0211"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0211",
+    "destination_id": "0219"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0219",
+    "destination_id": "0211"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0211",
+    "destination_id": "0220"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0220",
+    "destination_id": "0211"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0211",
+    "destination_id": "0221"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0221",
+    "destination_id": "0211"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0211",
+    "destination_id": "0222"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0222",
+    "destination_id": "0211"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0211",
+    "destination_id": "0223"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0223",
+    "destination_id": "0211"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0211",
+    "destination_id": "0224"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0224",
+    "destination_id": "0211"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0211",
+    "destination_id": "0225"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0225",
+    "destination_id": "0211"
+  },
+  {
+    "fare_id": "F5",
+    "route_id": "",
+    "origin_id": "0211",
+    "destination_id": "0123"
+  },
+  {
+    "fare_id": "F5",
+    "route_id": "",
+    "origin_id": "0123",
+    "destination_id": "0211"
+  },
+  {
+    "fare_id": "F5",
+    "route_id": "",
+    "origin_id": "0211",
+    "destination_id": "0124"
+  },
+  {
+    "fare_id": "F5",
+    "route_id": "",
+    "origin_id": "0124",
+    "destination_id": "0211"
+  },
+  {
+    "fare_id": "F5",
+    "route_id": "",
+    "origin_id": "0211",
+    "destination_id": "0125"
+  },
+  {
+    "fare_id": "F5",
+    "route_id": "",
+    "origin_id": "0125",
+    "destination_id": "0211"
+  },
+  {
+    "fare_id": "F5",
+    "route_id": "",
+    "origin_id": "0211",
+    "destination_id": "0126"
+  },
+  {
+    "fare_id": "F5",
+    "route_id": "",
+    "origin_id": "0126",
+    "destination_id": "0211"
+  },
+  {
+    "fare_id": "F5",
+    "route_id": "",
+    "origin_id": "0211",
+    "destination_id": "0127"
+  },
+  {
+    "fare_id": "F5",
+    "route_id": "",
+    "origin_id": "0127",
+    "destination_id": "0211"
+  },
+  {
+    "fare_id": "F5",
+    "route_id": "",
+    "origin_id": "0211",
+    "destination_id": "0128"
+  },
+  {
+    "fare_id": "F5",
+    "route_id": "",
+    "origin_id": "0128",
+    "destination_id": "0211"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0211",
+    "destination_id": "0129"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0129",
+    "destination_id": "0211"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0211",
+    "destination_id": "0130"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0130",
+    "destination_id": "0211"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0211",
+    "destination_id": "0131"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0131",
+    "destination_id": "0211"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0211",
+    "destination_id": "0132"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0132",
+    "destination_id": "0211"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0211",
+    "destination_id": "0133"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0133",
+    "destination_id": "0211"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0211",
+    "destination_id": "0134"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0134",
+    "destination_id": "0211"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0211",
+    "destination_id": "0135"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0135",
+    "destination_id": "0211"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0211",
+    "destination_id": "0136"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0136",
+    "destination_id": "0211"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0211",
+    "destination_id": "0137"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0137",
+    "destination_id": "0211"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0211",
+    "destination_id": "0138"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0138",
+    "destination_id": "0211"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0211",
+    "destination_id": "0139"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0139",
+    "destination_id": "0211"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0212",
+    "destination_id": "0213"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0213",
+    "destination_id": "0212"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0212",
+    "destination_id": "0214"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0214",
+    "destination_id": "0212"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0212",
+    "destination_id": "0215"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0215",
+    "destination_id": "0212"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0212",
+    "destination_id": "0216"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0216",
+    "destination_id": "0212"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0212",
+    "destination_id": "0217"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0217",
+    "destination_id": "0212"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0212",
+    "destination_id": "0218"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0218",
+    "destination_id": "0212"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0212",
+    "destination_id": "0219"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0219",
+    "destination_id": "0212"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0212",
+    "destination_id": "0220"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0220",
+    "destination_id": "0212"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0212",
+    "destination_id": "0221"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0221",
+    "destination_id": "0212"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0212",
+    "destination_id": "0222"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0222",
+    "destination_id": "0212"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0212",
+    "destination_id": "0223"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0223",
+    "destination_id": "0212"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0212",
+    "destination_id": "0224"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0224",
+    "destination_id": "0212"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0212",
+    "destination_id": "0225"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0225",
+    "destination_id": "0212"
+  },
+  {
+    "fare_id": "F5",
+    "route_id": "",
+    "origin_id": "0212",
+    "destination_id": "0123"
+  },
+  {
+    "fare_id": "F5",
+    "route_id": "",
+    "origin_id": "0123",
+    "destination_id": "0212"
+  },
+  {
+    "fare_id": "F5",
+    "route_id": "",
+    "origin_id": "0212",
+    "destination_id": "0124"
+  },
+  {
+    "fare_id": "F5",
+    "route_id": "",
+    "origin_id": "0124",
+    "destination_id": "0212"
+  },
+  {
+    "fare_id": "F5",
+    "route_id": "",
+    "origin_id": "0212",
+    "destination_id": "0125"
+  },
+  {
+    "fare_id": "F5",
+    "route_id": "",
+    "origin_id": "0125",
+    "destination_id": "0212"
+  },
+  {
+    "fare_id": "F5",
+    "route_id": "",
+    "origin_id": "0212",
+    "destination_id": "0126"
+  },
+  {
+    "fare_id": "F5",
+    "route_id": "",
+    "origin_id": "0126",
+    "destination_id": "0212"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0212",
+    "destination_id": "0127"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0127",
+    "destination_id": "0212"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0212",
+    "destination_id": "0128"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0128",
+    "destination_id": "0212"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0212",
+    "destination_id": "0129"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0129",
+    "destination_id": "0212"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0212",
+    "destination_id": "0130"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0130",
+    "destination_id": "0212"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0212",
+    "destination_id": "0131"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0131",
+    "destination_id": "0212"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0212",
+    "destination_id": "0132"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0132",
+    "destination_id": "0212"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0212",
+    "destination_id": "0133"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0133",
+    "destination_id": "0212"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0212",
+    "destination_id": "0134"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0134",
+    "destination_id": "0212"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0212",
+    "destination_id": "0135"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0135",
+    "destination_id": "0212"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0212",
+    "destination_id": "0136"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0136",
+    "destination_id": "0212"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0212",
+    "destination_id": "0137"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0137",
+    "destination_id": "0212"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0212",
+    "destination_id": "0138"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0138",
+    "destination_id": "0212"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0212",
+    "destination_id": "0139"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0139",
+    "destination_id": "0212"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0213",
+    "destination_id": "0214"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0214",
+    "destination_id": "0213"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0213",
+    "destination_id": "0215"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0215",
+    "destination_id": "0213"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0213",
+    "destination_id": "0216"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0216",
+    "destination_id": "0213"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0213",
+    "destination_id": "0217"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0217",
+    "destination_id": "0213"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0213",
+    "destination_id": "0218"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0218",
+    "destination_id": "0213"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0213",
+    "destination_id": "0219"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0219",
+    "destination_id": "0213"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0213",
+    "destination_id": "0220"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0220",
+    "destination_id": "0213"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0213",
+    "destination_id": "0221"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0221",
+    "destination_id": "0213"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0213",
+    "destination_id": "0222"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0222",
+    "destination_id": "0213"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0213",
+    "destination_id": "0223"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0223",
+    "destination_id": "0213"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0213",
+    "destination_id": "0224"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0224",
+    "destination_id": "0213"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0213",
+    "destination_id": "0225"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0225",
+    "destination_id": "0213"
+  },
+  {
+    "fare_id": "F5",
+    "route_id": "",
+    "origin_id": "0213",
+    "destination_id": "0123"
+  },
+  {
+    "fare_id": "F5",
+    "route_id": "",
+    "origin_id": "0123",
+    "destination_id": "0213"
+  },
+  {
+    "fare_id": "F5",
+    "route_id": "",
+    "origin_id": "0213",
+    "destination_id": "0124"
+  },
+  {
+    "fare_id": "F5",
+    "route_id": "",
+    "origin_id": "0124",
+    "destination_id": "0213"
+  },
+  {
+    "fare_id": "F5",
+    "route_id": "",
+    "origin_id": "0213",
+    "destination_id": "0125"
+  },
+  {
+    "fare_id": "F5",
+    "route_id": "",
+    "origin_id": "0125",
+    "destination_id": "0213"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0213",
+    "destination_id": "0126"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0126",
+    "destination_id": "0213"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0213",
+    "destination_id": "0127"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0127",
+    "destination_id": "0213"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0213",
+    "destination_id": "0128"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0128",
+    "destination_id": "0213"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0213",
+    "destination_id": "0129"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0129",
+    "destination_id": "0213"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0213",
+    "destination_id": "0130"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0130",
+    "destination_id": "0213"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0213",
+    "destination_id": "0131"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0131",
+    "destination_id": "0213"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0213",
+    "destination_id": "0132"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0132",
+    "destination_id": "0213"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0213",
+    "destination_id": "0133"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0133",
+    "destination_id": "0213"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0213",
+    "destination_id": "0134"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0134",
+    "destination_id": "0213"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0213",
+    "destination_id": "0135"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0135",
+    "destination_id": "0213"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0213",
+    "destination_id": "0136"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0136",
+    "destination_id": "0213"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0213",
+    "destination_id": "0137"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0137",
+    "destination_id": "0213"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0213",
+    "destination_id": "0138"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0138",
+    "destination_id": "0213"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0213",
+    "destination_id": "0139"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0139",
+    "destination_id": "0213"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0214",
+    "destination_id": "0215"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0215",
+    "destination_id": "0214"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0214",
+    "destination_id": "0216"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0216",
+    "destination_id": "0214"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0214",
+    "destination_id": "0217"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0217",
+    "destination_id": "0214"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0214",
+    "destination_id": "0218"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0218",
+    "destination_id": "0214"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0214",
+    "destination_id": "0219"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0219",
+    "destination_id": "0214"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0214",
+    "destination_id": "0220"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0220",
+    "destination_id": "0214"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0214",
+    "destination_id": "0221"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0221",
+    "destination_id": "0214"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0214",
+    "destination_id": "0222"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0222",
+    "destination_id": "0214"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0214",
+    "destination_id": "0223"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0223",
+    "destination_id": "0214"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0214",
+    "destination_id": "0224"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0224",
+    "destination_id": "0214"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0214",
+    "destination_id": "0225"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0225",
+    "destination_id": "0214"
+  },
+  {
+    "fare_id": "F5",
+    "route_id": "",
+    "origin_id": "0214",
+    "destination_id": "0123"
+  },
+  {
+    "fare_id": "F5",
+    "route_id": "",
+    "origin_id": "0123",
+    "destination_id": "0214"
+  },
+  {
+    "fare_id": "F5",
+    "route_id": "",
+    "origin_id": "0214",
+    "destination_id": "0124"
+  },
+  {
+    "fare_id": "F5",
+    "route_id": "",
+    "origin_id": "0124",
+    "destination_id": "0214"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0214",
+    "destination_id": "0125"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0125",
+    "destination_id": "0214"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0214",
+    "destination_id": "0126"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0126",
+    "destination_id": "0214"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0214",
+    "destination_id": "0127"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0127",
+    "destination_id": "0214"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0214",
+    "destination_id": "0128"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0128",
+    "destination_id": "0214"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0214",
+    "destination_id": "0129"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0129",
+    "destination_id": "0214"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0214",
+    "destination_id": "0130"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0130",
+    "destination_id": "0214"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0214",
+    "destination_id": "0131"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0131",
+    "destination_id": "0214"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0214",
+    "destination_id": "0132"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0132",
+    "destination_id": "0214"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0214",
+    "destination_id": "0133"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0133",
+    "destination_id": "0214"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0214",
+    "destination_id": "0134"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0134",
+    "destination_id": "0214"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0214",
+    "destination_id": "0135"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0135",
+    "destination_id": "0214"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0214",
+    "destination_id": "0136"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0136",
+    "destination_id": "0214"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0214",
+    "destination_id": "0137"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0137",
+    "destination_id": "0214"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0214",
+    "destination_id": "0138"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0138",
+    "destination_id": "0214"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0214",
+    "destination_id": "0139"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0139",
+    "destination_id": "0214"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0215",
+    "destination_id": "0216"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0216",
+    "destination_id": "0215"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0215",
+    "destination_id": "0217"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0217",
+    "destination_id": "0215"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0215",
+    "destination_id": "0218"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0218",
+    "destination_id": "0215"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0215",
+    "destination_id": "0219"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0219",
+    "destination_id": "0215"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0215",
+    "destination_id": "0220"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0220",
+    "destination_id": "0215"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0215",
+    "destination_id": "0221"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0221",
+    "destination_id": "0215"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0215",
+    "destination_id": "0222"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0222",
+    "destination_id": "0215"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0215",
+    "destination_id": "0223"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0223",
+    "destination_id": "0215"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0215",
+    "destination_id": "0224"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0224",
+    "destination_id": "0215"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0215",
+    "destination_id": "0225"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0225",
+    "destination_id": "0215"
+  },
+  {
+    "fare_id": "F5",
+    "route_id": "",
+    "origin_id": "0215",
+    "destination_id": "0123"
+  },
+  {
+    "fare_id": "F5",
+    "route_id": "",
+    "origin_id": "0123",
+    "destination_id": "0215"
+  },
+  {
+    "fare_id": "F5",
+    "route_id": "",
+    "origin_id": "0215",
+    "destination_id": "0124"
+  },
+  {
+    "fare_id": "F5",
+    "route_id": "",
+    "origin_id": "0124",
+    "destination_id": "0215"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0215",
+    "destination_id": "0125"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0125",
+    "destination_id": "0215"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0215",
+    "destination_id": "0126"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0126",
+    "destination_id": "0215"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0215",
+    "destination_id": "0127"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0127",
+    "destination_id": "0215"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0215",
+    "destination_id": "0128"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0128",
+    "destination_id": "0215"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0215",
+    "destination_id": "0129"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0129",
+    "destination_id": "0215"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0215",
+    "destination_id": "0130"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0130",
+    "destination_id": "0215"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0215",
+    "destination_id": "0131"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0131",
+    "destination_id": "0215"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0215",
+    "destination_id": "0132"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0132",
+    "destination_id": "0215"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0215",
+    "destination_id": "0133"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0133",
+    "destination_id": "0215"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0215",
+    "destination_id": "0134"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0134",
+    "destination_id": "0215"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0215",
+    "destination_id": "0135"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0135",
+    "destination_id": "0215"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0215",
+    "destination_id": "0136"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0136",
+    "destination_id": "0215"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0215",
+    "destination_id": "0137"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0137",
+    "destination_id": "0215"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0215",
+    "destination_id": "0138"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0138",
+    "destination_id": "0215"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0215",
+    "destination_id": "0139"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0139",
+    "destination_id": "0215"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0216",
+    "destination_id": "0217"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0217",
+    "destination_id": "0216"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0216",
+    "destination_id": "0218"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0218",
+    "destination_id": "0216"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0216",
+    "destination_id": "0219"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0219",
+    "destination_id": "0216"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0216",
+    "destination_id": "0220"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0220",
+    "destination_id": "0216"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0216",
+    "destination_id": "0221"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0221",
+    "destination_id": "0216"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0216",
+    "destination_id": "0222"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0222",
+    "destination_id": "0216"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0216",
+    "destination_id": "0223"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0223",
+    "destination_id": "0216"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0216",
+    "destination_id": "0224"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0224",
+    "destination_id": "0216"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0216",
+    "destination_id": "0225"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0225",
+    "destination_id": "0216"
+  },
+  {
+    "fare_id": "F5",
+    "route_id": "",
+    "origin_id": "0216",
+    "destination_id": "0123"
+  },
+  {
+    "fare_id": "F5",
+    "route_id": "",
+    "origin_id": "0123",
+    "destination_id": "0216"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0216",
+    "destination_id": "0124"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0124",
+    "destination_id": "0216"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0216",
+    "destination_id": "0125"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0125",
+    "destination_id": "0216"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0216",
+    "destination_id": "0126"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0126",
+    "destination_id": "0216"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0216",
+    "destination_id": "0127"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0127",
+    "destination_id": "0216"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0216",
+    "destination_id": "0128"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0128",
+    "destination_id": "0216"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0216",
+    "destination_id": "0129"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0129",
+    "destination_id": "0216"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0216",
+    "destination_id": "0130"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0130",
+    "destination_id": "0216"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0216",
+    "destination_id": "0131"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0131",
+    "destination_id": "0216"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0216",
+    "destination_id": "0132"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0132",
+    "destination_id": "0216"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0216",
+    "destination_id": "0133"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0133",
+    "destination_id": "0216"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0216",
+    "destination_id": "0134"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0134",
+    "destination_id": "0216"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0216",
+    "destination_id": "0135"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0135",
+    "destination_id": "0216"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0216",
+    "destination_id": "0136"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0136",
+    "destination_id": "0216"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0216",
+    "destination_id": "0137"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0137",
+    "destination_id": "0216"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0216",
+    "destination_id": "0138"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0138",
+    "destination_id": "0216"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0216",
+    "destination_id": "0139"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0139",
+    "destination_id": "0216"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0217",
+    "destination_id": "0218"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0218",
+    "destination_id": "0217"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0217",
+    "destination_id": "0219"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0219",
+    "destination_id": "0217"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0217",
+    "destination_id": "0220"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0220",
+    "destination_id": "0217"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0217",
+    "destination_id": "0221"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0221",
+    "destination_id": "0217"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0217",
+    "destination_id": "0222"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0222",
+    "destination_id": "0217"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0217",
+    "destination_id": "0223"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0223",
+    "destination_id": "0217"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0217",
+    "destination_id": "0224"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0224",
+    "destination_id": "0217"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0217",
+    "destination_id": "0225"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0225",
+    "destination_id": "0217"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0217",
+    "destination_id": "0123"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0123",
+    "destination_id": "0217"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0217",
+    "destination_id": "0124"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0124",
+    "destination_id": "0217"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0217",
+    "destination_id": "0125"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0125",
+    "destination_id": "0217"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0217",
+    "destination_id": "0126"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0126",
+    "destination_id": "0217"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0217",
+    "destination_id": "0127"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0127",
+    "destination_id": "0217"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0217",
+    "destination_id": "0128"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0128",
+    "destination_id": "0217"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0217",
+    "destination_id": "0129"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0129",
+    "destination_id": "0217"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0217",
+    "destination_id": "0130"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0130",
+    "destination_id": "0217"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0217",
+    "destination_id": "0131"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0131",
+    "destination_id": "0217"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0217",
+    "destination_id": "0132"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0132",
+    "destination_id": "0217"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0217",
+    "destination_id": "0133"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0133",
+    "destination_id": "0217"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0217",
+    "destination_id": "0134"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0134",
+    "destination_id": "0217"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0217",
+    "destination_id": "0135"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0135",
+    "destination_id": "0217"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0217",
+    "destination_id": "0136"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0136",
+    "destination_id": "0217"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0217",
+    "destination_id": "0137"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0137",
+    "destination_id": "0217"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0217",
+    "destination_id": "0138"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0138",
+    "destination_id": "0217"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0217",
+    "destination_id": "0139"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0139",
+    "destination_id": "0217"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0218",
+    "destination_id": "0219"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0219",
+    "destination_id": "0218"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0218",
+    "destination_id": "0220"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0220",
+    "destination_id": "0218"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0218",
+    "destination_id": "0221"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0221",
+    "destination_id": "0218"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0218",
+    "destination_id": "0222"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0222",
+    "destination_id": "0218"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0218",
+    "destination_id": "0223"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0223",
+    "destination_id": "0218"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0218",
+    "destination_id": "0224"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0224",
+    "destination_id": "0218"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0218",
+    "destination_id": "0225"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0225",
+    "destination_id": "0218"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0218",
+    "destination_id": "0123"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0123",
+    "destination_id": "0218"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0218",
+    "destination_id": "0124"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0124",
+    "destination_id": "0218"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0218",
+    "destination_id": "0125"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0125",
+    "destination_id": "0218"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0218",
+    "destination_id": "0126"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0126",
+    "destination_id": "0218"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0218",
+    "destination_id": "0127"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0127",
+    "destination_id": "0218"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0218",
+    "destination_id": "0128"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0128",
+    "destination_id": "0218"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0218",
+    "destination_id": "0129"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0129",
+    "destination_id": "0218"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0218",
+    "destination_id": "0130"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0130",
+    "destination_id": "0218"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0218",
+    "destination_id": "0131"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0131",
+    "destination_id": "0218"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0218",
+    "destination_id": "0132"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0132",
+    "destination_id": "0218"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0218",
+    "destination_id": "0133"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0133",
+    "destination_id": "0218"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0218",
+    "destination_id": "0134"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0134",
+    "destination_id": "0218"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0218",
+    "destination_id": "0136"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0136",
+    "destination_id": "0218"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0218",
+    "destination_id": "0137"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0137",
+    "destination_id": "0218"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0218",
+    "destination_id": "0138"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0138",
+    "destination_id": "0218"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0218",
+    "destination_id": "0139"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0139",
+    "destination_id": "0218"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0219",
+    "destination_id": "0220"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0220",
+    "destination_id": "0219"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0219",
+    "destination_id": "0221"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0221",
+    "destination_id": "0219"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0219",
+    "destination_id": "0222"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0222",
+    "destination_id": "0219"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0219",
+    "destination_id": "0223"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0223",
+    "destination_id": "0219"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0219",
+    "destination_id": "0224"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0224",
+    "destination_id": "0219"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0219",
+    "destination_id": "0225"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0225",
+    "destination_id": "0219"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0219",
+    "destination_id": "0123"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0123",
+    "destination_id": "0219"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0219",
+    "destination_id": "0124"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0124",
+    "destination_id": "0219"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0219",
+    "destination_id": "0125"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0125",
+    "destination_id": "0219"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0219",
+    "destination_id": "0126"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0126",
+    "destination_id": "0219"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0219",
+    "destination_id": "0127"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0127",
+    "destination_id": "0219"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0219",
+    "destination_id": "0128"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0128",
+    "destination_id": "0219"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0219",
+    "destination_id": "0129"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0129",
+    "destination_id": "0219"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0219",
+    "destination_id": "0130"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0130",
+    "destination_id": "0219"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0219",
+    "destination_id": "0131"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0131",
+    "destination_id": "0219"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0219",
+    "destination_id": "0132"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0132",
+    "destination_id": "0219"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0219",
+    "destination_id": "0133"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0133",
+    "destination_id": "0219"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0219",
+    "destination_id": "0134"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0134",
+    "destination_id": "0219"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0219",
+    "destination_id": "0135"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0135",
+    "destination_id": "0219"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0219",
+    "destination_id": "0136"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0136",
+    "destination_id": "0219"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0219",
+    "destination_id": "0137"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0137",
+    "destination_id": "0219"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0219",
+    "destination_id": "0138"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0138",
+    "destination_id": "0219"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0219",
+    "destination_id": "0139"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0139",
+    "destination_id": "0219"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0220",
+    "destination_id": "0221"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0221",
+    "destination_id": "0220"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0220",
+    "destination_id": "0222"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0222",
+    "destination_id": "0220"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0220",
+    "destination_id": "0223"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0223",
+    "destination_id": "0220"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0220",
+    "destination_id": "0224"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0224",
+    "destination_id": "0220"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0220",
+    "destination_id": "0225"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0225",
+    "destination_id": "0220"
+  },
+  {
+    "fare_id": "F5",
+    "route_id": "",
+    "origin_id": "0220",
+    "destination_id": "0123"
+  },
+  {
+    "fare_id": "F5",
+    "route_id": "",
+    "origin_id": "0123",
+    "destination_id": "0220"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0220",
+    "destination_id": "0124"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0124",
+    "destination_id": "0220"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0220",
+    "destination_id": "0125"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0125",
+    "destination_id": "0220"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0220",
+    "destination_id": "0126"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0126",
+    "destination_id": "0220"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0220",
+    "destination_id": "0127"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0127",
+    "destination_id": "0220"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0220",
+    "destination_id": "0128"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0128",
+    "destination_id": "0220"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0220",
+    "destination_id": "0129"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0129",
+    "destination_id": "0220"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0220",
+    "destination_id": "0130"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0130",
+    "destination_id": "0220"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0220",
+    "destination_id": "0131"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0131",
+    "destination_id": "0220"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0220",
+    "destination_id": "0132"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0132",
+    "destination_id": "0220"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0220",
+    "destination_id": "0133"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0133",
+    "destination_id": "0220"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0220",
+    "destination_id": "0134"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0134",
+    "destination_id": "0220"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0220",
+    "destination_id": "0135"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0135",
+    "destination_id": "0220"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0220",
+    "destination_id": "0136"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0136",
+    "destination_id": "0220"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0220",
+    "destination_id": "0137"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0137",
+    "destination_id": "0220"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0220",
+    "destination_id": "0138"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0138",
+    "destination_id": "0220"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0220",
+    "destination_id": "0139"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0139",
+    "destination_id": "0220"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0221",
+    "destination_id": "0222"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0222",
+    "destination_id": "0221"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0221",
+    "destination_id": "0223"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0223",
+    "destination_id": "0221"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0221",
+    "destination_id": "0224"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0224",
+    "destination_id": "0221"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0221",
+    "destination_id": "0225"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0225",
+    "destination_id": "0221"
+  },
+  {
+    "fare_id": "F5",
+    "route_id": "",
+    "origin_id": "0221",
+    "destination_id": "0123"
+  },
+  {
+    "fare_id": "F5",
+    "route_id": "",
+    "origin_id": "0123",
+    "destination_id": "0221"
+  },
+  {
+    "fare_id": "F5",
+    "route_id": "",
+    "origin_id": "0221",
+    "destination_id": "0124"
+  },
+  {
+    "fare_id": "F5",
+    "route_id": "",
+    "origin_id": "0124",
+    "destination_id": "0221"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0221",
+    "destination_id": "0125"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0125",
+    "destination_id": "0221"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0221",
+    "destination_id": "0126"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0126",
+    "destination_id": "0221"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0221",
+    "destination_id": "0127"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0127",
+    "destination_id": "0221"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0221",
+    "destination_id": "0128"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0128",
+    "destination_id": "0221"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0221",
+    "destination_id": "0129"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0129",
+    "destination_id": "0221"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0221",
+    "destination_id": "0130"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0130",
+    "destination_id": "0221"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0221",
+    "destination_id": "0131"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0131",
+    "destination_id": "0221"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0221",
+    "destination_id": "0132"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0132",
+    "destination_id": "0221"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0221",
+    "destination_id": "0133"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0133",
+    "destination_id": "0221"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0221",
+    "destination_id": "0134"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0134",
+    "destination_id": "0221"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0221",
+    "destination_id": "0135"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0135",
+    "destination_id": "0221"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0221",
+    "destination_id": "0136"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0136",
+    "destination_id": "0221"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0221",
+    "destination_id": "0137"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0137",
+    "destination_id": "0221"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0221",
+    "destination_id": "0138"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0138",
+    "destination_id": "0221"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0221",
+    "destination_id": "0139"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0139",
+    "destination_id": "0221"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0222",
+    "destination_id": "0223"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0223",
+    "destination_id": "0222"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0222",
+    "destination_id": "0224"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0224",
+    "destination_id": "0222"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0222",
+    "destination_id": "0225"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0225",
+    "destination_id": "0222"
+  },
+  {
+    "fare_id": "F5",
+    "route_id": "",
+    "origin_id": "0222",
+    "destination_id": "0123"
+  },
+  {
+    "fare_id": "F5",
+    "route_id": "",
+    "origin_id": "0123",
+    "destination_id": "0222"
+  },
+  {
+    "fare_id": "F5",
+    "route_id": "",
+    "origin_id": "0222",
+    "destination_id": "0124"
+  },
+  {
+    "fare_id": "F5",
+    "route_id": "",
+    "origin_id": "0124",
+    "destination_id": "0222"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0222",
+    "destination_id": "0125"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0125",
+    "destination_id": "0222"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0222",
+    "destination_id": "0126"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0126",
+    "destination_id": "0222"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0222",
+    "destination_id": "0127"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0127",
+    "destination_id": "0222"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0222",
+    "destination_id": "0128"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0128",
+    "destination_id": "0222"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0222",
+    "destination_id": "0129"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0129",
+    "destination_id": "0222"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0222",
+    "destination_id": "0130"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0130",
+    "destination_id": "0222"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0222",
+    "destination_id": "0131"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0131",
+    "destination_id": "0222"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0222",
+    "destination_id": "0132"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0132",
+    "destination_id": "0222"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0222",
+    "destination_id": "0133"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0133",
+    "destination_id": "0222"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0222",
+    "destination_id": "0134"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0134",
+    "destination_id": "0222"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0222",
+    "destination_id": "0135"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0135",
+    "destination_id": "0222"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0222",
+    "destination_id": "0136"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0136",
+    "destination_id": "0222"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0222",
+    "destination_id": "0137"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0137",
+    "destination_id": "0222"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0222",
+    "destination_id": "0138"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0138",
+    "destination_id": "0222"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0222",
+    "destination_id": "0139"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0139",
+    "destination_id": "0222"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0223",
+    "destination_id": "0224"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0224",
+    "destination_id": "0223"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0223",
+    "destination_id": "0225"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0225",
+    "destination_id": "0223"
+  },
+  {
+    "fare_id": "F5",
+    "route_id": "",
+    "origin_id": "0223",
+    "destination_id": "0123"
+  },
+  {
+    "fare_id": "F5",
+    "route_id": "",
+    "origin_id": "0123",
+    "destination_id": "0223"
+  },
+  {
+    "fare_id": "F5",
+    "route_id": "",
+    "origin_id": "0223",
+    "destination_id": "0124"
+  },
+  {
+    "fare_id": "F5",
+    "route_id": "",
+    "origin_id": "0124",
+    "destination_id": "0223"
+  },
+  {
+    "fare_id": "F5",
+    "route_id": "",
+    "origin_id": "0223",
+    "destination_id": "0125"
+  },
+  {
+    "fare_id": "F5",
+    "route_id": "",
+    "origin_id": "0125",
+    "destination_id": "0223"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0223",
+    "destination_id": "0126"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0126",
+    "destination_id": "0223"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0223",
+    "destination_id": "0127"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0127",
+    "destination_id": "0223"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0223",
+    "destination_id": "0128"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0128",
+    "destination_id": "0223"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0223",
+    "destination_id": "0129"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0129",
+    "destination_id": "0223"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0223",
+    "destination_id": "0130"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0130",
+    "destination_id": "0223"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0223",
+    "destination_id": "0131"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0131",
+    "destination_id": "0223"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0223",
+    "destination_id": "0132"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0132",
+    "destination_id": "0223"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0223",
+    "destination_id": "0133"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0133",
+    "destination_id": "0223"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0223",
+    "destination_id": "0134"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0134",
+    "destination_id": "0223"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0223",
+    "destination_id": "0135"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0135",
+    "destination_id": "0223"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0223",
+    "destination_id": "0136"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0136",
+    "destination_id": "0223"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0223",
+    "destination_id": "0137"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0137",
+    "destination_id": "0223"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0223",
+    "destination_id": "0138"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0138",
+    "destination_id": "0223"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0223",
+    "destination_id": "0139"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0139",
+    "destination_id": "0223"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0224",
+    "destination_id": "0225"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0225",
+    "destination_id": "0224"
+  },
+  {
+    "fare_id": "F5",
+    "route_id": "",
+    "origin_id": "0224",
+    "destination_id": "0123"
+  },
+  {
+    "fare_id": "F5",
+    "route_id": "",
+    "origin_id": "0123",
+    "destination_id": "0224"
+  },
+  {
+    "fare_id": "F5",
+    "route_id": "",
+    "origin_id": "0224",
+    "destination_id": "0124"
+  },
+  {
+    "fare_id": "F5",
+    "route_id": "",
+    "origin_id": "0124",
+    "destination_id": "0224"
+  },
+  {
+    "fare_id": "F5",
+    "route_id": "",
+    "origin_id": "0224",
+    "destination_id": "0125"
+  },
+  {
+    "fare_id": "F5",
+    "route_id": "",
+    "origin_id": "0125",
+    "destination_id": "0224"
+  },
+  {
+    "fare_id": "F5",
+    "route_id": "",
+    "origin_id": "0224",
+    "destination_id": "0126"
+  },
+  {
+    "fare_id": "F5",
+    "route_id": "",
+    "origin_id": "0126",
+    "destination_id": "0224"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0224",
+    "destination_id": "0127"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0127",
+    "destination_id": "0224"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0224",
+    "destination_id": "0128"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0128",
+    "destination_id": "0224"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0224",
+    "destination_id": "0129"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0129",
+    "destination_id": "0224"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0224",
+    "destination_id": "0130"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0130",
+    "destination_id": "0224"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0224",
+    "destination_id": "0131"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0131",
+    "destination_id": "0224"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0224",
+    "destination_id": "0132"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0132",
+    "destination_id": "0224"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0224",
+    "destination_id": "0133"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0133",
+    "destination_id": "0224"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0224",
+    "destination_id": "0134"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0134",
+    "destination_id": "0224"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0224",
+    "destination_id": "0135"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0135",
+    "destination_id": "0224"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0224",
+    "destination_id": "0136"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0136",
+    "destination_id": "0224"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0224",
+    "destination_id": "0137"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0137",
+    "destination_id": "0224"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0224",
+    "destination_id": "0138"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0138",
+    "destination_id": "0224"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0224",
+    "destination_id": "0139"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0139",
+    "destination_id": "0224"
+  },
+  {
+    "fare_id": "F5",
+    "route_id": "",
+    "origin_id": "0225",
+    "destination_id": "0123"
+  },
+  {
+    "fare_id": "F5",
+    "route_id": "",
+    "origin_id": "0123",
+    "destination_id": "0225"
+  },
+  {
+    "fare_id": "F5",
+    "route_id": "",
+    "origin_id": "0225",
+    "destination_id": "0124"
+  },
+  {
+    "fare_id": "F5",
+    "route_id": "",
+    "origin_id": "0124",
+    "destination_id": "0225"
+  },
+  {
+    "fare_id": "F5",
+    "route_id": "",
+    "origin_id": "0225",
+    "destination_id": "0125"
+  },
+  {
+    "fare_id": "F5",
+    "route_id": "",
+    "origin_id": "0125",
+    "destination_id": "0225"
+  },
+  {
+    "fare_id": "F5",
+    "route_id": "",
+    "origin_id": "0225",
+    "destination_id": "0126"
+  },
+  {
+    "fare_id": "F5",
+    "route_id": "",
+    "origin_id": "0126",
+    "destination_id": "0225"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0225",
+    "destination_id": "0127"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0127",
+    "destination_id": "0225"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0225",
+    "destination_id": "0128"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0128",
+    "destination_id": "0225"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0225",
+    "destination_id": "0129"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0129",
+    "destination_id": "0225"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0225",
+    "destination_id": "0130"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0130",
+    "destination_id": "0225"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0225",
+    "destination_id": "0131"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0131",
+    "destination_id": "0225"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0225",
+    "destination_id": "0132"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0132",
+    "destination_id": "0225"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0225",
+    "destination_id": "0133"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0133",
+    "destination_id": "0225"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0225",
+    "destination_id": "0134"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0134",
+    "destination_id": "0225"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0225",
+    "destination_id": "0135"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0135",
+    "destination_id": "0225"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0225",
+    "destination_id": "0136"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0136",
+    "destination_id": "0225"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0225",
+    "destination_id": "0137"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0137",
+    "destination_id": "0225"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0225",
+    "destination_id": "0138"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0138",
+    "destination_id": "0225"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0225",
+    "destination_id": "0139"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0139",
+    "destination_id": "0225"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0123",
+    "destination_id": "0124"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0124",
+    "destination_id": "0123"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0123",
+    "destination_id": "0125"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0125",
+    "destination_id": "0123"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0123",
+    "destination_id": "0126"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0126",
+    "destination_id": "0123"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0123",
+    "destination_id": "0127"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0127",
+    "destination_id": "0123"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0123",
+    "destination_id": "0128"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0128",
+    "destination_id": "0123"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0123",
+    "destination_id": "0129"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0129",
+    "destination_id": "0123"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0123",
+    "destination_id": "0130"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0130",
+    "destination_id": "0123"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0123",
+    "destination_id": "0131"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0131",
+    "destination_id": "0123"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0123",
+    "destination_id": "0132"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0132",
+    "destination_id": "0123"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0123",
+    "destination_id": "0133"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0133",
+    "destination_id": "0123"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0123",
+    "destination_id": "0134"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0134",
+    "destination_id": "0123"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0123",
+    "destination_id": "0135"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0135",
+    "destination_id": "0123"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0123",
+    "destination_id": "0136"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0136",
+    "destination_id": "0123"
+  },
+  {
+    "fare_id": "F5",
+    "route_id": "",
+    "origin_id": "0123",
+    "destination_id": "0137"
+  },
+  {
+    "fare_id": "F5",
+    "route_id": "",
+    "origin_id": "0137",
+    "destination_id": "0123"
+  },
+  {
+    "fare_id": "F5",
+    "route_id": "",
+    "origin_id": "0123",
+    "destination_id": "0138"
+  },
+  {
+    "fare_id": "F5",
+    "route_id": "",
+    "origin_id": "0138",
+    "destination_id": "0123"
+  },
+  {
+    "fare_id": "F5",
+    "route_id": "",
+    "origin_id": "0123",
+    "destination_id": "0139"
+  },
+  {
+    "fare_id": "F5",
+    "route_id": "",
+    "origin_id": "0139",
+    "destination_id": "0123"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0124",
+    "destination_id": "0125"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0125",
+    "destination_id": "0124"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0124",
+    "destination_id": "0126"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0126",
+    "destination_id": "0124"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0124",
+    "destination_id": "0127"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0127",
+    "destination_id": "0124"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0124",
+    "destination_id": "0128"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0128",
+    "destination_id": "0124"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0124",
+    "destination_id": "0129"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0129",
+    "destination_id": "0124"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0124",
+    "destination_id": "0130"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0130",
+    "destination_id": "0124"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0124",
+    "destination_id": "0131"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0131",
+    "destination_id": "0124"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0124",
+    "destination_id": "0132"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0132",
+    "destination_id": "0124"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0124",
+    "destination_id": "0133"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0133",
+    "destination_id": "0124"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0124",
+    "destination_id": "0134"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0134",
+    "destination_id": "0124"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0124",
+    "destination_id": "0135"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0135",
+    "destination_id": "0124"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0124",
+    "destination_id": "0136"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0136",
+    "destination_id": "0124"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0124",
+    "destination_id": "0137"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0137",
+    "destination_id": "0124"
+  },
+  {
+    "fare_id": "F5",
+    "route_id": "",
+    "origin_id": "0124",
+    "destination_id": "0138"
+  },
+  {
+    "fare_id": "F5",
+    "route_id": "",
+    "origin_id": "0138",
+    "destination_id": "0124"
+  },
+  {
+    "fare_id": "F5",
+    "route_id": "",
+    "origin_id": "0124",
+    "destination_id": "0139"
+  },
+  {
+    "fare_id": "F5",
+    "route_id": "",
+    "origin_id": "0139",
+    "destination_id": "0124"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0125",
+    "destination_id": "0126"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0126",
+    "destination_id": "0125"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0125",
+    "destination_id": "0127"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0127",
+    "destination_id": "0125"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0125",
+    "destination_id": "0128"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0128",
+    "destination_id": "0125"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0125",
+    "destination_id": "0129"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0129",
+    "destination_id": "0125"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0125",
+    "destination_id": "0130"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0130",
+    "destination_id": "0125"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0125",
+    "destination_id": "0131"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0131",
+    "destination_id": "0125"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0125",
+    "destination_id": "0132"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0132",
+    "destination_id": "0125"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0125",
+    "destination_id": "0133"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0133",
+    "destination_id": "0125"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0125",
+    "destination_id": "0134"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0134",
+    "destination_id": "0125"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0125",
+    "destination_id": "0135"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0135",
+    "destination_id": "0125"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0125",
+    "destination_id": "0136"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0136",
+    "destination_id": "0125"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0125",
+    "destination_id": "0137"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0137",
+    "destination_id": "0125"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0125",
+    "destination_id": "0138"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0138",
+    "destination_id": "0125"
+  },
+  {
+    "fare_id": "F5",
+    "route_id": "",
+    "origin_id": "0125",
+    "destination_id": "0139"
+  },
+  {
+    "fare_id": "F5",
+    "route_id": "",
+    "origin_id": "0139",
+    "destination_id": "0125"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0126",
+    "destination_id": "0127"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0127",
+    "destination_id": "0126"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0126",
+    "destination_id": "0128"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0128",
+    "destination_id": "0126"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0126",
+    "destination_id": "0129"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0129",
+    "destination_id": "0126"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0126",
+    "destination_id": "0130"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0130",
+    "destination_id": "0126"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0126",
+    "destination_id": "0131"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0131",
+    "destination_id": "0126"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0126",
+    "destination_id": "0132"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0132",
+    "destination_id": "0126"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0126",
+    "destination_id": "0133"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0133",
+    "destination_id": "0126"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0126",
+    "destination_id": "0134"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0134",
+    "destination_id": "0126"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0126",
+    "destination_id": "0135"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0135",
+    "destination_id": "0126"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0126",
+    "destination_id": "0136"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0136",
+    "destination_id": "0126"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0126",
+    "destination_id": "0137"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0137",
+    "destination_id": "0126"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0126",
+    "destination_id": "0138"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0138",
+    "destination_id": "0126"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0126",
+    "destination_id": "0139"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0139",
+    "destination_id": "0126"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0127",
+    "destination_id": "0128"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0128",
+    "destination_id": "0127"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0127",
+    "destination_id": "0129"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0129",
+    "destination_id": "0127"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0127",
+    "destination_id": "0130"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0130",
+    "destination_id": "0127"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0127",
+    "destination_id": "0131"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0131",
+    "destination_id": "0127"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0127",
+    "destination_id": "0132"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0132",
+    "destination_id": "0127"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0127",
+    "destination_id": "0133"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0133",
+    "destination_id": "0127"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0127",
+    "destination_id": "0134"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0134",
+    "destination_id": "0127"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0127",
+    "destination_id": "0135"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0135",
+    "destination_id": "0127"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0127",
+    "destination_id": "0136"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0136",
+    "destination_id": "0127"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0127",
+    "destination_id": "0137"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0137",
+    "destination_id": "0127"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0127",
+    "destination_id": "0138"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0138",
+    "destination_id": "0127"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0127",
+    "destination_id": "0139"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0139",
+    "destination_id": "0127"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0128",
+    "destination_id": "0129"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0129",
+    "destination_id": "0128"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0128",
+    "destination_id": "0130"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0130",
+    "destination_id": "0128"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0128",
+    "destination_id": "0131"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0131",
+    "destination_id": "0128"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0128",
+    "destination_id": "0132"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0132",
+    "destination_id": "0128"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0128",
+    "destination_id": "0133"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0133",
+    "destination_id": "0128"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0128",
+    "destination_id": "0134"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0134",
+    "destination_id": "0128"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0128",
+    "destination_id": "0135"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0135",
+    "destination_id": "0128"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0128",
+    "destination_id": "0136"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0136",
+    "destination_id": "0128"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0128",
+    "destination_id": "0137"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0137",
+    "destination_id": "0128"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0128",
+    "destination_id": "0138"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0138",
+    "destination_id": "0128"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0128",
+    "destination_id": "0139"
+  },
+  {
+    "fare_id": "F4",
+    "route_id": "",
+    "origin_id": "0139",
+    "destination_id": "0128"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0129",
+    "destination_id": "0130"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0130",
+    "destination_id": "0129"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0129",
+    "destination_id": "0131"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0131",
+    "destination_id": "0129"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0129",
+    "destination_id": "0132"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0132",
+    "destination_id": "0129"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0129",
+    "destination_id": "0133"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0133",
+    "destination_id": "0129"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0129",
+    "destination_id": "0134"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0134",
+    "destination_id": "0129"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0129",
+    "destination_id": "0135"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0135",
+    "destination_id": "0129"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0129",
+    "destination_id": "0136"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0136",
+    "destination_id": "0129"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0129",
+    "destination_id": "0137"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0137",
+    "destination_id": "0129"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0129",
+    "destination_id": "0138"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0138",
+    "destination_id": "0129"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0129",
+    "destination_id": "0139"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0139",
+    "destination_id": "0129"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0130",
+    "destination_id": "0131"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0131",
+    "destination_id": "0130"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0130",
+    "destination_id": "0132"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0132",
+    "destination_id": "0130"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0130",
+    "destination_id": "0133"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0133",
+    "destination_id": "0130"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0130",
+    "destination_id": "0134"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0134",
+    "destination_id": "0130"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0130",
+    "destination_id": "0135"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0135",
+    "destination_id": "0130"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0130",
+    "destination_id": "0136"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0136",
+    "destination_id": "0130"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0130",
+    "destination_id": "0137"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0137",
+    "destination_id": "0130"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0130",
+    "destination_id": "0138"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0138",
+    "destination_id": "0130"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0130",
+    "destination_id": "0139"
+  },
+  {
+    "fare_id": "F3",
+    "route_id": "",
+    "origin_id": "0139",
+    "destination_id": "0130"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0131",
+    "destination_id": "0132"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0132",
+    "destination_id": "0131"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0131",
+    "destination_id": "0133"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0133",
+    "destination_id": "0131"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0131",
+    "destination_id": "0134"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0134",
+    "destination_id": "0131"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0131",
+    "destination_id": "0135"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0135",
+    "destination_id": "0131"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0131",
+    "destination_id": "0136"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0136",
+    "destination_id": "0131"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0131",
+    "destination_id": "0137"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0137",
+    "destination_id": "0131"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0131",
+    "destination_id": "0138"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0138",
+    "destination_id": "0131"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0131",
+    "destination_id": "0139"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0139",
+    "destination_id": "0131"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0132",
+    "destination_id": "0133"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0133",
+    "destination_id": "0132"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0132",
+    "destination_id": "0134"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0134",
+    "destination_id": "0132"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0132",
+    "destination_id": "0135"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0135",
+    "destination_id": "0132"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0132",
+    "destination_id": "0136"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0136",
+    "destination_id": "0132"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0132",
+    "destination_id": "0137"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0137",
+    "destination_id": "0132"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0132",
+    "destination_id": "0138"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0138",
+    "destination_id": "0132"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0132",
+    "destination_id": "0139"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0139",
+    "destination_id": "0132"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0133",
+    "destination_id": "0134"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0134",
+    "destination_id": "0133"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0133",
+    "destination_id": "0135"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0135",
+    "destination_id": "0133"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0133",
+    "destination_id": "0136"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0136",
+    "destination_id": "0133"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0133",
+    "destination_id": "0137"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0137",
+    "destination_id": "0133"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0133",
+    "destination_id": "0138"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0138",
+    "destination_id": "0133"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0133",
+    "destination_id": "0139"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0139",
+    "destination_id": "0133"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0134",
+    "destination_id": "0135"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0135",
+    "destination_id": "0134"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0134",
+    "destination_id": "0136"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0136",
+    "destination_id": "0134"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0134",
+    "destination_id": "0137"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0137",
+    "destination_id": "0134"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0134",
+    "destination_id": "0138"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0138",
+    "destination_id": "0134"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0134",
+    "destination_id": "0139"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0139",
+    "destination_id": "0134"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0135",
+    "destination_id": "0136"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0136",
+    "destination_id": "0135"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0135",
+    "destination_id": "0137"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0137",
+    "destination_id": "0135"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0135",
+    "destination_id": "0138"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0138",
+    "destination_id": "0135"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0135",
+    "destination_id": "0139"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0139",
+    "destination_id": "0135"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0136",
+    "destination_id": "0137"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0137",
+    "destination_id": "0136"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0136",
+    "destination_id": "0138"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0138",
+    "destination_id": "0136"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0136",
+    "destination_id": "0139"
+  },
+  {
+    "fare_id": "F2",
+    "route_id": "",
+    "origin_id": "0139",
+    "destination_id": "0136"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0137",
+    "destination_id": "0138"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0138",
+    "destination_id": "0137"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0137",
+    "destination_id": "0139"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0139",
+    "destination_id": "0137"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0138",
+    "destination_id": "0139"
+  },
+  {
+    "fare_id": "F1",
+    "route_id": "",
+    "origin_id": "0139",
+    "destination_id": "0138"
+  }
+]

@@ -1,0 +1,47 @@
+[
+  {
+    "level_id": "LV_GND",
+    "level_index": "0.0",
+    "level_name": "地上"
+  },
+  {
+    "level_id": "LV_BLD",
+    "level_index": "1.0",
+    "level_name": "橋上駅舎"
+  },
+  {
+    "level_id": "LV_CON",
+    "level_index": "-1.0",
+    "level_name": "コンコース階（改札）"
+  },
+  {
+    "level_id": "LV_MEZ",
+    "level_index": "-1.5",
+    "level_name": "中間階"
+  },
+  {
+    "level_id": "LV_FRM",
+    "level_index": "-2.0",
+    "level_name": "ホーム階"
+  },
+  {
+    "level_id": "LV_FRM_OIKE_UP",
+    "level_index": "-2.0",
+    "level_name": "烏丸御池駅　地下2階ホーム（烏丸線）"
+  },
+  {
+    "level_id": "LV_FRM_OIKE_LO",
+    "level_index": "-3.0",
+    "level_name": "烏丸御池駅　地下3階ホーム（東西線）"
+  },
+  {
+    "level_id": "LV_FRM_MISA_UP",
+    "level_index": "-2.0",
+    "level_name": "御陵駅　地下2階ホーム（下り）"
+  },
+  {
+    "level_id": "LV_FRM_MISA_LO",
+    "level_index": "-3.0",
+    "level_name": "御陵駅　地下3階ホーム（上り）"
+  }
+]

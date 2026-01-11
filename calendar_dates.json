@@ -1,0 +1,182 @@
+[
+  {
+    "service_id": "WEK",
+    "date": "20250721",
+    "exception_type": "2"
+  },
+  {
+    "service_id": "HOL",
+    "date": "20250721",
+    "exception_type": "1"
+  },
+  {
+    "service_id": "WEK",
+    "date": "20250811",
+    "exception_type": "2"
+  },
+  {
+    "service_id": "HOL",
+    "date": "20250811",
+    "exception_type": "1"
+  },
+  {
+    "service_id": "WEK",
+    "date": "20250813",
+    "exception_type": "2"
+  },
+  {
+    "service_id": "HOL",
+    "date": "20250813",
+    "exception_type": "1"
+  },
+  {
+    "service_id": "WEK",
+    "date": "20250814",
+    "exception_type": "2"
+  },
+  {
+    "service_id": "HOL",
+    "date": "20250814",
+    "exception_type": "1"
+  },
+  {
+    "service_id": "WEK",
+    "date": "20250815",
+    "exception_type": "2"
+  },
+  {
+    "service_id": "HOL",
+    "date": "20250815",
+    "exception_type": "1"
+  },
+  {
+    "service_id": "WEK",
+    "date": "20250915",
+    "exception_type": "2"
+  },
+  {
+    "service_id": "HOL",
+    "date": "20250915",
+    "exception_type": "1"
+  },
+  {
+    "service_id": "WEK",
+    "date": "20250923",
+    "exception_type": "2"
+  },
+  {
+    "service_id": "HOL",
+    "date": "20250923",
+    "exception_type": "1"
+  },
+  {
+    "service_id": "WEK",
+    "date": "20251013",
+    "exception_type": "2"
+  },
+  {
+    "service_id": "HOL",
+    "date": "20251013",
+    "exception_type": "1"
+  },
+  {
+    "service_id": "WEK",
+    "date": "20251103",
+    "exception_type": "2"
+  },
+  {
+    "service_id": "HOL",
+    "date": "20251103",
+    "exception_type": "1"
+  },
+  {
+    "service_id": "WEK",
+    "date": "20251124",
+    "exception_type": "2"
+  },
+  {
+    "service_id": "HOL",
+    "date": "20251124",
+    "exception_type": "1"
+  },
+  {
+    "service_id": "WEK",
+    "date": "20251230",
+    "exception_type": "2"
+  },
+  {
+    "service_id": "HOL",
+    "date": "20251230",
+    "exception_type": "1"
+  },
+  {
+    "service_id": "WEK",
+    "date": "20251231",
+    "exception_type": "2"
+  },
+  {
+    "service_id": "HOL",
+    "date": "20251231",
+    "exception_type": "1"
+  },
+  {
+    "service_id": "WEK",
+    "date": "20260101",
+    "exception_type": "2"
+  },
+  {
+    "service_id": "HOL",
+    "date": "20260101",
+    "exception_type": "1"
+  },
+  {
+    "service_id": "WEK",
+    "date": "20260102",
+    "exception_type": "2"
+  },
+  {
+    "service_id": "HOL",
+    "date": "20260102",
+    "exception_type": "1"
+  },
+  {
+    "service_id": "WEK",
+    "date": "20260112",
+    "exception_type": "2"
+  },
+  {
+    "service_id": "HOL",
+    "date": "20260112",
+    "exception_type": "1"
+  },
+  {
+    "service_id": "WEK",
+    "date": "20260211",
+    "exception_type": "2"
+  },
+  {
+    "service_id": "HOL",
+    "date": "20260211",
+    "exception_type": "1"
+  },
+  {
+    "service_id": "WEK",
+    "date": "20260223",
+    "exception_type": "2"
+  },
+  {
+    "service_id": "HOL",
+    "date": "20260223",
+    "exception_type": "1"
+  },
+  {
+    "service_id": "WEK",
+    "date": "20260320",
+    "exception_type": "2"
+  },
+  {
+    "service_id": "HOL",
+    "date": "20260320",
+    "exception_type": "1"
+  }
+]

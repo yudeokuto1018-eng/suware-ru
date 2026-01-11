@@ -1,0 +1,12 @@
+[
+  {
+    "from_stop_id": "0218",
+    "to_stop_id": "0135",
+    "transfer_type": "0"
+  },
+  {
+    "from_stop_id": "0135",
+    "to_stop_id": "0218",
+    "transfer_type": "0"
+  }
+]

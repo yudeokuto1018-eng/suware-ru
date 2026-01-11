@@ -1,0 +1,24 @@
+[
+  {
+    "route_id": "KAR",
+    "agency_id": "2000020261009",
+    "route_short_name": "地下鉄烏丸線",
+    "route_long_name": "国際会館－竹田[－新田辺－近鉄奈良]",
+    "route_desc": "一部の列車は近鉄線と直通運転します。(乗換不要)",
+    "route_type": "1",
+    "route_url": "https://www2.city.kyoto.lg.jp/kotsu/webguide/ja/tika/tika_route_info.html",
+    "route_color": "44a497",
+    "route_text_color": "000000"
+  },
+  {
+    "route_id": "TOZ",
+    "agency_id": "2000020261009",
+    "route_short_name": "地下鉄東西線",
+    "route_long_name": "六地蔵[びわ湖浜大津]－御陵－太秦天神川",
+    "route_desc": "一部の列車は京阪京津線と直通運転します。（乗換不要）",
+    "route_type": "1",
+    "route_url": "https://www2.city.kyoto.lg.jp/kotsu/webguide/ja/tika/tika_route_info.html",
+    "route_color": "ff675b",
+    "route_text_color": "000000"
+  }
+]

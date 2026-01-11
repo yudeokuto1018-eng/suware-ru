@@ -1,0 +1,1555 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>座RAI - すわれ~る (統合版)</title>
+  <style>
+    /* --- Unified Design System --- */
+    :root {
+      --bg: #f8fafc;
+      --card-bg: #ffffff;
+      --text-main: #334155;
+      --text-sub: #64748b;
+      
+      /* Brand Colors */
+      --oh: #0085CE; --oe: #0067A5; --ot: #5AB9EA; /* Odakyu Blue */
+      --romance: #d9333f; /* Romancecar Red */
+      --karasuma: #3eb370; --tozai: #f39800; /* Kyoto Lines */
+      
+      /* Accent Color (Dark Orange for Buttons) */
+      --accent: #d35400; 
+      
+      /* Scores Colors */
+      --s-80: #2980b9; /* 青 (80%~) */
+      --s-70: #27ae60; /* 緑 (70%~79%) */
+      --s-60: #f39c12; /* オレンジ (60%~69%) */
+      --s-50: #574b90; /* 濃い紫 (50%~59%) */
+      --s-low: #c0392b; /* 赤 (~49%) */
+      
+      --radius: 16px;
+      --shadow: 0 10px 30px -5px rgba(0,0,0,0.08);
+    }
+
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    
+    body {
+      margin: 0; min-height: 100vh;
+      font-family: "Helvetica Neue", Arial, "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;
+      background-color: var(--bg); color: var(--text-main);
+      display: flex; flex-direction: column; align-items: center;
+    }
+
+    .app-container {
+      width: 100%; max-width: 600px;
+      min-height: 100vh; display: flex; flex-direction: column;
+    }
+
+    /* --- Smart Tab Navigation --- */
+    .app-switcher-wrapper {
+      position: sticky; top: 16px; z-index: 200;
+      display: flex; justify-content: center;
+      width: 100%; pointer-events: none;
+    }
+    
+    .app-switcher {
+      pointer-events: auto;
+      display: flex; 
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(12px);
+      padding: 5px;
+      border-radius: 100px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+      width: 85%; max-width: 300px;
+      border: 1px solid rgba(0,0,0,0.03);
+    }
+    
+    .tab-btn {
+      flex: 1; border: none; background: transparent; 
+      padding: 10px 0;
+      font-weight: 700; color: #94a3b8; 
+      cursor: pointer;
+      border-radius: 100px;
+      transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+      font-size: 0.85rem;
+      letter-spacing: 0.02em;
+    }
+    
+    .tab-btn.active {
+      background: #fff;
+      color: var(--text-main);
+      box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+    }
+    .tab-btn.k-active { color: var(--karasuma); }
+    .tab-btn.o-active { color: var(--oh); }
+
+    /* --- Content Area --- */
+    .content { padding: 20px 24px; flex: 1; margin-top: 10px; }
+    .hidden { display: none !important; }
+    .fade-in { animation: fadeIn 0.5s cubic-bezier(0.22, 1, 0.36, 1); }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+
+    /* --- Header & Logo --- */
+    .header-bar {
+      display: flex; flex-direction: column; align-items: center; 
+      margin-bottom: 36px; padding: 10px 4px 0;
+    }
+    .brand-logo {
+      display: flex; flex-direction: column;
+      align-items: center;
+      margin-bottom: 12px;
+    }
+    .header-logo-img {
+      height: 80px; 
+      width: auto;
+      object-fit: contain;
+      display: block;
+    }
+    .weather-widget {
+      align-self: flex-end; 
+      font-size: 0.75rem; font-weight: bold; color: var(--text-sub);
+      display: flex; flex-direction: column; align-items: flex-end;
+      background: #fff; padding: 8px 14px; border-radius: 14px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.03); border: 1px solid #f1f5f9;
+    }
+    .ww-row { display: flex; align-items: center; gap: 6px; }
+    .weather-icon { font-size: 1.3rem; }
+    .ww-loc { font-size: 0.7rem; color: #94a3b8; margin-top: 2px; }
+
+    /* --- Input Panel --- */
+    .panel {
+      background: var(--card-bg); border-radius: 20px; padding: 32px 28px;
+      box-shadow: var(--shadow); margin-bottom: 24px;
+    }
+    .form-group { margin-bottom: 24px; }
+    .label { display: block; font-weight: 700; margin-bottom: 10px; font-size: 0.85rem; color: var(--text-sub); letter-spacing: 0.05em; }
+    select, input {
+      width: 100%; padding: 16px; font-size: 1.05rem; border-radius: 12px;
+      border: 2px solid #e2e8f0; background: #f8fafc; outline: none; appearance: none; color: var(--text-main);
+      transition: all 0.2s; font-weight: 600;
+    }
+    select:focus, input:focus { border-color: #cbd5e1; background: #fff; }
+
+    .btn-main {
+      width: 100%; padding: 18px; font-size: 1.05rem; font-weight: 800;
+      color: #fff; border: none; border-radius: 14px;
+      cursor: pointer; box-shadow: 0 8px 20px -4px rgba(0,0,0,0.15); margin-top: 12px;
+      transition: transform 0.1s, box-shadow 0.2s; letter-spacing: 0.05em;
+    }
+    .btn-main:active { transform: scale(0.98); box-shadow: 0 4px 10px -2px rgba(0,0,0,0.1); }
+    .btn-kyoto { background: linear-gradient(135deg, #3eb370, #27ae60); }
+    .btn-odakyu { background: linear-gradient(135deg, #0085CE, #0067A5); }
+    
+    /* --- Conditions Change Button (Dark Orange) --- */
+    .btn-sub {
+      background: var(--accent); /* #d35400 */
+      border: none; 
+      color: #fff; 
+      cursor: pointer;
+      padding: 12px 24px; 
+      font-size: 0.95rem; 
+      margin-bottom: 24px; 
+      display: inline-block;
+      font-weight: 700; 
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(211, 84, 0, 0.3);
+      transition: transform 0.1s, box-shadow 0.2s;
+      letter-spacing: 0.05em;
+    }
+    .btn-sub:hover { opacity: 0.95; }
+    .btn-sub:active { transform: scale(0.98); box-shadow: 0 2px 6px rgba(211, 84, 0, 0.3); }
+
+    /* --- Accordion Route Card --- */
+    .route-card {
+      background: var(--card-bg); border-radius: 16px;
+      margin-bottom: 20px; box-shadow: var(--shadow); overflow: hidden;
+      border-left: 6px solid #ccc;
+      position: relative;
+      cursor: pointer; transition: transform 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    .route-card:active { transform: scale(0.98); }
+    
+    .rc-header {
+      padding: 22px 24px; 
+      display: flex; justify-content: space-between; align-items: center;
+      background: #fff;
+    }
+    .rc-left { display: flex; flex-direction: column; gap: 6px; }
+    .rc-title { font-weight: 800; font-size: 1.15rem; color: var(--text-main); letter-spacing: -0.02em; }
+    .rc-meta { font-size: 0.85rem; color: var(--text-sub); display: flex; gap: 16px; font-weight: 600; flex-wrap: wrap; }
+    .rc-right { display: flex; align-items: center; gap: 16px; }
+    .rc-score {
+      background: #ccc; color: #fff; padding: 6px 14px;
+      border-radius: 100px; font-weight: 800; font-size: 0.95rem; white-space: nowrap;
+    }
+    .rc-arrow {
+      color: #cbd5e1; font-size: 0.8rem; transition: transform 0.3s ease;
+    }
+    
+    .rc-content {
+      display: none;
+      border-top: 1px solid #f1f5f9;
+      animation: slideDown 0.3s cubic-bezier(0.2, 0.8, 0.2, 1);
+    }
+    .route-card.expanded .rc-content { display: block; }
+    .route-card.expanded .rc-arrow { transform: rotate(180deg); color: #64748b; }
+
+    @keyframes slideDown {
+      from { opacity: 0; transform: translateY(-10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Timeline Styles */
+    .timeline { padding: 24px 24px 8px 24px; }
+    .tl-unit { display: flex; position: relative; padding-bottom: 32px; }
+    .tl-unit:last-child { padding-bottom: 0; }
+    .tl-time { width: 50px; text-align: right; padding-right: 16px; font-weight: 700; font-feature-settings: "tnum"; font-size: 1rem; color: var(--text-main); }
+    .tl-vis { width: 24px; display: flex; flex-direction: column; align-items: center; position: relative; }
+    .tl-dot { width: 14px; height: 14px; border-radius: 50%; background: #fff; border: 3px solid #cbd5e1; z-index: 2; box-shadow: 0 0 0 4px #fff; }
+    .tl-line { position: absolute; top: 14px; bottom: -14px; width: 4px; background: #e2e8f0; z-index: 1; border-radius: 2px; }
+    .tl-content { flex: 1; padding-left: 16px; transform: translateY(-3px); }
+    .tl-st { font-weight: 800; font-size: 1.05rem; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 4px; color: var(--text-main); }
+    .tl-desc { font-size: 0.85rem; color: #94a3b8; font-weight: 500; }
+
+    /* Tags & Badges */
+    .tag { font-size: 0.7rem; padding: 3px 8px; border-radius: 6px; color: #fff; font-weight: 800; vertical-align: middle; white-space: nowrap; letter-spacing: 0.05em; }
+    .tag.Rapid { background: #e74c3c; } .tag.Express { background: #d35400; } .tag.Semi { background: #2ecc71; } .tag.Local { background: #94a3b8; }
+    .tag.K { background: var(--karasuma); } .tag.T { background: var(--tozai); }
+    .tag.origin { background: var(--accent); }
+    .tag.score { background: #1e293b; color: #fff; }
+    
+    .tag.LimitedExpress { background: var(--romance); }
+
+    /* --- Unified Turnaround Box UI --- */
+    .detour-box {
+      margin: 12px 0 32px 24px; padding: 16px 20px;
+      background: #fdf2f7; border-left: 4px solid #9b59b6; 
+      border-radius: 0 16px 16px 0; position: relative;
+      display: flex; align-items: center;
+    }
+    .detour-icon {
+      position: absolute; left: -16px; top: 50%; transform: translateY(-50%);
+      background: #9b59b6; color: #fff; width: 28px; height: 28px;
+      border-radius: 50%; display: flex; align-items: center; justify-content: center;
+      font-size: 14px; box-shadow: 0 4px 10px rgba(155, 89, 182, 0.4); border: 3px solid #fff;
+    }
+    .detour-label { font-size: 0.75rem; font-weight: 800; color: #9b59b6; text-transform: uppercase; margin-bottom: 2px; letter-spacing: 0.05em; }
+    .detour-content { margin-left: 12px; }
+    .detour-content strong { font-size: 1.05rem; color: #334155; }
+    .detour-content small { font-size: 0.85rem; color: #64748b; display: block; margin-top: 2px; font-weight: 600; }
+    
+    /* School Alert Warning */
+    .k-warning {
+      display: flex; align-items: flex-start; gap: 16px; padding: 20px;
+      background: #fff7ed; border: 2px solid #ffedd5; border-radius: 16px;
+      margin-bottom: 24px; color: #c2410c; font-size: 0.9rem;
+    }
+    .school-list { margin: 8px 0 0 0; padding-left: 0; list-style: none; line-height: 1.6; color: #9a3412; }
+    .school-list li { margin-bottom: 6px; padding-left: 12px; border-left: 3px solid #fdba74; }
+    .school-list strong { color: #7c2d12; }
+    .school-list small { color: #c2410c; opacity: 0.9; margin-left: 4px; }
+
+    .loading { text-align: center; padding: 100px 20px; color: #cbd5e1; font-weight: 800; font-size: 1rem; letter-spacing: 0.1em; }
+  </style>
+</head>
+<body>
+
+<div class="app-switcher-wrapper">
+  <div class="app-switcher">
+    <button id="tab-kyoto" class="tab-btn active k-active" onclick="switchTab('kyoto')">京都市営地下鉄</button>
+    <button id="tab-odakyu" class="tab-btn" onclick="switchTab('odakyu')">小田急線</button>
+  </div>
+</div>
+
+<div class="app-container">
+  
+  <div id="app-kyoto" class="fade-in">
+    <div class="content">
+      
+      <div class="header-bar">
+        <div class="brand-logo">
+          <img src="スクリーンショット 2026-01-05 181846.png" alt="座RAI すわれ~る" class="header-logo-img">
+        </div>
+        <div id="k-weather-box" class="weather-widget hidden">
+          <div class="ww-row">
+            <span id="k-w-icon" class="weather-icon"></span>
+            <span id="k-w-text">--</span>
+          </div>
+          <div class="ww-loc">京都周辺</div>
+        </div>
+      </div>
+
+      <div id="k-loading" class="loading">SYSTEM LOADING...</div>
+
+      <div id="k-input-screen" class="hidden">
+        <div class="panel">
+          <div class="form-group">
+            <label class="label">出発駅</label>
+            <div class="select-wrapper"><select id="k-start-select"></select></div>
+          </div>
+          <div class="form-group">
+            <label class="label">到着駅</label>
+            <div class="select-wrapper"><select id="k-end-select"></select></div>
+          </div>
+          <div class="form-group">
+            <label class="label">乗車時刻</label>
+            <input type="time" id="k-time-input">
+          </div>
+          <button id="k-run" class="btn-main btn-kyoto">ルート・座れる度を検索</button>
+        </div>
+      </div>
+
+      <div id="k-result-screen" class="hidden fade-in">
+        <button onclick="k_reset()" class="btn-sub">← 条件変更</button>
+        
+        <div id="k-school-display" class="k-warning hidden">
+          <span style="font-size:1.8rem; margin-top: -4px;">🏫</span>
+          <div style="flex:1">
+            <strong style="display:block; margin-bottom:6px; font-size:1rem; color:#9a3412;">学生混雑 注意報</strong>
+            <div id="k-s-desc"></div>
+          </div>
+        </div>
+
+        <div id="k-plans-container"></div>
+      </div>
+    </div>
+  </div>
+
+  <div id="app-odakyu" class="hidden fade-in">
+    <div class="content">
+      
+      <div class="header-bar">
+        <div class="brand-logo">
+          <img src="スクリーンショット 2026-01-05 181846.png" alt="座RAI すわれ~る" class="header-logo-img">
+        </div>
+        <div id="o-weather-box" class="weather-widget hidden">
+          <div class="ww-row">
+            <span id="o-weather-icon" class="weather-icon"></span>
+            <span id="o-weather-text">--</span>
+          </div>
+          <div id="o-weather-loc" class="ww-loc">--</div>
+        </div>
+      </div>
+
+      <div id="o-loading" class="loading">SYSTEM LOADING...</div>
+
+      <div id="o-input-screen" class="hidden">
+        <div class="panel">
+          <div class="form-group">
+            <label class="label">出発駅</label>
+            <div class="select-wrapper"><select id="o-start-select"></select></div>
+          </div>
+          <div class="form-group">
+            <label class="label">到着駅</label>
+            <div class="select-wrapper"><select id="o-end-select"></select></div>
+          </div>
+          <div class="form-group">
+            <label class="label">乗車時刻</label>
+            <input type="time" id="o-time-input">
+          </div>
+          <button id="o-run" class="btn-main btn-odakyu">ルート・座れる度を検索</button>
+        </div>
+      </div>
+
+      <div id="o-result-screen" class="hidden">
+        <button onclick="o_reset()" class="btn-sub">← 条件変更</button>
+        
+        <div id="o-school-display" class="k-warning hidden">
+          <span style="font-size:1.8rem; margin-top: -4px;">🏫</span>
+          <div style="flex:1">
+            <strong style="display:block; margin-bottom:6px; font-size:1rem; color:#9a3412;">学生混雑 注意報</strong>
+            <div id="o-s-desc"></div>
+          </div>
+        </div>
+
+        <div id="o-plans-container"></div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<script>
+  function switchTab(app) {
+    const kApp = document.getElementById('app-kyoto');
+    const oApp = document.getElementById('app-odakyu');
+    const kBtn = document.getElementById('tab-kyoto');
+    const oBtn = document.getElementById('tab-odakyu');
+
+    if (app === 'kyoto') {
+      kApp.classList.remove('hidden');
+      oApp.classList.add('hidden');
+      kBtn.classList.add('active', 'k-active');
+      oBtn.classList.remove('active', 'o-active');
+    } else {
+      kApp.classList.add('hidden');
+      oApp.classList.remove('hidden');
+      kBtn.classList.remove('active', 'k-active');
+      oBtn.classList.add('active', 'o-active');
+    }
+  }
+
+  window.toggleRoute = function(card) {
+    card.classList.toggle('expanded');
+  };
+
+  window.onload = async () => {
+    const now = new Date();
+    const timeStr = `${String(now.getHours()).padStart(2,'0')}:${String(now.getMinutes()).padStart(2,'0')}`;
+    document.getElementById('k-time-input').value = timeStr;
+    document.getElementById('o-time-input').value = timeStr;
+    await Promise.all([k_init(), o_init()]);
+  };
+
+  /* ========================================================================
+     HELPER: Score Color Logic (Unified)
+     ======================================================================== */
+  function getScoreColorVar(score) {
+    if (score >= 80) return 'var(--s-80)';
+    if (score >= 70) return 'var(--s-70)';
+    if (score >= 60) return 'var(--s-60)';
+    if (score >= 50) return 'var(--s-50)';
+    return 'var(--s-low)';
+  }
+
+  /* ========================================================================
+     KYOTO APP LOGIC
+     ======================================================================== */
+  const K_FILES = { 
+    stops: './stops.json', custom: './kyoto_subway_data.json',
+    times: './stop_times.json', rules: './fare_rules.json', attrs: './fare_attributes.json',
+    joukou: './joukou.json'
+  };
+  const K_TRANSFER_NODE = { K: 'K08', T: 'T13' }; 
+  const K_TRANSFER_TIME_MIN = 7; 
+  const K_MAJOR_STATIONS = ['K11','K09','K08','K04','K15','T13','T14','T11']; 
+  const K_TOP_BUSY_STATIONS = ['K11', 'K09', 'K08', 'T11']; 
+
+  let k_stations = []; let k_customData = {}; let k_lineMap = { K: [], T: [] };
+  let k_timetables = {}; let k_currentDayType = "WEK"; 
+  let k_fareRules = []; let k_fareAttributes = {}; 
+  let k_ridershipData = []; let k_stationWeights = {};
+  let k_currentWeather = { code: 0, temp: 0, isBad: false, isHot: false, isCold: false, label: '' };
+
+  async function k_init() {
+    try {
+      const results = await Promise.all([
+        fetch(K_FILES.stops), fetch(K_FILES.custom), fetch(K_FILES.rules), fetch(K_FILES.attrs), fetch(K_FILES.joukou)
+      ]);
+      const stopsRaw = await results[0].json();
+      k_customData = await results[1].json();
+      k_fareRules = await results[2].json();
+      const attrsRaw = await results[3].json();
+      k_ridershipData = await results[4].json();
+
+      attrsRaw.forEach(a => { k_fareAttributes[a.fare_id] = parseInt(a.price); });
+
+      const idToCode = {};
+      k_stations = stopsRaw.filter(s => s.location_type === "1" && s.stop_code).map(s => {
+          idToCode[s.stop_id] = s.stop_code; 
+          return {
+            id: s.stop_id, code: s.stop_code, name: s.stop_name,
+            lat: parseFloat(s.stop_lat), lon: parseFloat(s.stop_lon)
+          };
+      }).sort((a,b) => a.code.localeCompare(b.code));
+
+      k_stations.forEach(s => {
+        if(s.code.startsWith("K")) k_lineMap.K.push(s);
+        if(s.code.startsWith("T")) k_lineMap.T.push(s);
+      });
+
+      k_processRidershipWeights();
+
+      const day = new Date().getDay();
+      k_currentDayType = (day === 0 || day === 6) ? "HOL" : "WEK";
+
+      const tRes = await fetch(K_FILES.times);
+      const timesRaw = await tRes.json();
+      
+      timesRaw.forEach(t => {
+        if(!t.trip_id.includes(k_currentDayType)) return;
+        let stCode = null;
+        const pid = t.stop_id;
+        if (idToCode[pid]) stCode = idToCode[pid];
+        else if (pid.length > 4 && idToCode[pid.substring(0, 4)]) stCode = idToCode[pid.substring(0, 4)];
+        else if (pid.length > 3 && idToCode[pid.substring(0, pid.length - 1)]) stCode = idToCode[pid.substring(0, pid.length - 1)];
+        else if (pid.length > 3 && idToCode[pid.substring(0, 3)]) stCode = idToCode[pid.substring(0, 3)];
+
+        if(stCode) {
+          if(!k_timetables[stCode]) k_timetables[stCode] = [];
+          k_timetables[stCode].push({
+            time: t.departure_time, trip: t.trip_id,
+            seq: parseInt(t.stop_sequence), headsign: t.stop_headsign
+          });
+        }
+      });
+      for(let key in k_timetables) k_timetables[key].sort((a,b) => a.time.localeCompare(b.time));
+
+      k_setupUI();
+      document.getElementById('k-loading').classList.add('hidden');
+      document.getElementById('k-input-screen').classList.remove('hidden');
+
+    } catch(e) { document.getElementById('k-loading').innerHTML = "Error: " + e.message; }
+  }
+
+  // --- Kyoto Helper ---
+  function k_addMinutes(timeStr, mins) {
+    const [h, m] = timeStr.split(':').map(Number);
+    const date = new Date(); date.setHours(h); date.setMinutes(m + mins);
+    return `${String(date.getHours()).padStart(2,'0')}:${String(date.getMinutes()).padStart(2,'0')}`;
+  }
+
+  async function k_fetchWeather(lat, lon, stationName) {
+    try {
+      document.getElementById('k-weather-box').classList.add('hidden');
+      const url = `https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lon}&current_weather=true`;
+      const res = await fetch(url);
+      const data = await res.json();
+      if(data && data.current_weather) {
+        const w = data.current_weather;
+        k_updateWeatherUI(w.weathercode, w.temperature, stationName);
+      }
+    } catch(e) { console.warn("Kyoto Weather fetch failed.", e); }
+  }
+  function k_updateWeatherUI(code, temp, stName) {
+    let icon = "☁️"; let label = "曇り";
+    let isBad = false; let isHot = false; let isCold = false;
+    if (code <= 1) { icon = "☀"; label = "晴れ"; }
+    else if (code <= 3) { icon = "☁"; label = "曇り"; }
+    else if (code <= 49) { icon = "🌫"; label = "霧"; }
+    else if (code <= 69) { icon = "☔"; label = "雨"; isBad = true; } 
+    else if (code <= 79) { icon = "☃"; label = "雪"; isBad = true; } 
+    else if (code <= 99) { icon = "⛈"; label = "雷雨"; isBad = true; } 
+    if(temp >= 30) isHot = true; if(temp <= 5) isCold = true;
+    k_currentWeather = { code, temp, isBad, isHot, isCold, label };
+
+    document.getElementById('k-w-icon').textContent = icon;
+    document.getElementById('k-w-text').textContent = `${label} ${temp}℃`;
+    document.getElementById('k-weather-box').classList.remove('hidden');
+  }
+
+  function k_processRidershipWeights() {
+    let maxRidership = 0; const totalStats = k_ridershipData.filter(d => d.Type === "計");
+    const kyotoData = totalStats.find(d => d.Station === "京都");
+    if(kyotoData) maxRidership = kyotoData["FY2021"] || 100000;
+    k_stations.forEach(st => {
+      const name = st.name.replace(/\s+/g, '');
+      const data = totalStats.find(d => d.Station.replace(/\s+/g, '') === name);
+      k_stationWeights[st.code] = data ? (data["FY2021"] || 0) / maxRidership : 0.1;
+    });
+  }
+
+  function k_calculateSchoolCongestionScore(fromSt, toSt, timeStr) {
+    if(!k_customData || !k_customData.school_schedules) return { penalty: 0, details: [] };
+    const PEAK_PENALTY = 40; const PEAK_TIME = 5; const DURATION = 30; const AVG_TRAVEL_TIME = 3; 
+
+    let targetSt = toSt;
+    let isTransfer = false;
+    if (fromSt.code.charAt(0) !== toSt.code.charAt(0)) {
+        isTransfer = true;
+        const transferCode = (fromSt.code.charAt(0) === 'K') ? 'K08' : 'T13';
+        targetSt = k_stations.find(s => s.code === transferCode);
+    }
+
+    const line = fromSt.code.charAt(0);
+    const lineList = k_lineMap[line];
+    const sIdx = lineList.findIndex(s => s.code === fromSt.code);
+    const eIdx = lineList.findIndex(s => s.code === targetSt.code);
+    if(sIdx === -1 || eIdx === -1 || sIdx === eIdx) return { penalty: 0, details: [] };
+
+    const isGoingUp = eIdx > sIdx; 
+    const currentMins = k_toMins(timeStr);
+    let totalPenalty = 0; let details = [];
+
+    // 1. Upstream
+    const checkCount = 3; 
+    for (let i = 1; i <= checkCount; i++) {
+        const checkIdx = isGoingUp ? sIdx - i : sIdx + i;
+        if (checkIdx < 0 || checkIdx >= lineList.length) continue;
+        const prevSt = lineList[checkIdx];
+        const travelLag = i * AVG_TRAVEL_TIME; 
+        const schools = k_customData.school_schedules.filter(s => s.nearest_station.includes(prevSt.name));
+        for(let s of schools) {
+          let ets = [];
+          for(let k=1;k<=6;k++) if(s[`period_${k}_end`]) ets.push(s[`period_${k}_end`]);
+          if(s.dismissal_time) ets.push(s.dismissal_time.replace("頃",""));
+          for(let et of ets) {
+            if(!et.includes(":")) continue;
+            const endMins = k_toMins(et);
+            const arrivalMins = endMins + travelLag;
+            const elapsed = currentMins - arrivalMins;
+            if (elapsed >= 0 && elapsed <= DURATION) {
+                let score = 0;
+                if (elapsed <= PEAK_TIME) score = PEAK_PENALTY;
+                else {
+                    const progress = (elapsed - PEAK_TIME) / (DURATION - PEAK_TIME);
+                    score = PEAK_PENALTY * (1.0 - progress);
+                }
+                totalPenalty += score;
+                details.push({ type: 'incoming', station: prevSt.name, school: s.school_name, time: et, lag: travelLag, score: Math.round(score) });
+            }
+          }
+        }
+    }
+    // 2. Current
+    const currentSchools = k_customData.school_schedules.filter(s => s.nearest_station.includes(fromSt.name));
+    for(let s of currentSchools) {
+        let ets = [];
+        for(let k=1;k<=6;k++) if(s[`period_${k}_end`]) ets.push(s[`period_${k}_end`]);
+        if(s.dismissal_time) ets.push(s.dismissal_time.replace("頃",""));
+        for(let et of ets) {
+            const endMins = k_toMins(et);
+            const elapsed = currentMins - endMins;
+            if (elapsed >= 0 && elapsed <= DURATION) {
+                let score = 0;
+                if (elapsed <= PEAK_TIME) score = PEAK_PENALTY;
+                else {
+                    const progress = (elapsed - PEAK_TIME) / (DURATION - PEAK_TIME);
+                    score = PEAK_PENALTY * (1.0 - progress);
+                }
+                totalPenalty += score;
+                details.push({ type: 'current', station: fromSt.name, school: s.school_name, time: et, score: Math.round(score) });
+            }
+        }
+    }
+    return { penalty: totalPenalty, details: details };
+  }
+
+  function k_getRouteStations(fromSt, toSt) {
+    if(fromSt.code.charAt(0) !== toSt.code.charAt(0)) return [];
+    const line = k_lineMap[fromSt.code.charAt(0)];
+    const idx1 = line.findIndex(s => s.code === fromSt.code);
+    const idx2 = line.findIndex(s => s.code === toSt.code);
+    return line.slice(Math.min(idx1, idx2), Math.max(idx1, idx2) + 1);
+  }
+
+  function k_setupUI() {
+    const startSel = document.getElementById('k-start-select');
+    const endSel = document.getElementById('k-end-select');
+    const createGroup = (label, list) => {
+      const g = document.createElement('optgroup'); g.label = label;
+      list.forEach(s => g.appendChild(new Option(`${s.code} ${s.name}`, s.code)));
+      return g;
+    };
+    startSel.appendChild(createGroup("烏丸線", k_lineMap.K)); startSel.appendChild(createGroup("東西線", k_lineMap.T));
+    endSel.appendChild(createGroup("烏丸線", k_lineMap.K)); endSel.appendChild(createGroup("東西線", k_lineMap.T));
+    if(k_lineMap.K.length && k_lineMap.T.length) { startSel.value = "K02"; endSel.value = "T17"; }
+
+    document.getElementById('k-run').addEventListener('click', async () => {
+      const s = document.getElementById('k-start-select').value;
+      const e = document.getElementById('k-end-select').value;
+      if(s === e) return alert("出発駅と到着駅を分けてください");
+      const t = document.getElementById('k-time-input').value;
+      
+      const startStObj = k_stations.find(st => st.code === s);
+      if(startStObj && startStObj.lat && startStObj.lon) {
+        await k_fetchWeather(startStObj.lat, startStObj.lon, startStObj.name);
+      }
+
+      document.getElementById('k-input-screen').classList.add('hidden');
+      document.getElementById('k-result-screen').classList.remove('hidden');
+      k_renderResults(s, e, t);
+    });
+  }
+
+  function k_getFare(fromId, toId) {
+    const rule = k_fareRules.find(r => r.origin_id === fromId && r.destination_id === toId);
+    return (rule && k_fareAttributes[rule.fare_id]) ? k_fareAttributes[rule.fare_id] : null;
+  }
+  function k_toMins(tStr) { const [h,m] = tStr.split(':').map(Number); return h*60+m; }
+
+  function k_findTrip(fromCode, toCode, afterTimeStr) {
+    const compareTime = (afterTimeStr.length === 5) ? afterTimeStr + ":00" : afterTimeStr;
+    const candidates = k_timetables[fromCode] || [];
+    const validDeps = candidates.filter(c => c.time >= compareTime);
+    for (let dep of validDeps) {
+      const arrCandidates = k_timetables[toCode] || [];
+      const arr = arrCandidates.find(a => a.trip === dep.trip);
+      if (arr && arr.seq > dep.seq) {
+        const d = new Date(`2000/01/01 ${dep.time}`); const a = new Date(`2000/01/01 ${arr.time}`);
+        return {
+          trip: dep.trip, depTime: dep.time.substring(0,5), arrTime: arr.time.substring(0,5),
+          headsign: dep.headsign, duration: Math.round((a-d)/60000), line: fromCode.startsWith('K')?'K':'T'
+        };
+      }
+    }
+    return null; 
+  }
+
+  function k_findRoute(startSt, endSt, timeStr) {
+    let sCode = startSt.code;
+    let eCode = endSt.code;
+    if(sCode === 'K08' && eCode.startsWith('T')) sCode = 'T13';
+    if(sCode === 'T13' && eCode.startsWith('K')) sCode = 'K08';
+    if(eCode === 'K08' && sCode.startsWith('T')) eCode = 'T13';
+    if(eCode === 'T13' && sCode.startsWith('K')) eCode = 'K08';
+
+    const startLine = sCode.charAt(0);
+    const endLine = eCode.charAt(0);
+
+    if (startLine === endLine) {
+      const trip = k_findTrip(sCode, eCode, timeStr);
+      if(trip) return { type: 'direct', legs: [trip], totalDuration: trip.duration, startTime: trip.depTime, endTime: trip.arrTime };
+      return null;
+    }
+
+    const viaInCode = (startLine === 'K') ? K_TRANSFER_NODE.K : K_TRANSFER_NODE.T; 
+    const viaOutCode = (endLine === 'K') ? K_TRANSFER_NODE.K : K_TRANSFER_NODE.T; 
+    const leg1 = k_findTrip(sCode, viaInCode, timeStr);
+    if (!leg1) return null;
+    
+    // FIX: Use k_addMinutes correctly
+    const leg2DepMinTime = k_addMinutes(leg1.arrTime, K_TRANSFER_TIME_MIN);
+    const leg2 = k_findTrip(viaOutCode, eCode, leg2DepMinTime);
+    if (!leg2) return null;
+    let duration = k_toMins(leg2.arrTime) - k_toMins(leg1.depTime);
+    if(duration < 0) duration += 24*60;
+    return { type: 'transfer', legs: [leg1, leg2], totalDuration: duration, startTime: leg1.depTime, endTime: leg2.arrTime };
+  }
+
+  function k_checkTurnAround(startSt, endSt) {
+    let sCode = startSt.code;
+    if(sCode === 'K08' && endSt.code.startsWith('T')) sCode = 'T13';
+    if(sCode === 'T13' && endSt.code.startsWith('K')) sCode = 'K08';
+    
+    let targetCode = endSt.code;
+    if (sCode.charAt(0) !== endSt.code.charAt(0)) targetCode = (sCode.charAt(0) === 'K') ? K_TRANSFER_NODE.K : K_TRANSFER_NODE.T;
+
+    const lineList = k_lineMap[sCode.charAt(0)];
+    const currentIdx = lineList.findIndex(s => s.code === sCode);
+    const targetIdx = lineList.findIndex(s => s.code === targetCode);
+    if (currentIdx === targetIdx || currentIdx === -1) return null;
+
+    const isGoingUp = targetIdx > currentIdx;
+    const prevIdx = isGoingUp ? currentIdx - 1 : currentIdx + 1;
+    if (prevIdx < 0 || prevIdx >= lineList.length) return null;
+    const prevSt = lineList[prevIdx];
+
+    if (prevIdx === 0 || prevIdx === lineList.length - 1) return { station: prevSt, score: 90, reason: "始発駅折り返し" };
+    const isCurrentMajor = K_MAJOR_STATIONS.includes(sCode);
+    const isPrevMajor = K_MAJOR_STATIONS.includes(prevSt.code);
+    const isPrevTopBusy = K_TOP_BUSY_STATIONS.includes(prevSt.code);
+    if (isCurrentMajor && !isPrevMajor && !isPrevTopBusy) return { station: prevSt, score: 70, reason: "混雑回避折り返し" };
+    return null;
+  }
+
+  function k_renderResults(startCode, endCode, inputTime) {
+    const container = document.getElementById('k-plans-container');
+    container.innerHTML = "";
+    
+    const from = k_stations.find(s => s.code === startCode);
+    const to = k_stations.find(s => s.code === endCode);
+    const allPlans = [];
+    const isBusy = (h => h>=7 && h<=9 || h>=17 && h<=19)(parseInt(inputTime.split(':')[0]));
+
+    let wScoreMod = 0;
+    if(k_currentWeather.isBad) wScoreMod -= 5;
+    if(k_currentWeather.isHot) wScoreMod -= 5;
+    if(k_currentWeather.isCold) wScoreMod -= 5;
+
+    const congestion = k_calculateSchoolCongestionScore(from, to, inputTime);
+    let sScoreMod = -congestion.penalty;
+    
+    if(congestion.penalty > 0) {
+        const sd = document.getElementById('k-school-display');
+        const sortedDetails = congestion.details.sort((a,b) => b.score - a.score);
+        
+        let msgHtml = `<ul class="school-list">`;
+        sortedDetails.forEach(d => {
+            if(d.type === 'incoming') {
+                msgHtml += `<li><strong>${d.station}</strong>からの流入: ${d.school} <small>(下校${d.time} +${d.lag}分)</small></li>`;
+            } else {
+                msgHtml += `<li><strong>当駅</strong>混雑: ${d.school} <small>(下校${d.time}直後)</small></li>`;
+            }
+        });
+        msgHtml += `</ul>`;
+        
+        document.getElementById('k-s-desc').innerHTML = msgHtml;
+        sd.classList.remove('hidden');
+    }
+
+    const route1 = k_findRoute(from, to, inputTime);
+    if(route1) {
+      let score = isBusy ? 40 : 80;
+      score += wScoreMod + sScoreMod;
+      if(route1.type === 'transfer') score -= 10;
+      allPlans.push({ title: "推奨ルート", score: k_clamp(score), route: route1, color: getScoreColorVar(k_clamp(score)), desc: "最短ルート", from, to });
+    }
+
+    const turn = k_checkTurnAround(from, to);
+    if(turn) {
+      const backTrip = k_findTrip(from.code, turn.station.code, inputTime);
+      if(backTrip) {
+        // FIX: Use k_addMinutes correctly
+        const nextTime = k_addMinutes(backTrip.arrTime, 5);
+        const route2 = k_findRoute(turn.station, to, nextTime);
+        if(route2) {
+          let score = turn.score + wScoreMod + sScoreMod; 
+          if(route2.type === 'transfer') score -= 10;
+          const totalDur = backTrip.duration + 5 + route2.totalDuration;
+          const fareStr = k_getFareString(from, to, turn.station);
+          const fullLegs = [backTrip, ...route2.legs];
+          allPlans.push({
+            title: `「${turn.station.name}」折り返し`,
+            score: k_clamp(score),
+            route: { type: 'turn', legs: fullLegs, totalDuration: totalDur, startTime: backTrip.depTime, endTime: route2.endTime, turnSt: turn.station },
+            color: getScoreColorVar(k_clamp(score)), desc: turn.reason, customFare: fareStr, from, to
+          });
+        }
+      }
+    }
+
+    let directScore = (allPlans.length > 0) ? allPlans[0].score : 0;
+    if(isBusy || congestion.penalty > 0 || directScore < 50 || allPlans.length === 0) {
+      // FIX: Use k_addMinutes correctly
+      const shiftedTime = k_addMinutes(inputTime, 45);
+      const route3 = k_findRoute(from, to, shiftedTime);
+      if(route3) {
+        let score = 75 + wScoreMod; 
+        if(route3.type === 'transfer') score -= 10;
+        allPlans.push({ title: "時間をずらす (+45分)", score: k_clamp(score), route: route3, color: getScoreColorVar(k_clamp(score)), desc: "混雑回避", from, to });
+      }
+    }
+
+    if(allPlans.length === 0) return container.innerHTML = `<div style="padding:20px;text-align:center;">ルートが見つかりませんでした。</div>`;
+
+    allPlans.sort((a,b) => b.score - a.score);
+    allPlans.forEach(p => container.appendChild(k_createRouteCard(p)));
+  }
+
+  // --- Kyoto Visual Builder (Accordion) ---
+  function k_createRouteCard(p) {
+    const div = document.createElement('div');
+    div.className = "route-card";
+    div.setAttribute("onclick", "toggleRoute(this)"); 
+    div.style.borderLeftColor = p.color;
+
+    const timelineHtml = k_buildTimeline(p.route, p.from.name, p.to.name);
+    let fareText = p.customFare || k_getStandardFare(p.from, p.to, p.route.type);
+
+    div.innerHTML = `
+      <div class="rc-header">
+        <div class="rc-left">
+          <div class="rc-title">${p.title}</div>
+          <div class="rc-meta"><span>所要: ${p.route.totalDuration}分</span> <span>運賃: ¥${fareText}</span></div>
+        </div>
+        <div class="rc-right">
+          <div class="rc-score" style="background:${p.color}">座れる度 ${Math.round(p.score)}%</div>
+          <div class="rc-arrow">▼</div>
+        </div>
+      </div>
+      <div class="rc-content">
+        <div class="timeline">${timelineHtml}</div>
+      </div>
+    `;
+    return div;
+  }
+
+  function k_buildTimeline(r, sName, eName) {
+    let h = "";
+    const getBadge = (lineCode) => {
+        const l = lineCode || "K"; 
+        return `<span class="tag ${l}">${l==='K'?'烏丸':'東西'}</span>`;
+    };
+
+    const mk = (time, name, badgeHtml, desc) => `
+      <div class="tl-unit">
+        <div class="tl-time">${time}</div>
+        <div class="tl-vis"><div class="tl-dot"></div><div class="tl-line"></div></div>
+        <div class="tl-content">
+          <div class="tl-st">${name} ${badgeHtml}</div>
+          <div class="tl-desc">${desc}</div>
+        </div>
+      </div>`;
+
+    if (r.type === 'turn') {
+        const l1 = r.legs[0]; const l2 = r.legs[1];
+        // 1. Start
+        h += mk(l1.depTime, sName, getBadge(l1.line), `発：行先 ${l1.headsign}`);
+        
+        // 2. Purple Detour Box
+        h += `
+        <div class="detour-box">
+          <div class="detour-icon">↩</div>
+          <div class="detour-content">
+            <div class="detour-label">折り返し乗車</div>
+            <strong>${r.turnSt.name}</strong><br>
+            <small>着 ${l1.arrTime} / 発 ${l2.depTime}</small>
+            <div style="color:var(--s-low); font-size:0.8rem; font-weight:bold; margin-top:4px;">折り返し運賃が必要です。必ず有効な乗車券を購入してください。<br>不正乗車は三倍の運賃が請求される場合があります。</div>
+          </div>
+        </div>`;
+
+        // 3. Final Leg
+        if(r.legs[2]) {
+             const l3 = r.legs[2];
+             h += mk(l2.arrTime, "烏丸御池", `<span class="tag" style="background:#999">乗換</span>`, "東西線へ");
+             h += mk(l3.depTime, "烏丸御池", getBadge(l3.line), `発：行先 ${l3.headsign}`);
+             h += mk(l3.arrTime, eName, "", "到着");
+        } else {
+             h += mk(l2.arrTime, eName, "", "到着");
+        }
+    } else {
+        const l1 = r.legs[0];
+        h += mk(l1.depTime, sName, getBadge(l1.line), `発：行先 ${l1.headsign}`);
+        if (r.type === 'transfer') {
+            const l2 = r.legs[1];
+            h += mk(l1.arrTime, "烏丸御池", `<span class="tag" style="background:#999">乗換</span>`, "降車・ホーム移動");
+            h += mk(l2.depTime, "烏丸御池", getBadge(l2.line), `発：行先 ${l2.headsign}`);
+            h += mk(l2.arrTime, eName, "", "到着");
+        } else {
+            h += mk(l1.arrTime, eName, "", "到着");
+        }
+    }
+    return h;
+  }
+
+  // --- MISSING FUNCTION ADDED HERE ---
+  function k_getStandardFare(from, to, type) {
+    const f = k_getFare(from.id, to.id); if(f) return f;
+    if(type === 'transfer') {
+       const vIn = (from.code.charAt(0)==='K')?'K08':'T13'; 
+       const vOut = (to.code.charAt(0)==='K')?'K08':'T13';
+       
+       const s1 = k_stations.find(s=>s.code===vIn);
+       const s2 = k_stations.find(s=>s.code===vOut);
+
+       if (s1 && s2) {
+           const f1 = k_getFare(from.id, s1.id);
+           const f2 = k_getFare(s2.id, to.id);
+           if(f1 && f2) return `${f1+f2}(合算)`;
+       }
+    } 
+    return "---";
+  }
+
+  function k_getFareString(from, to, turnSt) {
+    const f1 = k_getFare(from.id, turnSt.id)||0;
+    let f2 = k_getFare(turnSt.id, to.id);
+    if (!f2) {
+       const vIn = (turnSt.code.charAt(0)==='K')?'K08':'T13'; const vOut = (to.code.charAt(0)==='K')?'K08':'T13';
+       const vInId = k_stations.find(s=>s.code===vIn)?.id; const vOutId = k_stations.find(s=>s.code===vOut)?.id;
+       if(vInId && vOutId) { const fa=k_getFare(turnSt.id,vInId)||0; const fb=k_getFare(vOutId,to.id)||0; if(fa&&fb) f2=fa+fb; }
+    }
+    return (f1&&f2) ? `${f1+f2}` : "---";
+  }
+  function k_clamp(num) { return Math.min(100, Math.max(0, num)); }
+  window.k_reset = () => { document.getElementById('k-result-screen').classList.add('hidden'); document.getElementById('k-input-screen').classList.remove('hidden'); };
+
+  /* ========================================================================
+     ODAKYU APP LOGIC (unchanged)
+     ======================================================================== */
+  const O_FILES = {
+    info: './odakyu_station_info.json', name: './odakyu_station_name.json',
+    time: './odakyu_time.json', josuko: './odakyu_josuko.json',
+    untin: './odakyu_ex_untin.json', ex_time: './dakyu_ex_time.json'
+  };
+
+  const o_schoolData = [
+    { "nearest_station": "東北沢", "school_name": "東京大学(駒場)", "end_times": ["10:15","12:10","14:55","16:40","18:35"] },
+    { "nearest_station": "代々木上原", "school_name": "東京大学(駒場)", "end_times": ["10:15","12:10","14:55","16:40","18:35"] },
+    { "nearest_station": "梅ヶ丘", "school_name": "国士舘大学(世田谷)", "end_times": ["10:30","12:10","14:30","16:10","17:50"] },
+    { "nearest_station": "経堂", "school_name": "東京農業大学(世田谷)", "end_times": ["10:30","12:10","14:40","16:20","18:00"] },
+    { "nearest_station": "成城学園前", "school_name": "成城大学", "end_times": ["10:30","12:10","14:30","16:10","17:50"] },
+    { "nearest_station": "祖師ヶ谷大蔵", "school_name": "日本大学(商学部)", "end_times": ["10:30","12:10","14:30","16:10","17:50"] },
+    { "nearest_station": "向ヶ丘遊園", "school_name": "専修大学(生田)", "end_times": ["10:30","12:10","14:30","16:10","17:50"] },
+    { "nearest_station": "生田", "school_name": "明治大学(生田)", "end_times": ["10:40","12:30","15:10","17:00","18:50"] },
+    { "nearest_station": "鶴川", "school_name": "和光大学", "end_times": ["10:40","12:30","14:50","16:40","18:30"] },
+    { "nearest_station": "玉川学園前", "school_name": "玉川大学", "end_times": ["10:45","12:40","15:20","17:15","19:10"] },
+    { "nearest_station": "町田", "school_name": "桜美林大学", "end_times": ["10:40","12:30","15:10","17:00","18:50"] },
+    { "nearest_station": "本厚木", "school_name": "東京工芸大学", "end_times": ["10:40","12:30","14:50","16:30","18:10"] },
+    { "nearest_station": "本厚木", "school_name": "神奈川工科大学", "end_times": ["10:40","12:20","14:50","16:30","18:10"] },
+    { "nearest_station": "東海大学前", "school_name": "東海大学(湘南)", "end_times": ["10:40","12:30","15:10","17:00","18:50"] },
+    { "nearest_station": "六会日大前", "school_name": "日本大学(生物資源)", "end_times": ["10:30","12:10","14:30","16:10","17:50"] },
+    { "nearest_station": "湘南台", "school_name": "慶應義塾大学(SFC)", "end_times": ["10:55","12:40","14:40","16:25","18:10"] },
+    { "nearest_station": "湘南台", "school_name": "文教大学(湘南)", "end_times": ["10:50","12:30","14:50","16:30","18:10"] },
+    { "nearest_station": "唐木田", "school_name": "大妻女子大学(多摩)", "end_times": ["10:30","12:10","14:30","16:10","17:50"] }
+  ];
+
+  let o_stations = []; let o_lineMap = { OH: [], OE: [], OT: [] }; 
+  let o_timetables = {}; let o_stopsMap = {};
+  let o_originCounts = {}; let o_stationWeights = {};
+  let o_expressFares = [];
+  let o_currentWeather = { code: 0, temp: 0, isBad: false, isHot: false, isCold: false, label: '' };
+  const O_HUBS = ['OH01','OH05','OH11','OH12','OH18','OH23','OH27','OH28','OH32','OH34','OE01','OE13', 'OT01'];
+
+  async function o_init() {
+    try {
+      const results = await Promise.all([
+        fetch(O_FILES.info), fetch(O_FILES.name), fetch(O_FILES.time), fetch(O_FILES.josuko),
+        fetch(O_FILES.untin), fetch(O_FILES.ex_time)
+      ]);
+      const [rawInfo, rawName, rawTime, rawJosuko, rawUntin, rawExTime] = await Promise.all(results.map(r => r.json()));
+      o_expressFares = rawUntin;
+      o_parseOdakyuData(rawInfo, rawName, rawTime, rawJosuko);
+      o_parseExpressTime(rawExTime);
+      o_setupUI();
+      document.getElementById('o-loading').classList.add('hidden');
+      document.getElementById('o-input-screen').classList.remove('hidden');
+    } catch(e) { document.getElementById('o-loading').innerHTML = "Error: " + e.message; }
+  }
+
+  // --- Odakyu Weather ---
+  async function o_fetchWeather(lat, lon, stationName) {
+    try {
+      document.getElementById('o-weather-box').classList.add('hidden');
+      const url = `https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lon}&current_weather=true`;
+      const res = await fetch(url);
+      const data = await res.json();
+      if(data && data.current_weather) {
+        const w = data.current_weather;
+        o_updateWeatherUI(w.weathercode, w.temperature, stationName);
+      }
+    } catch(e) { console.warn("Weather fetch failed.", e); }
+  }
+  function o_updateWeatherUI(code, temp, stName) {
+    let icon = "☁️"; let label = "曇り";
+    let isBad = false; let isHot = false; let isCold = false;
+    if (code <= 1) { icon = "☀"; label = "晴れ"; }
+    else if (code <= 3) { icon = "☁"; label = "曇り"; }
+    else if (code <= 49) { icon = "🌫"; label = "霧"; }
+    else if (code <= 69) { icon = "☔"; label = "雨"; isBad = true; } 
+    else if (code <= 79) { icon = "☃"; label = "雪"; isBad = true; } 
+    else if (code <= 99) { icon = "⛈"; label = "雷雨"; isBad = true; } 
+    if(temp >= 30) isHot = true; if(temp <= 5) isCold = true;
+    o_currentWeather = { code, temp, isBad, isHot, isCold, label };
+    document.getElementById('o-weather-icon').textContent = icon;
+    document.getElementById('o-weather-text').textContent = `${label} ${temp}℃`;
+    document.getElementById('o-weather-loc').textContent = `${stName}周辺`;
+    document.getElementById('o-weather-box').classList.remove('hidden');
+  }
+
+  function o_parseOdakyuData(info, names, times, josuko) {
+    names.forEach(line => {
+      const lCode = line["odpt:lineCode"];
+      if(!o_lineMap[lCode]) return;
+      line["odpt:stationOrder"].forEach(st => {
+        const name = st["odpt:stationTitle"].ja;
+        const iItem = info.find(i => i["odpt:stationTitle"].ja === name && i["odpt:stationCode"].startsWith(lCode));
+        if(iItem) {
+          const sObj = { code: iItem["odpt:stationCode"], name, line: lCode, lat: iItem["geo:lat"], lon: iItem["geo:long"] };
+          o_lineMap[lCode].push(sObj);
+          if(!o_stations.find(s=>s.code===sObj.code)) o_stations.push(sObj);
+        }
+      });
+    });
+    times.forEach(tt => {
+      const infoItem = info.find(i => i["owl:sameAs"] === tt["odpt:station"]);
+      if(!infoItem) return;
+      const sCode = infoItem["odpt:stationCode"];
+      const dirStr = tt["odpt:railDirection"]; 
+      const dir = dirStr.includes("Outbound") ? 0 : 1;
+      if(!o_timetables[sCode]) o_timetables[sCode] = { 0: [], 1: [] };
+      if(!o_stopsMap[sCode]) o_stopsMap[sCode] = new Set();
+      if(!o_originCounts[sCode]) o_originCounts[sCode] = 0;
+      tt["odpt:stationTimetableObject"].forEach(t => {
+        let time = t["odpt:departureTime"];
+        if(time.length===4) time="0"+time; if(time.length===5) time+=":00";
+        let type = "Local";
+        const typeRaw = t["odpt:trainType"];
+        if(typeRaw.includes("RapidExpress")) type = "Rapid";
+        else if(typeRaw.includes("CommuterExpress")) type = "Express";
+        else if(typeRaw.includes("Express")) type = "Express";
+        else if(typeRaw.includes("SemiExpress")) type = "Semi";
+        o_stopsMap[sCode].add(type);
+        const isOrigin = t["odpt:isOrigin"] === true;
+        if(isOrigin) o_originCounts[sCode]++;
+        const dUrn = t["odpt:destinationStation"] ? t["odpt:destinationStation"][0] : "";
+        const dInfo = info.find(i => i["owl:sameAs"] === dUrn);
+        o_timetables[sCode][dir].push({ time: time, headsign: dInfo ? dInfo["odpt:stationTitle"].ja : "行先不明", type: type, isOrigin: isOrigin, destUrn: dUrn });
+      });
+    });
+    for(let s in o_timetables) {
+      o_timetables[s][0].sort((a,b)=>a.time.localeCompare(b.time));
+      o_timetables[s][1].sort((a,b)=>a.time.localeCompare(b.time));
+    }
+    let maxP = 0;
+    josuko.forEach(j => {
+      const p = j["odpt:passengerSurveyObject"][0]["odpt:passengerJourneys"];
+      if(p>maxP) maxP=p;
+    });
+    josuko.forEach(j => {
+      const stUrn = j["odpt:station"][0];
+      const iItem = info.find(i => i["owl:sameAs"] === stUrn);
+      if(iItem) o_stationWeights[iItem["odpt:stationCode"]] = j["odpt:passengerSurveyObject"][0]["odpt:passengerJourneys"] / maxP;
+    });
+  }
+
+  function o_parseExpressTime(exTimeData) {
+    exTimeData.forEach(train => {
+      const dir = train.direction.includes("上り") ? 1 : 0; 
+      train.stops.forEach((stop, idx) => {
+        const stObj = o_stations.find(s => s.name === stop.station);
+        if(!stObj) return;
+        const sCode = stObj.code;
+        let time = stop.time;
+        if(time.length===4) time="0"+time; if(time.length===5) time+=":00";
+        const lastStop = train.stops[train.stops.length - 1];
+        const headsign = lastStop.station; 
+        if(!o_timetables[sCode]) o_timetables[sCode] = { 0: [], 1: [] };
+        if(!o_stopsMap[sCode]) o_stopsMap[sCode] = new Set();
+        o_stopsMap[sCode].add("LimitedExpress");
+        o_timetables[sCode][dir].push({
+          time: time, headsign: headsign, type: "LimitedExpress", isOrigin: (idx === 0), trainName: train.train_name
+        });
+      });
+    });
+    for(let s in o_timetables) {
+      o_timetables[s][0].sort((a,b)=>a.time.localeCompare(b.time));
+      o_timetables[s][1].sort((a,b)=>a.time.localeCompare(b.time));
+    }
+  }
+
+  function o_addMinutes(timeStr, mins) {
+    const [h,m] = timeStr.split(':').map(Number);
+    const date = new Date(); date.setHours(h); date.setMinutes(m + mins);
+    return `${String(date.getHours()).padStart(2,'0')}:${String(date.getMinutes()).padStart(2,'0')}`;
+  }
+  function o_toMins(t) { const [h,m] = t.split(':').map(Number); return h*60+m; }
+  function o_getEffectiveDist(code) {
+    if (!code) return 999;
+    const num = parseInt(code.substring(2), 10);
+    if (code.startsWith('OH')) return num;
+    if (code.startsWith('OT')) return 23 + num;
+    if (code.startsWith('OE')) return 28 + num;
+    return 999;
+  }
+  function o_getDirection(sCode, eCode) {
+    const d1 = o_getEffectiveDist(sCode);
+    const d2 = o_getEffectiveDist(eCode);
+    return d1 < d2 ? 0 : 1; 
+  }
+  function o_doesStop(trainType, stationCode) {
+    if(!o_stopsMap[stationCode]) return true; 
+    return o_stopsMap[stationCode].has(trainType);
+  }
+  function o_findArrivalTrip(depTrip, fromCode, toCode, dir) {
+    const d1 = o_getEffectiveDist(fromCode);
+    const d2 = o_getEffectiveDist(toCode);
+    const dist = Math.abs(d2 - d1);
+    
+    if(depTrip.type === "LimitedExpress") {
+        const minTime = depTrip.time.substring(0,5);
+        const candidates = o_timetables[toCode] ? (o_timetables[toCode][dir] || []) : [];
+        const match = candidates.find(t => {
+            return t.time > minTime && t.type === "LimitedExpress" && t.trainName === depTrip.trainName;
+        });
+        if(match) {
+             const arrTime = match.time.substring(0,5);
+             let realDur = o_toMins(arrTime) - o_toMins(depTrip.time.substring(0,5));
+             if(realDur < 0) realDur += 24*60;
+             return { arrTime, realDur };
+        }
+    }
+
+    let speedFactor = 2.0;
+    if(depTrip.type === "Rapid") speedFactor = 1.3;
+    if(depTrip.type === "Express") speedFactor = 1.5;
+    if(depTrip.type === "LimitedExpress") speedFactor = 1.1; 
+
+    const minDur = Math.max(1, Math.floor(dist * speedFactor * 0.8)); 
+    const minTime = o_addMinutes(depTrip.time.substring(0,5), minDur);
+    const candidates = o_timetables[toCode] ? (o_timetables[toCode][dir] || []) : [];
+    const match = candidates.find(t => {
+      if (t.time < minTime) return false;
+      if (t.type !== depTrip.type) return false;
+      return true;
+    });
+    if (match) {
+      const arrTime = match.time.substring(0,5);
+      let realDur = o_toMins(arrTime) - o_toMins(depTrip.time.substring(0,5));
+      if(realDur < 0) realDur += 24*60;
+      return { arrTime, realDur };
+    }
+    const fallbackDur = Math.round(dist * speedFactor);
+    return { arrTime: o_addMinutes(depTrip.time.substring(0,5), fallbackDur), realDur: fallbackDur };
+  }
+  function o_findTrip(fromCode, toCode, afterTime, options = {}) {
+    const dir = o_getDirection(fromCode, toCode);
+    const timeCmp = (afterTime.length===5) ? afterTime+":00" : afterTime;
+    const list = o_timetables[fromCode] ? o_timetables[fromCode][dir] : [];
+    const valid = list.filter(t => {
+      if(t.time < timeCmp) return false;
+      if(!o_doesStop(t.type, toCode)) return false;
+      if(options.onlyOrigin && !t.isOrigin) return false;
+      if(options.type && t.type !== options.type) return false;
+      if(options.timeLimit) {
+          const diff = o_toMins(t.time.substring(0,5)) - o_toMins(timeCmp.substring(0,5));
+          if(diff > options.timeLimit) return false; 
+      }
+      return true;
+    });
+    if(valid.length > 0) {
+      const trip = valid[0];
+      const arrival = o_findArrivalTrip(trip, fromCode, toCode, dir);
+      return {
+        depTime: trip.time.substring(0,5), arrTime: arrival.arrTime, headsign: trip.headsign,
+        type: trip.type, line: o_stations.find(s=>s.code===fromCode).line, duration: arrival.realDur, isOrigin: trip.isOrigin,
+        trainName: trip.trainName // Pass name if available
+      };
+    }
+    return null;
+  }
+
+  function o_calculateLegScore(leg) {
+    if (leg.type === "LimitedExpress") return { val: 100, reasons: ["特急ロマンスカー"] };
+
+    let score = 50; 
+    const reasons = [];
+    if(leg.type === "Local") { score += 20; reasons.push("各停"); }
+    else if(leg.type === "Semi") { score += 10; reasons.push("準急"); }
+    else if(leg.type === "Express") { score += 5; reasons.push("急行"); }
+    if(leg.isOrigin) { score += 40; reasons.push("始発"); }
+    let cappedScore = Math.min(100, score);
+    if (o_currentWeather.isBad) cappedScore -= 5;
+    if (o_currentWeather.isHot) cappedScore -= 5;
+    if (o_currentWeather.isCold) cappedScore -= 5;
+    return { val: Math.max(0, cappedScore), reasons: reasons };
+  }
+  function o_calculateScore(plan, sCode, eCode, inputTime) {
+    let totalWeightedScore = 0; let totalDurationForScore = 0;
+    const legScores = []; const globalDetails = [];
+    if (o_currentWeather.isBad) globalDetails.push({ label: `悪天候混雑 (${o_currentWeather.label})`, points: -5 });
+    if (o_currentWeather.isHot) globalDetails.push({ label: `猛暑混雑増 (${o_currentWeather.temp}℃)`, points: -5 });
+    if (o_currentWeather.isCold) globalDetails.push({ label: `寒冷混雑増 (${o_currentWeather.temp}℃)`, points: -5 });
+    
+    // School Calc
+    const schoolCong = o_calculateSchoolCongestionScore(sCode, eCode, inputTime);
+
+    plan.route.legs.forEach((leg, index) => {
+      let sc = o_calculateLegScore(leg); 
+      if (index === 0 && schoolCong.penalty > 0 && leg.type !== "LimitedExpress") {
+          sc.val = Math.max(0, sc.val - schoolCong.penalty);
+          plan.schoolDetails = schoolCong.details;
+      }
+      legScores.push(sc); 
+      if (plan.route.type === 'turn' && index === 0) return; 
+      const dur = leg.duration || 10; 
+      totalWeightedScore += sc.val * dur; totalDurationForScore += dur;
+    });
+    
+    let total = 0;
+    if (totalDurationForScore > 0) total = totalWeightedScore / totalDurationForScore;
+    total = Math.max(0, Math.round(total));
+    return { total: total, legScores: legScores, globalDetails: globalDetails, schoolDetails: schoolCong.details };
+  }
+
+  function o_calculateSchoolCongestionScore(fromStCode, toStCode, timeStr) {
+    const fromSt = o_stations.find(s=>s.code===fromStCode);
+    const toSt = o_stations.find(s=>s.code===toStCode);
+    if (!fromSt || !toSt) return { penalty: 0, details: [] };
+    
+    const lineList = o_lineMap[fromSt.line];
+    if(!lineList) return { penalty: 0, details: [] };
+
+    const currentMins = o_toMins(timeStr);
+    let totalPenalty = 0;
+    let details = [];
+    
+    const currentSchools = o_schoolData.filter(s => fromSt.name.includes(s.nearest_station));
+    for(let s of currentSchools) {
+        for(let et of s.end_times) {
+            const endMins = o_toMins(et);
+            const elapsed = currentMins - endMins;
+            if (elapsed >= 0 && elapsed <= 30) {
+                let score = 40; 
+                totalPenalty += score;
+                details.push({ type: 'current', station: fromSt.name, school: s.school_name, time: et, score: Math.round(score) });
+            }
+        }
+    }
+    return { penalty: totalPenalty, details: details };
+  }
+
+  function o_searchRoutes(sCode, eCode, time) {
+    const plans = [];
+    const dir = o_getDirection(sCode, eCode);
+    const startDist = o_getEffectiveDist(sCode);
+    const endDist = o_getEffectiveDist(eCode);
+
+    // 1. LIMITED EXPRESS PRIORITY SEARCH
+    let exTrip = null;
+    if (o_doesStop("LimitedExpress", sCode) && o_doesStop("LimitedExpress", eCode)) {
+        // Search within 10 minutes
+        exTrip = o_findTrip(sCode, eCode, time, { type: "LimitedExpress", timeLimit: 10 }); 
+    }
+
+    if (exTrip) {
+        const calc = o_calculateScore({route: {type:'direct', legs:[exTrip]}}, sCode, eCode, time);
+        plans.push({ 
+            title: "特急ロマンスカー", 
+            scoreObj: calc, 
+            route: { type: 'direct', legs: [exTrip], totalDur: exTrip.duration }, 
+            color: getScoreColorVar(calc.total) 
+        });
+    }
+
+    // 2. NORMAL SEARCH
+    const direct = o_findTrip(sCode, eCode, time);
+    if(direct) {
+      const calc = o_calculateScore({route: {type:'direct', legs:[direct]}}, sCode, eCode, time);
+      plans.push({ title: "直行ルート", scoreObj: calc, route: { type: 'direct', legs: [direct], totalDur: direct.duration }, color: getScoreColorVar(calc.total) });
+    }
+
+    // B. Turn Around - RELAXED FILTERS
+    let candidates = [];
+    const currentLineList = o_lineMap[o_stations.find(s=>s.code===sCode).line];
+    if (currentLineList) {
+      const sIdx = currentLineList.findIndex(s=>s.code===sCode);
+      const backLimit = 1; // Strict neighbor check per user request
+      for(let i=1; i<=backLimit; i++) {
+        // Correct turnaround direction: If going Down (0), look Up (sIdx - i). If Up (1), look Down (sIdx + i).
+        const idx = dir === 0 ? sIdx - i : sIdx + i;
+        if(idx >= 0 && idx < currentLineList.length) candidates.push(currentLineList[idx].code);
+      }
+    }
+    
+    for(let backStCode of candidates) {
+       const backStName = o_stations.find(s=>s.code===backStCode)?.name || backStCode;
+       
+         const leg1 = o_findTrip(sCode, backStCode, time);
+         if(!leg1) continue;
+         const waitT = 6;
+         const leg2BaseTime = o_addMinutes(leg1.arrTime, waitT);
+         let leg2 = o_findTrip(backStCode, eCode, leg2BaseTime, { onlyOrigin: true });
+         if (!leg2) leg2 = o_findTrip(backStCode, eCode, leg2BaseTime);
+         else {
+             const nL2 = o_findTrip(backStCode, eCode, leg2BaseTime);
+             if(nL2 && o_toMins(nL2.depTime) < o_toMins(leg2.depTime)) leg2 = nL2;
+         }
+         
+         // Ensure turn leg is not Limited Express unless intended (usually turn on Local/Express)
+         if(leg2 && leg2.type === "LimitedExpress") leg2 = null;
+
+         if(leg2) {
+             const totalDur = o_toMins(leg2.arrTime) - o_toMins(leg1.depTime);
+             const p = {route: { type: 'turn', legs: [leg1, leg2], turnSt: backStName }};
+             const calc = o_calculateScore(p, sCode, eCode, time);
+             plans.push({ title: `「${backStName}」折り返し`, scoreObj: calc, route: { type: 'turn', legs: [leg1, leg2], totalDur: totalDur, turnSt: backStName }, color: getScoreColorVar(calc.total) });
+         }
+    }
+
+    // C. Forward Transfer
+    const intermediateHubs = O_HUBS.filter(h => {
+       const d = o_getEffectiveDist(h);
+       if (dir === 0) return d > startDist && d < endDist; 
+       return d < startDist && d > endDist;
+    });
+    for(let hub of intermediateHubs) {
+       const leg1 = o_findTrip(sCode, hub, time);
+       if(!leg1) continue;
+       const waitT = 3; 
+       const leg2Start = o_addMinutes(leg1.arrTime, waitT);
+       const leg2 = o_findTrip(hub, eCode, leg2Start);
+       if(leg2) {
+          if (leg1.type !== leg2.type || leg2.isOrigin) {
+             const totalDur = o_toMins(leg2.arrTime) - o_toMins(leg1.depTime);
+             const p = {route: { type: 'transfer', legs: [leg1, leg2], transferSt: hub, totalDur: totalDur }};
+             const calc = o_calculateScore(p, sCode, eCode, time);
+             const hubName = o_stations.find(s=>s.code===hub).name;
+             plans.push({ title: `「${hubName}」乗換`, scoreObj: calc, route: p.route, color: getScoreColorVar(calc.total) });
+          }
+       }
+    }
+
+    return plans;
+  }
+
+  function o_getExpressFare(fromCode, toCode) {
+      const fName = o_stations.find(s=>s.code===fromCode)?.name;
+      const tName = o_stations.find(s=>s.code===toCode)?.name;
+      if(!fName || !tName) return null;
+      const entry = o_expressFares.find(r => r.origin === fName && r.destination === tName);
+      if(!entry) {
+         // Try reverse search
+         const entryRev = o_expressFares.find(r => r.origin === tName && r.destination === fName);
+         if(entryRev) return entryRev.standard_express_fare;
+         return null;
+      }
+      return entry.standard_express_fare;
+  }
+
+  function o_getTypeName(type, name) {
+    if(type==="LimitedExpress") return name || "特急ロマンスカー";
+    if(type==="Rapid") return "快速急行";
+    if(type==="Express") return "急行";
+    if(type==="Semi") return "準急";
+    return "各駅停車";
+  }
+
+  function o_setupUI() {
+    const sSel = document.getElementById('o-start-select');
+    const eSel = document.getElementById('o-end-select');
+    const lines = [{id:'OH',n:'小田原線'},{id:'OE',n:'江ノ島線'},{id:'OT',n:'多摩線'}];
+    [sSel, eSel].forEach(sel => {
+      lines.forEach(l => {
+        const g = document.createElement('optgroup'); g.label = l.n;
+        if(o_lineMap[l.id]) { o_lineMap[l.id].forEach(s => g.appendChild(new Option(s.name, s.code))); }
+        sel.appendChild(g);
+      });
+    });
+    if(o_lineMap.OH && o_lineMap.OH.length) { sSel.value = "OH01"; eSel.value = "OH27"; } // Default Shinjuku -> Hon-Atsugi
+
+    document.getElementById('o-run').onclick = async () => {
+      const s = sSel.value; const e = eSel.value; const t = document.getElementById('o-time-input').value;
+      if(s===e) return alert("出発駅と到着駅が同じです");
+      const startStObj = o_stations.find(st => st.code === s);
+      if(startStObj && startStObj.lat && startStObj.lon) {
+        await o_fetchWeather(startStObj.lat, startStObj.lon, startStObj.name);
+      }
+      document.getElementById('o-input-screen').classList.add('hidden');
+      document.getElementById('o-result-screen').classList.remove('hidden');
+      const plans = o_searchRoutes(s, e, t);
+      o_renderPlans(plans, s, e);
+    };
+  }
+
+  function o_renderPlans(plans, sCode, eCode) {
+    const c = document.getElementById('o-plans-container');
+    c.innerHTML = "";
+    
+    // School Alert Display Logic
+    let schoolAlertDetails = [];
+    plans.forEach(p => { if(p.scoreObj.schoolDetails) schoolAlertDetails = schoolAlertDetails.concat(p.scoreObj.schoolDetails); });
+    if(schoolAlertDetails.length > 0) {
+        const sd = document.getElementById('o-school-display');
+        schoolAlertDetails = [...new Set(schoolAlertDetails.map(JSON.stringify))].map(JSON.parse); // Unique
+        let msgHtml = `<ul class="school-list">`;
+        schoolAlertDetails.forEach(d => { msgHtml += `<li><strong>${d.station}</strong>: ${d.school} <small>(下校${d.time})</small></li>`; });
+        msgHtml += `</ul>`;
+        document.getElementById('o-s-desc').innerHTML = msgHtml;
+        sd.classList.remove('hidden');
+    } else { document.getElementById('o-school-display').classList.add('hidden'); }
+
+    if(plans.length===0) { c.innerHTML = "<div style='text-align:center;padding:20px'>ルートが見つかりませんでした。<br>時間を変更して再度お試しください。</div>"; return; }
+    
+    plans.sort((a,b) => {
+      const sDiff = b.scoreObj.total - a.scoreObj.total;
+      if(sDiff !== 0) return sDiff;
+      return a.route.totalDur - b.route.totalDur;
+    });
+
+    const filteredPlans = [];
+    const seenScores = new Set();
+    plans.forEach(p => {
+      // Allow duplicates if types are different (e.g. Express vs Limited Express)
+      const key = p.scoreObj.total + "_" + p.route.legs[0].type;
+      if(!seenScores.has(key)) { filteredPlans.push(p); seenScores.add(key); }
+    });
+
+    filteredPlans.forEach(p => {
+      const div = document.createElement('div');
+      div.className = "route-card";
+      div.setAttribute("onclick", "toggleRoute(this)");
+      div.style.borderLeftColor = p.color;
+      
+      const sName = o_stations.find(s=>s.code===sCode)?.name || sCode;
+      const eName = o_stations.find(s=>s.code===eCode)?.name || eCode;
+      const timeline = o_buildTimeline(p.route, sName, eName, p.scoreObj);
+      
+      let fareText = "通常運賃";
+      let fareStyle = "";
+      
+      // Check for Limited Express
+      const hasLimited = p.route.legs.some(l => l.type === "LimitedExpress");
+      if (hasLimited) {
+          const exFare = o_getExpressFare(sCode, eCode);
+          if (exFare) {
+              fareText = `通常運賃 + 特急料金(${exFare}円)`;
+          } else {
+             fareText = "通常運賃 + 特急料金";
+          }
+          fareStyle = "color: var(--romance); font-weight: bold;";
+      } else if (p.route.type === 'turn') {
+          fareText = "追加費用あり";
+          fareStyle = "color: var(--s-low); font-weight: bold;"; 
+      }
+
+      div.innerHTML = `
+        <div class="rc-header">
+          <div class="rc-left">
+            <div class="rc-title">${p.title}</div>
+            <div class="rc-meta">
+              <span>所要: ${p.route.totalDur}分</span> 
+              <span style="${fareStyle}">費用: ${fareText}</span>
+            </div>
+          </div>
+          <div class="rc-right">
+            <div class="rc-score" style="background:${p.color}">座れる度 ${p.scoreObj.total}%</div>
+            <div class="rc-arrow">▼</div>
+          </div>
+        </div>
+        <div class="rc-content">
+          <div class="timeline">${timeline}</div>
+        </div>
+      `;
+      c.appendChild(div);
+    });
+  }
+
+  function o_buildTimeline(r, sName, eName, scoreObj) {
+    let h = "";
+    const getLegBadge = (idx) => {
+        if(scoreObj && scoreObj.legScores[idx]) {
+            const sc = scoreObj.legScores[idx];
+            // Hide score badge for Limited Express as it's always 100%
+            if (sc.val === 100 && r.legs[idx].type === "LimitedExpress") return ""; 
+            return `<span class="tag score">座れる度 ${sc.val}%</span>`;
+        }
+        return "";
+    };
+    const mk = (time, name, type, badge, desc, extraBadges="") => `
+      <div class="tl-unit">
+        <div class="tl-time">${time}</div>
+        <div class="tl-vis"><div class="tl-dot"></div><div class="tl-line"></div></div>
+        <div class="tl-content">
+          <div class="tl-st">${name} <span class="tag ${badge.c}">${badge.t}</span> ${extraBadges}</div>
+          <div class="tl-desc">${desc}</div>
+        </div>
+      </div>`;
+      
+    if(r.type === 'direct') {
+      const l = r.legs[0];
+      const org = l.isOrigin ? "origin" : l.type;
+      const orgTxt = l.isOrigin ? "当駅始発" : o_getTypeName(l.type, l.trainName);
+      h += mk(l.depTime, sName, 'start', {c:l.type, t:orgTxt}, `行先: ${l.headsign}`, getLegBadge(0));
+      h += mk(l.arrTime, eName, 'end', {c:'Local', t:'到着'}, "");
+
+    } else if(r.type === 'turn') {
+      const l1 = r.legs[0]; const l2 = r.legs[1]; 
+      
+      h += mk(l1.depTime, sName, 'start', {c:l1.type, t:o_getTypeName(l1.type, l1.trainName)}, "逆方向へ移動（戻る）", getLegBadge(0));
+      
+      h += `
+        <div class="detour-box">
+          <div class="detour-icon">↩</div>
+          <div class="detour-content">
+            <div class="detour-label">折り返し乗車</div>
+            <strong>${r.turnSt}</strong><br>
+            <small>着 ${l1.arrTime} / 発 ${l2.depTime}</small>
+            <div style="color:var(--s-low); font-size:0.8rem; font-weight:bold; margin-top:4px;">折り返し運賃が必要です。必ず有効な乗車券を購入してください。<br>不正乗車は三倍の運賃が請求される場合があります。</div>
+          </div>
+        </div>`;
+      
+      const org2 = l2.isOrigin ? "origin" : l2.type;
+      const orgTxt2 = l2.isOrigin ? "当駅始発" : o_getTypeName(l2.type, l2.trainName);
+      h += mk(l2.depTime, r.turnSt, 'start', {c:org2, t:orgTxt2}, `行先: ${l2.headsign}`, getLegBadge(1));
+
+      h += mk(l2.arrTime, eName, 'end', {c:'Local', t:'到着'}, "");
+
+    } else if(r.type === 'transfer') {
+      const l1 = r.legs[0]; const l2 = r.legs[1];
+      const transferStName = o_stations.find(s=>s.code===r.transferSt).name;
+      h += mk(l1.depTime, sName, 'start', {c:l1.type, t:o_getTypeName(l1.type)}, `行先: ${l1.headsign}`, getLegBadge(0));
+      h += mk(l1.arrTime, transferStName, 'dot', {c:'Local', t:'乗換'}, "降車・ホーム移動");
+      const org2 = l2.isOrigin ? "origin" : l2.type;
+      const txt2 = l2.isOrigin ? "当駅始発" : o_getTypeName(l2.type);
+      h += mk(l2.depTime, transferStName, 'start', {c:org2, t:txt2}, `再乗車 (行先: ${l2.headsign})`, getLegBadge(1));
+      h += mk(l2.arrTime, eName, 'end', {c:'Local', t:'到着'}, "");
+    }
+    return h;
+  }
+
+  window.o_reset = () => { document.getElementById('o-result-screen').classList.add('hidden'); document.getElementById('o-input-screen').classList.remove('hidden'); };
+</script>
+</body>
+</html>

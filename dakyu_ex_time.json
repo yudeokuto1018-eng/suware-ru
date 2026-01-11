@@ -1,0 +1,1121 @@
+[
+  {
+    "direction": "平日上り",
+    "train_name": "モーニングウェイ90号",
+    "stops": [
+      { "station": "相模大野", "station_key": "Sagami_Ono", "time": "5:56" },
+      { "station": "町田", "station_key": "Machida", "time": "6:01" },
+      { "station": "新百合ヶ丘", "station_key": "Shin_Yurigaoka", "time": "6:09" },
+      { "station": "新宿", "station_key": "Shinjuku", "time": "6:29" }
+    ]
+  },
+  {
+    "direction": "平日上り",
+    "train_name": "モーニングウェイ92号",
+    "stops": [
+      { "station": "相模大野", "station_key": "Sagami_Ono", "time": "6:12" },
+      { "station": "町田", "station_key": "Machida", "time": "6:16" },
+      { "station": "新百合ヶ丘", "station_key": "Shin_Yurigaoka", "time": "6:24" },
+      { "station": "新宿", "station_key": "Shinjuku", "time": "6:48" }
+    ]
+  },
+  {
+    "direction": "平日上り",
+    "train_name": "モーニングウェイ2号",
+    "stops": [
+      { "station": "本厚木", "station_key": "Hon_Atsugi", "time": "6:08" },
+      { "station": "海老名", "station_key": "Ebina", "time": "6:12" },
+      { "station": "町田", "station_key": "Machida", "time": "6:25" },
+      { "station": "新宿", "station_key": "Shinjuku", "time": "7:00" }
+    ]
+  },
+  {
+    "direction": "平日上り",
+    "train_name": "モーニングウェイ4号",
+    "stops": [
+      { "station": "秦野", "station_key": "Hadano", "time": "6:06" },
+      { "station": "本厚木", "station_key": "Hon_Atsugi", "time": "6:20" },
+      { "station": "海老名", "station_key": "Ebina", "time": "6:25" },
+      { "station": "町田", "station_key": "Machida", "time": "6:36" },
+      { "station": "新宿", "station_key": "Shinjuku", "time": "7:09" }
+    ]
+  },
+  {
+    "direction": "平日上り",
+    "train_name": "メトロモーニングウェイ40号",
+    "stops": [
+      { "station": "本厚木", "station_key": "Hon_Atsugi", "time": "6:29" },
+      { "station": "海老名", "station_key": "Ebina", "time": "6:33" },
+      { "station": "町田", "station_key": "Machida", "time": "6:44" }
+    ]
+  },
+  {
+    "direction": "平日上り",
+    "train_name": "モーニングウェイ50号",
+    "stops": [
+      { "station": "藤沢", "station_key": "Fujisawa", "time": "6:16" },
+      { "station": "大和", "station_key": "Yamato", "time": "6:35" },
+      { "station": "相模大野", "station_key": "Sagami_Ono", "time": "6:44" },
+      { "station": "新宿", "station_key": "Shinjuku", "time": "7:24" }
+    ]
+  },
+  {
+    "direction": "平日上り",
+    "train_name": "モーニングウェイ6号",
+    "stops": [
+      { "station": "秦野", "station_key": "Hadano", "time": "6:30" },
+      { "station": "本厚木", "station_key": "Hon_Atsugi", "time": "6:45" },
+      { "station": "海老名", "station_key": "Ebina", "time": "6:49" },
+      { "station": "町田", "station_key": "Machida", "time": "7:01" },
+      { "station": "新宿", "station_key": "Shinjuku", "time": "7:41" }
+    ]
+  },
+  {
+    "direction": "平日上り",
+    "train_name": "モーニングウェイ80号",
+    "stops": [
+      { "station": "小田原", "station_key": "Odawara", "time": "6:33" },
+      { "station": "秦野", "station_key": "Hadano", "time": "6:51" },
+      { "station": "本厚木", "station_key": "Hon_Atsugi", "time": "7:04" },
+      { "station": "海老名", "station_key": "Ebina", "time": "7:09" },
+      { "station": "新宿", "station_key": "Shinjuku", "time": "7:59" }
+    ]
+  },
+  {
+    "direction": "平日上り",
+    "train_name": "モーニングウェイ82号",
+    "stops": [
+      { "station": "秦野", "station_key": "Hadano", "time": "7:10" },
+      { "station": "本厚木", "station_key": "Hon_Atsugi", "time": "7:25" },
+      { "station": "海老名", "station_key": "Ebina", "time": "7:29" },
+      { "station": "新宿", "station_key": "Shinjuku", "time": "8:19" }
+    ]
+  },
+  {
+    "direction": "平日上り",
+    "train_name": "モーニングウェイ8号",
+    "stops": [
+      { "station": "小田原", "station_key": "Odawara", "time": "7:10" },
+      { "station": "秦野", "station_key": "Hadano", "time": "7:32" },
+      { "station": "本厚木", "station_key": "Hon_Atsugi", "time": "7:45" },
+      { "station": "海老名", "station_key": "Ebina", "time": "7:49" },
+      { "station": "町田", "station_key": "Machida", "time": "8:01" },
+      { "station": "新宿", "station_key": "Shinjuku", "time": "8:40" }
+    ]
+  },
+  {
+    "direction": "平日上り",
+    "train_name": "モーニングウェイ10号",
+    "stops": [
+      { "station": "秦野", "station_key": "Hadano", "time": "7:52" },
+      { "station": "本厚木", "station_key": "Hon_Atsugi", "time": "8:10" },
+      { "station": "海老名", "station_key": "Ebina", "time": "8:14" },
+      { "station": "町田", "station_key": "Machida", "time": "8:25" },
+      { "station": "新宿", "station_key": "Shinjuku", "time": "9:00" }
+    ]
+  },
+  {
+    "direction": "平日上り",
+    "train_name": "メトロモーニングウェイ42号",
+    "stops": [
+      { "station": "本厚木", "station_key": "Hon_Atsugi", "time": "8:19" },
+      { "station": "海老名", "station_key": "Ebina", "time": "8:23" },
+      { "station": "町田", "station_key": "Machida", "time": "8:34" }
+    ]
+  },
+  {
+    "direction": "平日上り",
+    "train_name": "モーニングウェイ60号",
+    "stops": [
+      { "station": "藤沢", "station_key": "Fujisawa", "time": "8:10" },
+      { "station": "大和", "station_key": "Yamato", "time": "8:28" },
+      { "station": "相模大野", "station_key": "Sagami_Ono", "time": "8:38" },
+      { "station": "新百合ヶ丘", "station_key": "Shin_Yurigaoka", "time": "8:50" },
+      { "station": "新宿", "station_key": "Shinjuku", "time": "9:10" }
+    ]
+  },
+  {
+    "direction": "平日上り",
+    "train_name": "モーニングウェイ12号",
+    "stops": [
+      { "station": "本厚木", "station_key": "Hon_Atsugi", "time": "8:41" },
+      { "station": "海老名", "station_key": "Ebina", "time": "8:46" },
+      { "station": "町田", "station_key": "Machida", "time": "8:59" },
+      { "station": "新宿", "station_key": "Shinjuku", "time": "9:27" }
+    ]
+  },
+  {
+    "direction": "平日上り",
+    "train_name": "さがみ90号",
+    "stops": [
+      { "station": "小田原", "station_key": "Odawara", "time": "8:26" },
+      { "station": "秦野", "station_key": "Hadano", "time": "8:44" },
+      { "station": "伊勢原", "station_key": "Isehara", "time": "8:52" },
+      { "station": "本厚木", "station_key": "Hon_Atsugi", "time": "8:58" },
+      { "station": "海老名", "station_key": "Ebina", "time": "9:03" },
+      { "station": "町田", "station_key": "Machida", "time": "9:18" },
+      { "station": "新百合ヶ丘", "station_key": "Shin_Yurigaoka", "time": "9:26" },
+      { "station": "新宿", "station_key": "Shinjuku", "time": "9:45" }
+    ]
+  },
+  {
+    "direction": "平日上り",
+    "train_name": "ふじさん2号",
+    "stops": [
+      { "station": "御殿場", "station_key": "Gotemba", "time": "8:48" },
+      { "station": "松田", "station_key": "Matsuda", "time": "9:15" },
+      { "station": "秦野", "station_key": "Hadano", "time": "9:26" },
+      { "station": "本厚木", "station_key": "Hon_Atsugi", "time": "9:39" },
+      { "station": "相模大野", "station_key": "Sagami_Ono", "time": "9:51" },
+      { "station": "新百合ヶ丘", "station_key": "Shin_Yurigaoka", "time": "10:04" },
+      { "station": "新宿", "station_key": "Shinjuku", "time": "10:25" }
+    ]
+  },
+  {
+    "direction": "平日上り",
+    "train_name": "はこね2号",
+    "stops": [
+      { "station": "箱根湯本", "station_key": "Hakone_Yumoto", "time": "9:32" },
+      { "station": "小田原", "station_key": "Odawara", "time": "9:51" },
+      { "station": "伊勢原", "station_key": "Isehara", "time": "10:17" },
+      { "station": "海老名", "station_key": "Ebina", "time": "10:27" },
+      { "station": "町田", "station_key": "Machida", "time": "10:37" },
+      { "station": "新宿", "station_key": "Shinjuku", "time": "11:05" }
+    ]
+  },
+  {
+    "direction": "平日上り",
+    "train_name": "はこね30号",
+    "stops": [
+      { "station": "箱根湯本", "station_key": "Hakone_Yumoto", "time": "10:10" },
+      { "station": "小田原", "station_key": "Odawara", "time": "10:29" },
+      { "station": "秦野", "station_key": "Hadano", "time": "10:46" },
+      { "station": "本厚木", "station_key": "Hon_Atsugi", "time": "11:02" },
+      { "station": "海老名", "station_key": "Ebina", "time": "11:07" },
+      { "station": "町田", "station_key": "Machida", "time": "11:17" },
+      { "station": "新宿", "station_key": "Shinjuku", "time": "11:45" }
+    ]
+  },
+  {
+    "direction": "平日上り",
+    "train_name": "はこね4号",
+    "stops": [
+      { "station": "箱根湯本", "station_key": "Hakone_Yumoto", "time": "10:34" },
+      { "station": "小田原", "station_key": "Odawara", "time": "10:54" },
+      { "station": "伊勢原", "station_key": "Isehara", "time": "11:18" },
+      { "station": "海老名", "station_key": "Ebina", "time": "11:27" },
+      { "station": "町田", "station_key": "Machida", "time": "11:37" },
+      { "station": "新宿", "station_key": "Shinjuku", "time": "12:05" }
+    ]
+  },
+  {
+    "direction": "平日上り",
+    "train_name": "はこね32号",
+    "stops": [
+      { "station": "箱根湯本", "station_key": "Hakone_Yumoto", "time": "11:13" },
+      { "station": "小田原", "station_key": "Odawara", "time": "11:29" },
+      { "station": "秦野", "station_key": "Hadano", "time": "11:46" },
+      { "station": "本厚木", "station_key": "Hon_Atsugi", "time": "12:02" },
+      { "station": "海老名", "station_key": "Ebina", "time": "12:07" },
+      { "station": "町田", "station_key": "Machida", "time": "12:17" },
+      { "station": "新宿", "station_key": "Shinjuku", "time": "12:45" }
+    ]
+  },
+  {
+    "direction": "平日上り",
+    "train_name": "はこね6号",
+    "stops": [
+      { "station": "箱根湯本", "station_key": "Hakone_Yumoto", "time": "11:35" },
+      { "station": "小田原", "station_key": "Odawara", "time": "11:53" },
+      { "station": "伊勢原", "station_key": "Isehara", "time": "12:17" },
+      { "station": "海老名", "station_key": "Ebina", "time": "12:27" },
+      { "station": "町田", "station_key": "Machida", "time": "12:37" },
+      { "station": "新宿", "station_key": "Shinjuku", "time": "13:05" }
+    ]
+  },
+  {
+    "direction": "平日上り",
+    "train_name": "さがみ50号",
+    "stops": [
+      { "station": "小田原", "station_key": "Odawara", "time": "12:29" },
+      { "station": "秦野", "station_key": "Hadano", "time": "12:46" },
+      { "station": "本厚木", "station_key": "Hon_Atsugi", "time": "13:03" },
+      { "station": "町田", "station_key": "Machida", "time": "13:17" },
+      { "station": "新宿", "station_key": "Shinjuku", "time": "12:45" }
+    ]
+  },
+  {
+    "direction": "平日上り",
+    "train_name": "はこね8号",
+    "stops": [
+      { "station": "箱根湯本", "station_key": "Hakone_Yumoto", "time": "12:40" },
+      { "station": "小田原", "station_key": "Odawara", "time": "12:54" },
+      { "station": "伊勢原", "station_key": "Isehara", "time": "13:18" },
+      { "station": "海老名", "station_key": "Ebina", "time": "13:27" },
+      { "station": "町田", "station_key": "Machida", "time": "12:37" },
+      { "station": "新宿", "station_key": "Shinjuku", "time": "14:05" }
+    ]
+  },
+  {
+    "direction": "平日上り",
+    "train_name": "ふじさん4号",
+    "stops": [
+      { "station": "御殿場", "station_key": "Gotemba", "time": "12:48" },
+      { "station": "松田", "station_key": "Matsuda", "time": "13:16" },
+      { "station": "秦野", "station_key": "Hadano", "time": "13:27" },
+      { "station": "本厚木", "station_key": "Hon_Atsugi", "time": "13:41" },
+      { "station": "相模大野", "station_key": "Sagami_Ono", "time": "13:55" },
+      { "station": "新百合ヶ丘", "station_key": "Shin_Yurigaoka", "time": "14:05" },
+      { "station": "新宿", "station_key": "Shinjuku", "time": "14:25" }
+    ]
+  },
+  {
+    "direction": "平日上り",
+    "train_name": "はこね34号",
+    "stops": [
+      { "station": "箱根湯本", "station_key": "Hakone_Yumoto", "time": "13:12" },
+      { "station": "小田原", "station_key": "Odawara", "time": "13:29" },
+      { "station": "秦野", "station_key": "Hadano", "time": "13:46" },
+      { "station": "本厚木", "station_key": "Hon_Atsugi", "time": "14:02" },
+      { "station": "海老名", "station_key": "Ebina", "time": "14:07" },
+      { "station": "町田", "station_key": "Machida", "time": "14:17" },
+      { "station": "新宿", "station_key": "Shinjuku", "time": "14:45" }
+    ]
+  },
+  {
+    "direction": "平日上り",
+    "train_name": "はこね10号",
+    "stops": [
+      { "station": "箱根湯本", "station_key": "Hakone_Yumoto", "time": "13:35" },
+      { "station": "小田原", "station_key": "Odawara", "time": "13:54" },
+      { "station": "伊勢原", "station_key": "Isehara", "time": "14:18" },
+      { "station": "海老名", "station_key": "Ebina", "time": "14:27" },
+      { "station": "町田", "station_key": "Machida", "time": "14:37" },
+      { "station": "新宿", "station_key": "Shinjuku", "time": "15:05" }
+    ]
+  },
+  {
+    "direction": "平日上り",
+    "train_name": "はこね40号",
+    "stops": [
+      { "station": "箱根湯本", "station_key": "Hakone_Yumoto", "time": "13:55" },
+      { "station": "小田原", "station_key": "Odawara", "time": "14:12" },
+      { "station": "秦野", "station_key": "Hadano", "time": "14:29" },
+      { "station": "伊勢原", "station_key": "Isehara", "time": "14:37" },
+      { "station": "本厚木", "station_key": "Hon_Atsugi", "time": "14:44" },
+      { "station": "相模大野", "station_key": "Sagami_Ono", "time": "14:55" },
+      { "station": "新百合ヶ丘", "station_key": "Shin_Yurigaoka", "time": "15:05" },
+      { "station": "新宿", "station_key": "Shinjuku", "time": "15:25" }
+    ]
+  },
+  {
+    "direction": "平日上り",
+    "train_name": "メトロはこね20号",
+    "stops": [
+      { "station": "箱根湯本", "station_key": "Hakone_Yumoto", "time": "14:18" },
+      { "station": "小田原", "station_key": "Odawara", "time": "14:35" },
+      { "station": "伊勢原", "station_key": "Isehara", "time": "15:01" },
+      { "station": "本厚木", "station_key": "Hon_Atsugi", "time": "15:07" },
+      { "station": "町田", "station_key": "Machida", "time": "15:19" },
+      { "station": "成城学園前", "station_key": "Seijogakuen_Mae", "time": "15:38" }
+    ]
+  },
+  {
+    "direction": "平日上り",
+    "train_name": "さがみ52号",
+    "stops": [
+      { "station": "海老名", "station_key": "Ebina", "time": "15:27" },
+      { "station": "町田", "station_key": "Machida", "time": "15:37" },
+      { "station": "新宿", "station_key": "Shinjuku", "time": "16:05" }
+    ]
+  },
+  {
+    "direction": "平日上り",
+    "train_name": "はこね12号",
+    "stops": [
+      { "station": "箱根湯本", "station_key": "Hakone_Yumoto", "time": "14:48" },
+      { "station": "小田原", "station_key": "Odawara", "time": "15:14" },
+      { "station": "伊勢原", "station_key": "Isehara", "time": "15:38" },
+      { "station": "海老名", "station_key": "Ebina", "time": "15:47" },
+      { "station": "町田", "station_key": "Machida", "time": "15:57" },
+      { "station": "新宿", "station_key": "Shinjuku", "time": "16:26" }
+    ]
+  },
+  {
+    "direction": "平日上り",
+    "train_name": "はこね36号",
+    "stops": [
+      { "station": "箱根湯本", "station_key": "Hakone_Yumoto", "time": "15:13" },
+      { "station": "小田原", "station_key": "Odawara", "time": "15:29" },
+      { "station": "秦野", "station_key": "Hadano", "time": "15:46" },
+      { "station": "本厚木", "station_key": "Hon_Atsugi", "time": "16:02" },
+      { "station": "海老名", "station_key": "Ebina", "time": "16:07" },
+      { "station": "町田", "station_key": "Machida", "time": "16:17" },
+      { "station": "新宿", "station_key": "Shinjuku", "time": "16:46" }
+    ]
+  },
+  {
+    "direction": "平日上り",
+    "train_name": "さがみ10号",
+    "stops": [
+      { "station": "小田原", "station_key": "Odawara", "time": "15:51" },
+      { "station": "秦野", "station_key": "Hadano", "time": "16:08" },
+      { "station": "伊勢原", "station_key": "Isehara", "time": "16:17" },
+      { "station": "本厚木", "station_key": "Hon_Atsugi", "time": "16:23" },
+      { "station": "相模大野", "station_key": "Sagami_Ono", "time": "16:35" },
+      { "station": "新百合ヶ丘", "station_key": "Shin_Yurigaoka", "time": "16:44" },
+      { "station": "新宿", "station_key": "Shinjuku", "time": "17:06" }
+    ]
+  },
+  {
+    "direction": "平日上り",
+    "train_name": "はこね14号",
+    "stops": [
+      { "station": "箱根湯本", "station_key": "Hakone_Yumoto", "time": "15:52" },
+      { "station": "小田原", "station_key": "Odawara", "time": "16:13" },
+      { "station": "伊勢原", "station_key": "Isehara", "time": "16:40" },
+      { "station": "海老名", "station_key": "Ebina", "time": "16:50" },
+      { "station": "町田", "station_key": "Machida", "time": "17:01" },
+      { "station": "新宿", "station_key": "Shinjuku", "time": "17:27" }
+    ]
+  },
+  {
+    "direction": "平日上り",
+    "train_name": "さがみ54号",
+    "stops": [
+      { "station": "海老名", "station_key": "Ebina", "time": "17:11" },
+      { "station": "町田", "station_key": "Machida", "time": "17:21" },
+      { "station": "新宿", "station_key": "Shinjuku", "time": "17:48" }
+    ]
+  },
+  {
+    "direction": "平日上り",
+    "train_name": "さがみ56号",
+    "stops": [
+      { "station": "小田原", "station_key": "Odawara", "time": "16:53" },
+      { "station": "秦野", "station_key": "Hadano", "time": "17:13" },
+      { "station": "本厚木", "station_key": "Hon_Atsugi", "time": "17:26" },
+      { "station": "相模大野", "station_key": "Sagami_Ono", "time": "17:39" },
+      { "station": "新百合ヶ丘", "station_key": "Shin_Yurigaoka", "time": "17:49" },
+      { "station": "新宿", "station_key": "Shinjuku", "time": "18:08" }
+    ]
+  },
+  {
+    "direction": "平日上り",
+    "train_name": "はこね16号",
+    "stops": [
+      { "station": "箱根湯本", "station_key": "Hakone_Yumoto", "time": "16:51" },
+      { "station": "小田原", "station_key": "Odawara", "time": "17:10" },
+      { "station": "伊勢原", "station_key": "Isehara", "time": "17:38" },
+      { "station": "海老名", "station_key": "Ebina", "time": "17:49" },
+      { "station": "町田", "station_key": "Machida", "time": "18:01" },
+      { "station": "新宿", "station_key": "Shinjuku", "time": "18:28" }
+    ]
+  },
+  {
+    "direction": "平日上り",
+    "train_name": "えのしま2号",
+    "stops": [
+      { "station": "片瀬江ノ島", "station_key": "Katase_Enoshima", "time": "17:46" },
+      { "station": "藤沢", "station_key": "Fujisawa", "time": "17:58" },
+      { "station": "大和", "station_key": "Yamato", "time": "18:12" },
+      { "station": "相模大野", "station_key": "Sagami_Ono", "time": "18:19" },
+      { "station": "新百合ヶ丘", "station_key": "Shin_Yurigaoka", "time": "18:29" },
+      { "station": "新宿", "station_key": "Shinjuku", "time": "18:48" }
+    ]
+  },
+  {
+    "direction": "平日上り",
+    "train_name": "ふじさん6号",
+    "stops": [
+      { "station": "御殿場", "station_key": "Gotemba", "time": "17:23" },
+      { "station": "駿河小山", "station_key": "Suruga_Oyama", "time": "17:35" },
+      { "station": "松田", "station_key": "Matsuda", "time": "17:57" },
+      { "station": "秦野", "station_key": "Hadano", "time": "18:07" },
+      { "station": "本厚木", "station_key": "Hon_Atsugi", "time": "18:21" },
+      { "station": "相模大野", "station_key": "Sagami_Ono", "time": "18:32" },
+      { "station": "新百合ヶ丘", "station_key": "Shin_Yurigaoka", "time": "18:42" },
+      { "station": "新宿", "station_key": "Shinjuku", "time": "19:07" }
+    ]
+  },
+  {
+    "direction": "平日上り",
+    "train_name": "はこね18号",
+    "stops": [
+      { "station": "箱根湯本", "station_key": "Hakone_Yumoto", "time": "17:46" },
+      { "station": "小田原", "station_key": "Odawara", "time": "18:03" },
+      { "station": "伊勢原", "station_key": "Isehara", "time": "18:30" },
+      { "station": "海老名", "station_key": "Ebina", "time": "18:41" },
+      { "station": "町田", "station_key": "Machida", "time": "18:52" },
+      { "station": "新宿", "station_key": "Shinjuku", "time": "19:26" }
+    ]
+  },
+  {
+    "direction": "平日上り",
+    "train_name": "えのしま4号",
+    "stops": [
+      { "station": "片瀬江ノ島", "station_key": "Katase_Enoshima", "time": "18:38" },
+      { "station": "藤沢", "station_key": "Fujisawa", "time": "18:49" },
+      { "station": "大和", "station_key": "Yamato", "time": "19:05" },
+      { "station": "相模大野", "station_key": "Sagami_Ono", "time": "19:12" },
+      { "station": "新百合ヶ丘", "station_key": "Shin_Yurigaoka", "time": "19:23" },
+      { "station": "新宿", "station_key": "Shinjuku", "time": "19:48" }
+    ]
+  },
+  {
+    "direction": "平日上り",
+    "train_name": "はこね20号",
+    "stops": [
+      { "station": "箱根湯本", "station_key": "Hakone_Yumoto", "time": "18:36" },
+      { "station": "小田原", "station_key": "Odawara", "time": "18:51" },
+      { "station": "秦野", "station_key": "Hadano", "time": "19:09" },
+      { "station": "本厚木", "station_key": "Hon_Atsugi", "time": "19:22" },
+      { "station": "町田", "station_key": "Machida", "time": "19:35" },
+      { "station": "新宿", "station_key": "Shinjuku", "time": "20:06" }
+    ]
+  },
+  {
+    "direction": "平日上り",
+    "train_name": "さがみ58号",
+    "stops": [
+      { "station": "小田原", "station_key": "Odawara", "time": "19:11" },
+      { "station": "伊勢原", "station_key": "Isehara", "time": "19:35" },
+      { "station": "海老名", "station_key": "Ebina", "time": "19:43" },
+      { "station": "町田", "station_key": "Machida", "time": "19:54" },
+      { "station": "新宿", "station_key": "Shinjuku", "time": "20:26" }
+    ]
+  },
+  {
+    "direction": "平日上り",
+    "train_name": "えのしま6号",
+    "stops": [
+      { "station": "片瀬江ノ島", "station_key": "Katase_Enoshima", "time": "19:39" },
+      { "station": "藤沢", "station_key": "Fujisawa", "time": "19:49" },
+      { "station": "大和", "station_key": "Yamato", "time": "20:05" },
+      { "station": "相模大野", "station_key": "Sagami_Ono", "time": "20:12" },
+      { "station": "新百合ヶ丘", "station_key": "Shin_Yurigaoka", "time": "20:24" },
+      { "station": "新宿", "station_key": "Shinjuku", "time": "20:48" }
+    ]
+  },
+  {
+    "direction": "平日上り",
+    "train_name": "はこね22号",
+    "stops": [
+      { "station": "箱根湯本", "station_key": "Hakone_Yumoto", "time": "19:50" },
+      { "station": "小田原", "station_key": "Odawara", "time": "20:07" },
+      { "station": "伊勢原", "station_key": "Isehara", "time": "20:33" },
+      { "station": "海老名", "station_key": "Ebina", "time": "20:42" },
+      { "station": "町田", "station_key": "Machida", "time": "20:52" },
+      { "station": "新宿", "station_key": "Shinjuku", "time": "21:26" }
+    ]
+  },
+  {
+    "direction": "平日上り",
+    "train_name": "さがみ60号",
+    "stops": [
+      { "station": "小田原", "station_key": "Odawara", "time": "20:52" },
+      { "station": "秦野", "station_key": "Hadano", "time": "21:10" },
+      { "station": "本厚木", "station_key": "Hon_Atsugi", "time": "21:23" },
+      { "station": "相模大野", "station_key": "Sagami_Ono", "time": "21:34" },
+      { "station": "新百合ヶ丘", "station_key": "Shin_Yurigaoka", "time": "21:44" },
+      { "station": "新宿", "station_key": "Shinjuku", "time": "22:04" }
+    ]
+  },
+  {
+    "direction": "平日上り",
+    "train_name": "さがみ92号",
+    "stops": [
+      { "station": "小田原", "station_key": "Odawara", "time": "21:34" },
+      { "station": "秦野", "station_key": "Hadano", "time": "21:51" },
+      { "station": "伊勢原", "station_key": "Isehara", "time": "21:59" },
+      { "station": "本厚木", "station_key": "Hon_Atsugi", "time": "22:06" },
+      { "station": "海老名", "station_key": "Ebina", "time": "22:10" },
+      { "station": "町田", "station_key": "Machida", "time": "22:21" },
+      { "station": "新百合ヶ丘", "station_key": "Shin_Yurigaoka", "time": "22:29" },
+      { "station": "新宿", "station_key": "Shinjuku", "time": "22:48" }
+    ]
+  },
+  {
+    "direction": "平日下り",
+    "train_name": "ふじさん1号",
+    "stops": [
+      { "station": "新宿", "station_key": "Shinjuku", "time": "6:40" },
+      { "station": "新百合ヶ丘", "station_key": "Shin_Yurigaoka", "time": "7:00" },
+      { "station": "相模大野", "station_key": "Sagami_Ono", "time": "7:09" },
+      { "station": "本厚木", "station_key": "Hon_Atsugi", "time": "7:21" },
+      { "station": "秦野", "station_key": "Hadano", "time": "7:35" },
+      { "station": "松田", "station_key": "Matsuda", "time": "7:47" },
+      { "station": "駿河小山", "station_key": "Suruga_Oyama", "time": "8:00" },
+      { "station": "御殿場", "station_key": "Gotemba", "time": "8:13" }
+    ]
+  },
+  {
+    "direction": "平日下り",
+    "train_name": "さがみ91号",
+    "stops": [
+      { "station": "新宿", "station_key": "Shinjuku", "time": "7:00" },
+      { "station": "新百合ヶ丘", "station_key": "Shin_Yurigaoka", "time": "7:19" },
+      { "station": "町田", "station_key": "Machida", "time": "7:28" },
+      { "station": "海老名", "station_key": "Ebina", "time": "7:39" },
+      { "station": "本厚木", "station_key": "Hon_Atsugi", "time": "7:44" },
+      { "station": "伊勢原", "station_key": "Isehara", "time": "7:50" },
+      { "station": "秦野", "station_key": "Hadano", "time": "7:59" },
+      { "station": "小田原", "station_key": "Odawara", "time": "8:15" }
+    ]
+  },
+  {
+    "direction": "平日下り",
+    "train_name": "はこね41号",
+    "stops": [
+      { "station": "新宿", "station_key": "Shinjuku", "time": "7:37" },
+      { "station": "新百合ヶ丘", "station_key": "Shin_Yurigaoka", "time": "8:10" },
+      { "station": "相模大野", "station_key": "Sagami_Ono", "time": "8:22" },
+      { "station": "本厚木", "station_key": "Hon_Atsugi", "time": "8:33" },
+      { "station": "伊勢原", "station_key": "Isehara", "time": "8:39" },
+      { "station": "秦野", "station_key": "Hadano", "time": "8:48" },
+      { "station": "小田原", "station_key": "Odawara", "time": "9:05" },
+      { "station": "箱根湯本", "station_key": "Hakone_Yumoto", "time": "9:22" }
+    ]
+  },
+  {
+    "direction": "平日下り",
+    "train_name": "はこね21号",
+    "stops": [
+      { "station": "新宿", "station_key": "Shinjuku", "time": "8:11" },
+      { "station": "町田", "station_key": "Machida", "time": "8:51" },
+      { "station": "海老名", "station_key": "Ebina", "time": "9:02" },
+      { "station": "本厚木", "station_key": "Hon_Atsugi", "time": "9:07" },
+      { "station": "秦野", "station_key": "Hadano", "time": "9:20" },
+      { "station": "小田原", "station_key": "Odawara", "time": "9:36" },
+      { "station": "箱根湯本", "station_key": "Hakone_Yumoto", "time": "9:53" }
+    ]
+  },
+  {
+    "direction": "平日下り",
+    "train_name": "はこね1号",
+    "stops": [
+      { "station": "新宿", "station_key": "Shinjuku", "time": "8:31" },
+      { "station": "新百合ヶ丘", "station_key": "Shin_Yurigaoka", "time": "9:02" },
+      { "station": "相模大野", "station_key": "Sagami_Ono", "time": "9:13" },
+      { "station": "本厚木", "station_key": "Hon_Atsugi", "time": "9:25" },
+      { "station": "秦野", "station_key": "Hadano", "time": "9:39" },
+      { "station": "小田原", "station_key": "Odawara", "time": "9:55" },
+      { "station": "箱根湯本", "station_key": "Hakone_Yumoto", "time": "10:18" }
+    ]
+  },
+  {
+    "direction": "平日下り",
+    "train_name": "はこね71号",
+    "stops": [
+      { "station": "新宿", "station_key": "Shinjuku", "time": "9:20" },
+      { "station": "新百合ヶ丘", "station_key": "Shin_Yurigaoka", "time": "9:43" },
+      { "station": "町田", "station_key": "Machida", "time": "9:52" },
+      { "station": "海老名", "station_key": "Ebina", "time": "10:04" },
+      { "station": "本厚木", "station_key": "Hon_Atsugi", "time": "10:09" },
+      { "station": "伊勢原", "station_key": "Isehara", "time": "10:15" },
+      { "station": "秦野", "station_key": "Hadano", "time": "10:23" },
+      { "station": "小田原", "station_key": "Odawara", "time": "10:40" },
+      { "station": "箱根湯本", "station_key": "Hakone_Yumoto", "time": "10:55" }
+    ]
+  },
+  {
+    "direction": "平日下り",
+    "train_name": "さがみ51号",
+    "stops": [
+      { "station": "新宿", "station_key": "Shinjuku", "time": "9:40" },
+      { "station": "新百合ヶ丘", "station_key": "Shin_Yurigaoka", "time": "10:05" },
+      { "station": "相模大野", "station_key": "Sagami_Ono", "time": "10:15" },
+      { "station": "本厚木", "station_key": "Hon_Atsugi", "time": "10:29" },
+      { "station": "秦野", "station_key": "Hadano", "time": "10:41" },
+      { "station": "小田原", "station_key": "Odawara", "time": "10:58" }
+    ]
+  },
+  {
+    "direction": "平日下り",
+    "train_name": "はこね3号",
+    "stops": [
+      { "station": "新宿", "station_key": "Shinjuku", "time": "10:00" },
+      { "station": "町田", "station_key": "Machida", "time": "10:30" },
+      { "station": "海老名", "station_key": "Ebina", "time": "10:41" },
+      { "station": "伊勢原", "station_key": "Isehara", "time": "10:49" },
+      { "station": "小田原", "station_key": "Odawara", "time": "11:13" },
+      { "station": "箱根湯本", "station_key": "Hakone_Yumoto", "time": "11:27" }
+    ]
+  },
+  {
+    "direction": "平日下り",
+    "train_name": "メトロはこね21号",
+    "stops": [
+      { "station": "成城学園前", "station_key": "Seijogakuen_Mae", "time": "10:32" },
+      { "station": "町田", "station_key": "Machida", "time": "10:50" },
+      { "station": "本厚木", "station_key": "Hon_Atsugi", "time": "11:04" },
+      { "station": "伊勢原", "station_key": "Isehara", "time": "11:10" },
+      { "station": "小田原", "station_key": "Odawara", "time": "11:33" },
+      { "station": "箱根湯本", "station_key": "Hakone_Yumoto", "time": "11:48" }
+    ]
+  },
+  {
+    "direction": "平日下り",
+    "train_name": "ふじさん3号",
+    "stops": [
+      { "station": "新宿", "station_key": "Shinjuku", "time": "10:40" },
+      { "station": "新百合ヶ丘", "station_key": "Shin_Yurigaoka", "time": "11:00" },
+      { "station": "相模大野", "station_key": "Sagami_Ono", "time": "11:12" },
+      { "station": "本厚木", "station_key": "Hon_Atsugi", "time": "11:23" },
+      { "station": "秦野", "station_key": "Hadano", "time": "11:38" },
+      { "station": "松田", "station_key": "Matsuda", "time": "11:58" },
+      { "station": "駿河小山", "station_key": "Suruga_Oyama", "time": "12:11" },
+      { "station": "御殿場", "station_key": "Gotemba", "time": "12:24" }
+    ]
+  },
+  {
+    "direction": "平日下り",
+    "train_name": "はこね5号",
+    "stops": [
+      { "station": "新宿", "station_key": "Shinjuku", "time": "11:00" },
+      { "station": "町田", "station_key": "Machida", "time": "11:28" },
+      { "station": "海老名", "station_key": "Ebina", "time": "11:38" },
+      { "station": "伊勢原", "station_key": "Isehara", "time": "11:47" },
+      { "station": "小田原", "station_key": "Odawara", "time": "12:10" },
+      { "station": "箱根湯本", "station_key": "Hakone_Yumoto", "time": "12:25" }
+    ]
+  },
+  {
+    "direction": "平日下り",
+    "train_name": "はこね23号",
+    "stops": [
+      { "station": "新宿", "station_key": "Shinjuku", "time": "11:20" },
+      { "station": "町田", "station_key": "Machida", "time": "11:48" },
+      { "station": "海老名", "station_key": "Ebina", "time": "11:58" },
+      { "station": "本厚木", "station_key": "Hon_Atsugi", "time": "12:03" },
+      { "station": "秦野", "station_key": "Hadano", "time": "12:17" },
+      { "station": "小田原", "station_key": "Odawara", "time": "12:33" },
+      { "station": "箱根湯本", "station_key": "Hakone_Yumoto", "time": "12:53" }
+    ]
+  },
+  {
+    "direction": "平日下り",
+    "train_name": "はこね7号",
+    "stops": [
+      { "station": "新宿", "station_key": "Shinjuku", "time": "12:00" },
+      { "station": "町田", "station_key": "Machida", "time": "12:28" },
+      { "station": "海老名", "station_key": "Ebina", "time": "12:38" },
+      { "station": "伊勢原", "station_key": "Isehara", "time": "12:47" },
+      { "station": "小田原", "station_key": "Odawara", "time": "13:10" },
+      { "station": "箱根湯本", "station_key": "Hakone_Yumoto", "time": "13:24" }
+    ]
+  },
+  {
+    "direction": "平日下り",
+    "train_name": "はこね25号",
+    "stops": [
+      { "station": "新宿", "station_key": "Shinjuku", "time": "12:20" },
+      { "station": "町田", "station_key": "Machida", "time": "12:48" },
+      { "station": "海老名", "station_key": "Ebina", "time": "12:58" },
+      { "station": "本厚木", "station_key": "Hon_Atsugi", "time": "13:03" },
+      { "station": "秦野", "station_key": "Hadano", "time": "13:17" },
+      { "station": "小田原", "station_key": "Odawara", "time": "13:33" },
+      { "station": "箱根湯本", "station_key": "Hakone_Yumoto", "time": "13:47" }
+    ]
+  },
+  {
+    "direction": "平日下り",
+    "train_name": "はこね9号",
+    "stops": [
+      { "station": "新宿", "station_key": "Shinjuku", "time": "13:00" },
+      { "station": "町田", "station_key": "Machida", "time": "13:28" },
+      { "station": "海老名", "station_key": "Ebina", "time": "13:38" },
+      { "station": "伊勢原", "station_key": "Isehara", "time": "13:47" },
+      { "station": "小田原", "station_key": "Odawara", "time": "14:10" },
+      { "station": "箱根湯本", "station_key": "Hakone_Yumoto", "time": "14:30" }
+    ]
+  },
+  {
+    "direction": "平日下り",
+    "train_name": "はこね27号",
+    "stops": [
+      { "station": "新宿", "station_key": "Shinjuku", "time": "13:20" },
+      { "station": "町田", "station_key": "Machida", "time": "13:48" },
+      { "station": "海老名", "station_key": "Ebina", "time": "13:58" },
+      { "station": "本厚木", "station_key": "Hon_Atsugi", "time": "14:03" },
+      { "station": "秦野", "station_key": "Hadano", "time": "14:17" },
+      { "station": "小田原", "station_key": "Odawara", "time": "14:33" },
+      { "station": "箱根湯本", "station_key": "Hakone_Yumoto", "time": "14:56" }
+    ]
+  },
+  {
+    "direction": "平日下り",
+    "train_name": "はこね11号",
+    "stops": [
+      { "station": "新宿", "station_key": "Shinjuku", "time": "14:00" },
+      { "station": "町田", "station_key": "Machida", "time": "14:28" },
+      { "station": "海老名", "station_key": "Ebina", "time": "14:38" },
+      { "station": "伊勢原", "station_key": "Isehara", "time": "14:47" },
+      { "station": "小田原", "station_key": "Odawara", "time": "15:10" },
+      { "station": "箱根湯本", "station_key": "Hakone_Yumoto", "time": "15:27" }
+    ]
+  },
+  {
+    "direction": "平日下り",
+    "train_name": "さがみ53号",
+    "stops": [
+      { "station": "新宿", "station_key": "Shinjuku", "time": "14:20" },
+      { "station": "新百合ヶ丘", "station_key": "Shin_Yurigaoka", "time": "14:40" },
+      { "station": "相模大野", "station_key": "Sagami_Ono", "time": "14:51" },
+      { "station": "本厚木", "station_key": "Hon_Atsugi", "time": "15:03" },
+      { "station": "秦野", "station_key": "Hadano", "time": "15:17" },
+      { "station": "小田原", "station_key": "Odawara", "time": "15:34" }
+    ]
+  },
+  {
+    "direction": "平日下り",
+    "train_name": "ふじさん5号",
+    "stops": [
+      { "station": "新宿", "station_key": "Shinjuku", "time": "14:40" },
+      { "station": "新百合ヶ丘", "station_key": "Shin_Yurigaoka", "time": "15:00" },
+      { "station": "相模大野", "station_key": "Sagami_Ono", "time": "15:12" },
+      { "station": "本厚木", "station_key": "Hon_Atsugi", "time": "15:23" },
+      { "station": "秦野", "station_key": "Hadano", "time": "15:37" },
+      { "station": "松田", "station_key": "Matsuda", "time": "15:57" },
+      { "station": "御殿場", "station_key": "Gotemba", "time": "16:21" }
+    ]
+  },
+  {
+    "direction": "平日下り",
+    "train_name": "はこね13号",
+    "stops": [
+      { "station": "新宿", "station_key": "Shinjuku", "time": "15:00" },
+      { "station": "町田", "station_key": "Machida", "time": "15:28" },
+      { "station": "海老名", "station_key": "Ebina", "time": "15:38" },
+      { "station": "伊勢原", "station_key": "Isehara", "time": "15:47" },
+      { "station": "小田原", "station_key": "Odawara", "time": "16:10" },
+      { "station": "箱根湯本", "station_key": "Hakone_Yumoto", "time": "16:25" }
+    ]
+  },
+  {
+    "direction": "平日下り",
+    "train_name": "さがみ55号",
+    "stops": [
+      { "station": "新宿", "station_key": "Shinjuku", "time": "15:20" },
+      { "station": "新百合ヶ丘", "station_key": "Shin_Yurigaoka", "time": "15:40" },
+      { "station": "相模大野", "station_key": "Sagami_Ono", "time": "15:52" },
+      { "station": "本厚木", "station_key": "Hon_Atsugi", "time": "16:03" },
+      { "station": "秦野", "station_key": "Hadano", "time": "16:17" },
+      { "station": "小田原", "station_key": "Odawara", "time": "16:33" }
+    ]
+  },
+  {
+    "direction": "平日下り",
+    "train_name": "さがみ57号",
+    "stops": [
+      { "station": "新宿", "station_key": "Shinjuku", "time": "15:40" },
+      { "station": "町田", "station_key": "Machida", "time": "16:08" },
+      { "station": "本厚木", "station_key": "Hon_Atsugi", "time": "16:19" }
+    ]
+  },
+  {
+    "direction": "平日下り",
+    "train_name": "はこね29号",
+    "stops": [
+      { "station": "新宿", "station_key": "Shinjuku", "time": "16:00" },
+      { "station": "町田", "station_key": "Machida", "time": "16:28" },
+      { "station": "海老名", "station_key": "Ebina", "time": "16:38" },
+      { "station": "本厚木", "station_key": "Hon_Atsugi", "time": "16:43" },
+      { "station": "秦野", "station_key": "Hadano", "time": "16:57" },
+      { "station": "小田原", "station_key": "Odawara", "time": "17:15" },
+      { "station": "箱根湯本", "station_key": "Hakone_Yumoto", "time": "17:37" }
+    ]
+  },
+  {
+    "direction": "平日下り",
+    "train_name": "えのしま1号",
+    "stops": [
+      { "station": "新宿", "station_key": "Shinjuku", "time": "16:20" },
+      { "station": "新百合ヶ丘", "station_key": "Shin_Yurigaoka", "time": "16:41" },
+      { "station": "相模大野", "station_key": "Sagami_Ono", "time": "16:52" },
+      { "station": "大和", "station_key": "Yamato", "time": "17:01" },
+      { "station": "藤沢", "station_key": "Fujisawa", "time": "17:15" },
+      { "station": "片瀬江ノ島", "station_key": "Katase_Enoshima", "time": "17:27" }
+    ]
+  },
+  {
+    "direction": "平日下り",
+    "train_name": "さがみ59号",
+    "stops": [
+      { "station": "新宿", "station_key": "Shinjuku", "time": "16:40" },
+      { "station": "町田", "station_key": "Machida", "time": "17:09" },
+      { "station": "本厚木", "station_key": "Hon_Atsugi", "time": "17:20" }
+    ]
+  },
+  {
+    "direction": "平日下り",
+    "train_name": "ホームウェイ1号",
+    "stops": [
+      { "station": "新宿", "station_key": "Shinjuku", "time": "17:00" },
+      { "station": "町田", "station_key": "Machida", "time": "17:29" },
+      { "station": "海老名", "station_key": "Ebina", "time": "17:39" },
+      { "station": "本厚木", "station_key": "Hon_Atsugi", "time": "17:44" },
+      { "station": "秦野", "station_key": "Hadano", "time": "17:57" },
+      { "station": "小田原", "station_key": "Odawara", "time": "18:13" },
+      { "station": "箱根湯本", "station_key": "Hakone_Yumoto", "time": "18:28" }
+    ]
+  },
+  {
+    "direction": "平日下り",
+    "train_name": "ホームウェイ81号",
+    "stops": [
+      { "station": "新宿", "station_key": "Shinjuku", "time": "17:20" },
+      { "station": "新百合ヶ丘", "station_key": "Shin_Yurigaoka", "time": "17:42" },
+      { "station": "相模大野", "station_key": "Sagami_Ono", "time": "17:55" },
+      { "station": "大和", "station_key": "Yamato", "time": "18:04" },
+      { "station": "藤沢", "station_key": "Fujisawa", "time": "18:17" },
+      { "station": "片瀬江ノ島", "station_key": "Katase_Enoshima", "time": "18:25" }
+    ]
+  },
+  {
+    "direction": "平日下り",
+    "train_name": "ホームウェイ3号",
+    "stops": [
+      { "station": "新宿", "station_key": "Shinjuku", "time": "17:40" },
+      { "station": "町田", "station_key": "Machida", "time": "18:12" },
+      { "station": "海老名", "station_key": "Ebina", "time": "18:24" },
+      { "station": "本厚木", "station_key": "Hon_Atsugi", "time": "18:28" },
+      { "station": "秦野", "station_key": "Hadano", "time": "18:41" },
+      { "station": "小田原", "station_key": "Odawara", "time": "19:00" }
+    ]
+  },
+  {
+    "direction": "平日下り",
+    "train_name": "メトロホームウェイ41号",
+    "stops": [
+      { "station": "成城学園前", "station_key": "Seijogakuen_Mae", "time": "18:03" },
+      { "station": "新百合ヶ丘", "station_key": "Shin_Yurigaoka", "time": "18:14" },
+      { "station": "町田", "station_key": "Machida", "time": "18:24" },
+      { "station": "海老名", "station_key": "Ebina", "time": "18:35" },
+      { "station": "本厚木", "station_key": "Hon_Atsugi", "time": "18:38" }
+    ]
+  },
+  {
+    "direction": "平日下り",
+    "train_name": "ホームウェイ5号",
+    "stops": [
+      { "station": "新宿", "station_key": "Shinjuku", "time": "18:00" },
+      { "station": "町田", "station_key": "Machida", "time": "18:32" },
+      { "station": "海老名", "station_key": "Ebina", "time": "18:45" },
+      { "station": "本厚木", "station_key": "Hon_Atsugi", "time": "18:49" },
+      { "station": "秦野", "station_key": "Hadano", "time": "19:03" },
+      { "station": "小田原", "station_key": "Odawara", "time": "19:19" },
+      { "station": "箱根湯本", "station_key": "Hakone_Yumoto", "time": "19:40" }
+    ]
+  },
+  {
+    "direction": "平日下り",
+    "train_name": "ホームウェイ83号",
+    "stops": [
+      { "station": "新宿", "station_key": "Shinjuku", "time": "18:20" },
+      { "station": "新百合ヶ丘", "station_key": "Shin_Yurigaoka", "time": "18:45" },
+      { "station": "相模大野", "station_key": "Sagami_Ono", "time": "18:56" },
+      { "station": "大和", "station_key": "Yamato", "time": "19:06" },
+      { "station": "藤沢", "station_key": "Fujisawa", "time": "19:20" },
+      { "station": "片瀬江ノ島", "station_key": "Katase_Enoshima", "time": "19:28" }
+    ]
+  },
+  {
+    "direction": "平日下り",
+    "train_name": "ホームウェイ7号",
+    "stops": [
+      { "station": "新宿", "station_key": "Shinjuku", "time": "18:40" },
+      { "station": "町田", "station_key": "Machida", "time": "19:13" },
+      { "station": "海老名", "station_key": "Ebina", "time": "19:25" },
+      { "station": "本厚木", "station_key": "Hon_Atsugi", "time": "19:30" },
+      { "station": "秦野", "station_key": "Hadano", "time": "19:42" }
+    ]
+  },
+  {
+    "direction": "平日下り",
+    "train_name": "メトロホームウェイ43号",
+    "stops": [
+      { "station": "成城学園前", "station_key": "Seijogakuen_Mae", "time": "19:03" },
+      { "station": "新百合ヶ丘", "station_key": "Shin_Yurigaoka", "time": "19:14" },
+      { "station": "町田", "station_key": "Machida", "time": "19:24" },
+      { "station": "海老名", "station_key": "Ebina", "time": "19:35" },
+      { "station": "本厚木", "station_key": "Hon_Atsugi", "time": "19:38" }
+    ]
+  },
+  {
+    "direction": "平日下り",
+    "train_name": "ホームウェイ9号",
+    "stops": [
+      { "station": "新宿", "station_key": "Shinjuku", "time": "19:00" },
+      { "station": "町田", "station_key": "Machida", "time": "19:32" },
+      { "station": "海老名", "station_key": "Ebina", "time": "19:45" },
+      { "station": "本厚木", "station_key": "Hon_Atsugi", "time": "19:49" },
+      { "station": "秦野", "station_key": "Hadano", "time": "20:03" },
+      { "station": "小田原", "station_key": "Odawara", "time": "20:19" }
+    ]
+  },
+  {
+    "direction": "平日下り",
+    "train_name": "ホームウェイ85号",
+    "stops": [
+      { "station": "新宿", "station_key": "Shinjuku", "time": "19:20" },
+      { "station": "新百合ヶ丘", "station_key": "Shin_Yurigaoka", "time": "19:45" },
+      { "station": "相模大野", "station_key": "Sagami_Ono", "time": "19:56" },
+      { "station": "大和", "station_key": "Yamato", "time": "20:05" },
+      { "station": "藤沢", "station_key": "Fujisawa", "time": "20:20" }
+    ]
+  },
+  {
+    "direction": "平日下り",
+    "train_name": "ホームウェイ11号",
+    "stops": [
+      { "station": "新宿", "station_key": "Shinjuku", "time": "19:40" },
+      { "station": "町田", "station_key": "Machida", "time": "20:14" },
+      { "station": "海老名", "station_key": "Ebina", "time": "20:25" },
+      { "station": "本厚木", "station_key": "Hon_Atsugi", "time": "20:30" },
+      { "station": "秦野", "station_key": "Hadano", "time": "20:42" }
+    ]
+  },
+  {
+    "direction": "平日下り",
+    "train_name": "メトロホームウェイ45号",
+    "stops": [
+      { "station": "成城学園前", "station_key": "Seijogakuen_Mae", "time": "20:03" },
+      { "station": "新百合ヶ丘", "station_key": "Shin_Yurigaoka", "time": "20:14" },
+      { "station": "町田", "station_key": "Machida", "time": "20:24" },
+      { "station": "海老名", "station_key": "Ebina", "time": "20:35" },
+      { "station": "本厚木", "station_key": "Hon_Atsugi", "time": "20:38" }
+    ]
+  },
+  {
+    "direction": "平日下り",
+    "train_name": "ホームウェイ13号",
+    "stops": [
+      { "station": "新宿", "station_key": "Shinjuku", "time": "20:00" },
+      { "station": "町田", "station_key": "Machida", "time": "20:32" },
+      { "station": "海老名", "station_key": "Ebina", "time": "20:45" },
+      { "station": "本厚木", "station_key": "Hon_Atsugi", "time": "20:49" },
+      { "station": "秦野", "station_key": "Hadano", "time": "21:03" },
+      { "station": "小田原", "station_key": "Odawara", "time": "21:21" }
+    ]
+  },
+  {
+    "direction": "平日下り",
+    "train_name": "ホームウェイ87号",
+    "stops": [
+      { "station": "新宿", "station_key": "Shinjuku", "time": "20:20" },
+      { "station": "新百合ヶ丘", "station_key": "Shin_Yurigaoka", "time": "20:45" },
+      { "station": "相模大野", "station_key": "Sagami_Ono", "time": "20:56" },
+      { "station": "大和", "station_key": "Yamato", "time": "21:05" },
+      { "station": "藤沢", "station_key": "Fujisawa", "time": "21:20" }
+    ]
+  },
+  {
+    "direction": "平日下り",
+    "train_name": "ホームウェイ15号",
+    "stops": [
+      { "station": "新宿", "station_key": "Shinjuku", "time": "20:40" },
+      { "station": "町田", "station_key": "Machida", "time": "21:12" },
+      { "station": "海老名", "station_key": "Ebina", "time": "21:24" },
+      { "station": "本厚木", "station_key": "Hon_Atsugi", "time": "21:28" },
+      { "station": "秦野", "station_key": "Hadano", "time": "21:40" }
+    ]
+  },
+  {
+    "direction": "平日下り",
+    "train_name": "メトロホームウェイ47号",
+    "stops": [
+      { "station": "成城学園前", "station_key": "Seijogakuen_Mae", "time": "21:03" },
+      { "station": "新百合ヶ丘", "station_key": "Shin_Yurigaoka", "time": "21:14" },
+      { "station": "町田", "station_key": "Machida", "time": "21:24" },
+      { "station": "海老名", "station_key": "Ebina", "time": "21:35" },
+      { "station": "本厚木", "station_key": "Hon_Atsugi", "time": "21:38" }
+    ]
+  },
+  {
+    "direction": "平日下り",
+    "train_name": "ホームウェイ17号",
+    "stops": [
+      { "station": "新宿", "station_key": "Shinjuku", "time": "21:00" },
+      { "station": "町田", "station_key": "Machida", "time": "21:32" },
+      { "station": "海老名", "station_key": "Ebina", "time": "21:45" },
+      { "station": "本厚木", "station_key": "Hon_Atsugi", "time": "21:49" },
+      { "station": "秦野", "station_key": "Hadano", "time": "22:02" }
+    ]
+  },
+  {
+    "direction": "平日下り",
+    "train_name": "ホームウェイ89号",
+    "stops": [
+      { "station": "新宿", "station_key": "Shinjuku", "time": "21:20" },
+      { "station": "新百合ヶ丘", "station_key": "Shin_Yurigaoka", "time": "21:42" },
+      { "station": "相模大野", "station_key": "Sagami_Ono", "time": "21:55" },
+      { "station": "大和", "station_key": "Yamato", "time": "22:05" },
+      { "station": "藤沢", "station_key": "Fujisawa", "time": "22:18" }
+    ]
+  },
+  {
+    "direction": "平日下り",
+    "train_name": "ホームウェイ19号",
+    "stops": [
+      { "station": "新宿", "station_key": "Shinjuku", "time": "21:40" },
+      { "station": "町田", "station_key": "Machida", "time": "22:11" },
+      { "station": "海老名", "station_key": "Ebina", "time": "22:21" },
+      { "station": "本厚木", "station_key": "Hon_Atsugi", "time": "22:26" },
+      { "station": "秦野", "station_key": "Hadano", "time": "22:40" },
+      { "station": "小田原", "station_key": "Odawara", "time": "22:56" }
+    ]
+  },
+  {
+    "direction": "平日下り",
+    "train_name": "メトロホームウェイ49号",
+    "stops": [
+      { "station": "成城学園前", "station_key": "Seijogakuen_Mae", "time": "21:59" },
+      { "station": "新百合ヶ丘", "station_key": "Shin_Yurigaoka", "time": "22:13" },
+      { "station": "町田", "station_key": "Machida", "time": "22:22" },
+      { "station": "海老名", "station_key": "Ebina", "time": "22:33" },
+      { "station": "本厚木", "station_key": "Hon_Atsugi", "time": "22:36" }
+    ]
+  },
+  {
+    "direction": "平日下り",
+    "train_name": "ホームウェイ21号",
+    "stops": [
+      { "station": "新宿", "station_key": "Shinjuku", "time": "22:00" },
+      { "station": "町田", "station_key": "Machida", "time": "22:31" },
+      { "station": "海老名", "station_key": "Ebina", "time": "22:43" },
+      { "station": "本厚木", "station_key": "Hon_Atsugi", "time": "22:48" },
+      { "station": "秦野", "station_key": "Hadano", "time": "23:01" }
+    ]
+  },
+  {
+    "direction": "平日下り",
+    "train_name": "ホームウェイ23号",
+    "stops": [
+      { "station": "新宿", "station_key": "Shinjuku", "time": "22:20" },
+      { "station": "町田", "station_key": "Machida", "time": "22:51" },
+      { "station": "海老名", "station_key": "Ebina", "time": "23:01" },
+      { "station": "本厚木", "station_key": "Hon_Atsugi", "time": "23:05" }
+    ]
+  },
+  {
+    "direction": "平日下り",
+    "train_name": "ホームウェイ25号",
+    "stops": [
+      { "station": "新宿", "station_key": "Shinjuku", "time": "22:40" },
+      { "station": "町田", "station_key": "Machida", "time": "23:09" },
+      { "station": "海老名", "station_key": "Ebina", "time": "23:21" },
+      { "station": "本厚木", "station_key": "Hon_Atsugi", "time": "23:25" }
+    ]
+  },
+  {
+    "direction": "平日下り",
+    "train_name": "ホームウェイ27号",
+    "stops": [
+      { "station": "新宿", "station_key": "Shinjuku", "time": "23:05" },
+      { "station": "町田", "station_key": "Machida", "time": "23:34" },
+      { "station": "海老名", "station_key": "Ebina", "time": "23:45" },
+      { "station": "本厚木", "station_key": "Hon_Atsugi", "time": "23:48" }
+    ]
+  }
+]

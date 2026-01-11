@@ -1,0 +1,493 @@
+{
+    "metadata": {
+      "description": "京都市営地下鉄（烏丸線・東西線）の乗降客数、沿線特徴、学校スケジュール、車両扉別混雑度の統合データ",
+      "years_mapping": {
+        "29年度": 2017,
+        "30年度": 2018,
+        "元年度": 2019,
+        "2年度": 2020,
+        "3年度": 2021
+      }
+    },
+    "station_features": [
+      {
+        "station_code": "K01",
+        "station_name": "国際会館",
+        "line": "烏丸線",
+        "rent_avg_man_yen": 4.45,
+        "main_function": "会議・高級住宅",
+        "passenger_attributes": { "school": "◎ (精華大バス)", "tourism": "〇 (大原・会議)", "business": "◎" },
+        "notes": "国立京都国際会館、宝ヶ池公園"
+      },
+      {
+        "station_code": "K02",
+        "station_name": "松ヶ崎",
+        "line": "烏丸線",
+        "rent_avg_man_yen": 4.76,
+        "main_function": "住宅・学術",
+        "passenger_attributes": { "school": "◎ (工繊大)", "tourism": "△", "business": "〇" },
+        "notes": "五山送り火、ノートルダム"
+      },
+      {
+        "station_code": "K03",
+        "station_name": "北山",
+        "line": "烏丸線",
+        "rent_avg_man_yen": 5.74,
+        "main_function": "文化・商業",
+        "passenger_attributes": { "school": "〇 (府立大他)", "tourism": "〇 (植物園)", "business": "〇" },
+        "notes": "コンサートホール、おしゃれな街"
+      },
+      {
+        "station_code": "K04",
+        "station_name": "北大路",
+        "line": "烏丸線",
+        "rent_avg_man_yen": 4.92,
+        "main_function": "商業・交通",
+        "passenger_attributes": { "school": "◎ (乗換)", "tourism": "〇 (金閣寺)", "business": "◎" },
+        "notes": "バスターミナル、イオンモール"
+      },
+      {
+        "station_code": "K05",
+        "station_name": "鞍馬口",
+        "line": "烏丸線",
+        "rent_avg_man_yen": 5.09,
+        "main_function": "住居・旧市街",
+        "passenger_attributes": { "school": "〇 (同志社)", "tourism": "△", "business": "〇" },
+        "notes": "御霊神社、茶道資料館"
+      },
+      {
+        "station_code": "K06",
+        "station_name": "今出川",
+        "line": "烏丸線",
+        "rent_avg_man_yen": 5.5,
+        "main_function": "学術・歴史",
+        "passenger_attributes": { "school": "特 (同志社)", "tourism": "〇 (御所)", "business": "〇" },
+        "notes": "同志社大学直結、相国寺"
+      },
+      {
+        "station_code": "K07",
+        "station_name": "丸太町",
+        "line": "烏丸線",
+        "rent_avg_man_yen": 6.26,
+        "main_function": "行政・業務",
+        "passenger_attributes": { "school": "△", "tourism": "〇 (御所)", "business": "◎" },
+        "notes": "京都府庁、裁判所"
+      },
+      {
+        "station_code": "K08",
+        "station_name": "烏丸御池",
+        "line": "烏丸線",
+        "rent_avg_man_yen": 6.64,
+        "main_function": "業務・商業",
+        "passenger_attributes": { "school": "△", "tourism": "〇 (マンガM)", "business": "特" },
+        "notes": "東西線乗換、新風館、金融街"
+      },
+      {
+        "station_code": "K09",
+        "station_name": "四条",
+        "line": "烏丸線",
+        "rent_avg_man_yen": 6.74,
+        "main_function": "商業・金融",
+        "passenger_attributes": { "school": "〇 (乗換)", "tourism": "◎", "business": "特" },
+        "notes": "阪急烏丸乗換、大丸、繁華街"
+      },
+      {
+        "station_code": "K10",
+        "station_name": "五条",
+        "line": "烏丸線",
+        "rent_avg_man_yen": 6.6,
+        "main_function": "業務・住居",
+        "passenger_attributes": { "school": "△", "tourism": "△", "business": "◎" },
+        "notes": "東本願寺、オフィスビル"
+      },
+      {
+        "station_code": "K11",
+        "station_name": "京都",
+        "line": "烏丸線",
+        "rent_avg_man_yen": 6.64,
+        "main_function": "交通・商業",
+        "passenger_attributes": { "school": "特", "tourism": "特", "business": "特" },
+        "notes": "新幹線・JR・近鉄乗換、駅ビル"
+      },
+      {
+        "station_code": "K12",
+        "station_name": "九条",
+        "line": "烏丸線",
+        "rent_avg_man_yen": 6.64,
+        "main_function": "住居・宿泊",
+        "passenger_attributes": { "school": "△", "tourism": "〇 (ホテル)", "business": "〇" },
+        "notes": "南区役所、東寺アクセス"
+      },
+      {
+        "station_code": "K13",
+        "station_name": "十条",
+        "line": "烏丸線",
+        "rent_avg_man_yen": 6.82,
+        "main_function": "産業・業務",
+        "passenger_attributes": { "school": "△", "tourism": "△", "business": "〇" },
+        "notes": "任天堂関連、京都テルサ"
+      },
+      {
+        "station_code": "K14",
+        "station_name": "くいな橋",
+        "line": "烏丸線",
+        "rent_avg_man_yen": 5.88,
+        "main_function": "学術・行政",
+        "passenger_attributes": { "school": "◎ (龍谷大)", "tourism": "△", "business": "〇" },
+        "notes": "龍谷大学深草、運転免許試験場"
+      },
+      {
+        "station_code": "K15",
+        "station_name": "竹田",
+        "line": "烏丸線",
+        "rent_avg_man_yen": 5.37,
+        "main_function": "産業・交通",
+        "passenger_attributes": { "school": "△", "tourism": "〇 (通過)", "business": "◎" },
+        "notes": "近鉄乗換、パルスプラザ"
+      },
+      {
+        "station_code": "T01",
+        "station_name": "六地蔵",
+        "line": "東西線",
+        "main_function": "ベッドタウン",
+        "passenger_attributes": { "school": "〇", "tourism": "△", "business": "◎ (通勤始発)" },
+        "notes": "JR・京阪乗換、MOMOテラス"
+      },
+      {
+        "station_code": "T02",
+        "station_name": "石田",
+        "line": "東西線",
+        "main_function": "住居・医療",
+        "passenger_attributes": { "school": "△", "tourism": "△", "business": "〇" },
+        "notes": "武田総合病院"
+      },
+      {
+        "station_code": "T03",
+        "station_name": "醍醐",
+        "line": "東西線",
+        "main_function": "歴史・団地",
+        "passenger_attributes": { "school": "△", "tourism": "◎ (醍醐寺)", "business": "〇" },
+        "notes": "醍醐寺、パセオ・ダイゴロー"
+      },
+      {
+        "station_code": "T04",
+        "station_name": "小野",
+        "line": "東西線",
+        "main_function": "住居・歴史",
+        "passenger_attributes": { "school": "△", "tourism": "〇 (随心院)", "business": "〇" },
+        "notes": "随心院、勧修寺"
+      },
+      {
+        "station_code": "T05",
+        "station_name": "椥辻",
+        "line": "東西線",
+        "main_function": "行政・商業",
+        "passenger_attributes": { "school": "〇 (橘大バス)", "tourism": "△", "business": "〇" },
+        "notes": "山科区役所、イオンタウン"
+      },
+      {
+        "station_code": "T06",
+        "station_name": "東野",
+        "line": "東西線",
+        "main_function": "住居・交通",
+        "passenger_attributes": { "school": "△", "tourism": "△", "business": "〇" },
+        "notes": "国道1号線交点"
+      },
+      {
+        "station_code": "T07",
+        "station_name": "山科",
+        "line": "東西線",
+        "main_function": "広域交通・商",
+        "passenger_attributes": { "school": "〇", "tourism": "△", "business": "特" },
+        "notes": "JR・京阪乗換、ラクト山科"
+      },
+      {
+        "station_code": "T08",
+        "station_name": "御陵",
+        "line": "東西線",
+        "main_function": "交通・学術",
+        "passenger_attributes": { "school": "〇 (薬科大)", "tourism": "△", "business": "〇" },
+        "notes": "京津線直通、天智天皇陵"
+      },
+      {
+        "station_code": "T09",
+        "station_name": "蹴上",
+        "line": "東西線",
+        "main_function": "観光・ホテル",
+        "passenger_attributes": { "school": "△", "tourism": "特", "business": "〇" },
+        "notes": "南禅寺、動物園、都ホテル"
+      },
+      {
+        "station_code": "T10",
+        "station_name": "東山",
+        "line": "東西線",
+        "main_function": "文化・観光",
+        "passenger_attributes": { "school": "△", "tourism": "特", "business": "〇" },
+        "notes": "平安神宮、京セラ美術館"
+      },
+      {
+        "station_code": "T11",
+        "station_name": "三条京阪",
+        "line": "東西線",
+        "main_function": "交通・観光",
+        "passenger_attributes": { "school": "◎ (バス乗換)", "tourism": "◎", "business": "〇" },
+        "notes": "京阪乗換、バスターミナル"
+      },
+      {
+        "station_code": "T12",
+        "station_name": "京都市役所前",
+        "line": "東西線",
+        "main_function": "行政・商業",
+        "passenger_attributes": { "school": "△", "tourism": "〇", "business": "◎" },
+        "notes": "京都市役所、ゼスト御池"
+      },
+      {
+        "station_code": "T13",
+        "station_name": "烏丸御池",
+        "line": "東西線",
+        "main_function": "業務・商業",
+        "passenger_attributes": { "school": "△", "tourism": "〇", "business": "特" },
+        "notes": "烏丸線乗換"
+      },
+      {
+        "station_code": "T14",
+        "station_name": "二条城前",
+        "line": "東西線",
+        "main_function": "観光",
+        "passenger_attributes": { "school": "△", "tourism": "特", "business": "△" },
+        "notes": "二条城直結、ANAクラウンプラザ"
+      },
+      {
+        "station_code": "T15",
+        "station_name": "二条",
+        "line": "東西線",
+        "main_function": "学術・交通",
+        "passenger_attributes": { "school": "◎ (仏教/立命)", "tourism": "〇 (嵯峨野)", "business": "〇" },
+        "notes": "JR嵯峨野線乗換、BiVi二条"
+      },
+      {
+        "station_code": "T16",
+        "station_name": "西大路御池",
+        "line": "東西線",
+        "main_function": "産業・学術",
+        "passenger_attributes": { "school": "〇 (花園大)", "tourism": "△", "business": "◎" },
+        "notes": "島津製作所本社"
+      },
+      {
+        "station_code": "T17",
+        "station_name": "太秦天神川",
+        "line": "東西線",
+        "main_function": "行政・学術",
+        "passenger_attributes": { "school": "◎ (先端/外大)", "tourism": "◎ (嵐山)", "business": "〇" },
+        "notes": "嵐電乗換、右京区役所"
+      }
+    ],
+    "door_congestion": [
+      { "door_id": "1-1", "K01": 10, "K02": 2, "K03": 4, "K04": 6, "K05": 5, "K06": 4, "K07": 7, "K08": 5, "K09": 6, "K10": 3, "K11": 6, "K12": 5, "K13": 6, "K14": 7, "K15": 3 },
+      { "door_id": "1-2", "K01": 9.5, "K02": 3, "K03": 5, "K04": 7, "K05": 6, "K06": 5, "K07": 8, "K08": 6, "K09": 7, "K10": 4, "K11": 7, "K12": 6, "K13": 7, "K14": 8, "K15": 4 },
+      { "door_id": "1-3", "K01": 9, "K02": 4, "K03": 6, "K04": 8, "K05": 7, "K06": 6, "K07": 7, "K08": 7, "K09": 8, "K10": 5, "K11": 8, "K12": 7, "K13": 8, "K14": 7, "K15": 5 },
+      { "door_id": "1-4", "K01": 9, "K02": 5, "K03": 7, "K04": 8.5, "K05": 8, "K06": 7, "K07": 6, "K08": 8, "K09": 9, "K10": 6, "K11": 9, "K12": 8, "K13": 7, "K14": 6, "K15": 6 },
+      { "door_id": "2-1", "K01": 10, "K02": 6, "K03": 8, "K04": 8, "K05": 7, "K06": 8, "K07": 5, "K08": 9, "K09": 8, "K10": 7, "K11": 10, "K12": 7, "K13": 6, "K14": 5, "K15": 7 },
+      { "door_id": "2-2", "K01": 9, "K02": 7, "K03": 9, "K04": 7, "K05": 6, "K06": 9, "K07": 6, "K08": 8, "K09": 7.5, "K10": 8, "K11": 9.5, "K12": 6, "K13": 5, "K14": 6, "K15": 8 },
+      { "door_id": "2-3", "K01": 8, "K02": 8, "K03": 9.5, "K04": 7, "K05": 5, "K06": 10, "K07": 7, "K08": 7, "K09": 7, "K10": 9, "K11": 9, "K12": 5, "K13": 4, "K14": 7, "K15": 7 },
+      { "door_id": "2-4", "K01": 7, "K02": 7, "K03": 9, "K04": 8, "K05": 4, "K06": 9, "K07": 8, "K08": 6, "K09": 7.5, "K10": 8, "K11": 8.5, "K12": 4, "K13": 5, "K14": 8, "K15": 6 },
+      { "door_id": "3-1", "K01": 6.5, "K02": 6, "K03": 8, "K04": 8, "K05": 5, "K06": 8, "K07": 7, "K08": 6.5, "K09": 8, "K10": 7, "K11": 8, "K12": 5, "K13": 6, "K14": 7, "K15": 5 },
+      { "door_id": "3-2", "K01": 6, "K02": 5, "K03": 7, "K04": 8, "K05": 5, "K06": 7, "K07": 6, "K08": 7, "K09": 9, "K10": 6, "K11": 7.5, "K12": 6, "K13": 7, "K14": 6, "K15": 6 },
+      { "door_id": "3-3", "K01": 5.5, "K02": 4, "K03": 6, "K04": 7.5, "K05": 6, "K06": 6, "K07": 5, "K08": 7.5, "K09": 10, "K10": 5, "K11": 7.5, "K12": 7, "K13": 6, "K14": 5, "K15": 7 },
+      { "door_id": "3-4", "K01": 5, "K02": 5, "K03": 5, "K04": 7, "K05": 7, "K06": 5, "K07": 4, "K08": 7.5, "K09": 9.5, "K10": 4, "K11": 7.5, "K12": 6, "K13": 5, "K14": 4, "K15": 8 },
+      { "door_id": "4-1", "K01": 5.5, "K02": 6, "K03": 5, "K04": 7, "K05": 6, "K06": 4, "K07": 5, "K08": 7.5, "K09": 9, "K10": 5, "K11": 8, "K12": 5, "K13": 4, "K14": 5, "K15": 9 },
+      { "door_id": "4-2", "K01": 6, "K02": 6.5, "K03": 6, "K04": 7.5, "K05": 5, "K06": 5, "K07": 6, "K08": 8, "K09": 8, "K10": 6, "K11": 9, "K12": 4, "K13": 5, "K14": 6, "K15": 8 },
+      { "door_id": "4-3", "K01": 7, "K02": 7, "K03": 7, "K04": 8, "K05": 4, "K06": 6, "K07": 7, "K08": 8.5, "K09": 7.5, "K10": 7, "K11": 9.5, "K12": 5, "K13": 6, "K14": 7, "K15": 7 },
+      { "door_id": "4-4", "K01": 7, "K02": 6, "K03": 6.5, "K04": 8, "K05": 5, "K06": 7, "K07": 6.5, "K08": 9, "K09": 7, "K10": 6.5, "K11": 9, "K12": 6, "K13": 7, "K14": 6.5, "K15": 7 },
+      { "door_id": "5-1", "K01": 6.5, "K02": 6, "K03": 6, "K04": 8.5, "K05": 5, "K06": 6.5, "K07": 6, "K08": 8.5, "K09": 6.5, "K10": 6, "K11": 9, "K12": 6.5, "K13": 6.5, "K14": 6, "K15": 6.5 },
+      { "door_id": "5-2", "K01": 6, "K02": 7, "K03": 6, "K04": 9, "K05": 6, "K06": 6, "K07": 6, "K08": 8, "K09": 6, "K10": 6, "K11": 8.5, "K12": 7, "K13": 6, "K14": 5.5, "K15": 6 },
+      { "door_id": "5-3", "K01": 6, "K02": 8, "K03": 6.5, "K04": 10, "K05": 7, "K06": 5, "K07": 7, "K08": 8.5, "K09": 5.5, "K10": 7, "K11": 8, "K12": 6, "K13": 5, "K14": 6, "K15": 7 },
+      { "door_id": "5-4", "K01": 7, "K02": 9, "K03": 7, "K04": 9.5, "K05": 8, "K06": 6, "K07": 8, "K08": 9, "K09": 6, "K10": 8, "K11": 8, "K12": 5, "K13": 4, "K14": 7, "K15": 8 },
+      { "door_id": "6-1", "K01": 8, "K02": 8, "K03": 7.5, "K04": 9, "K05": 7, "K06": 7, "K07": 9, "K08": 8, "K09": 7, "K10": 7, "K11": 9, "K12": 5, "K13": 5, "K14": 8, "K15": 7 },
+      { "door_id": "6-2", "K01": 7.5, "K02": 7, "K03": 8, "K04": 8, "K05": 6, "K06": 8, "K07": 8, "K08": 7, "K09": 8, "K10": 6, "K11": 10, "K12": 6, "K13": 6, "K14": 9, "K15": 6 },
+      { "door_id": "6-3", "K01": 7, "K02": 6, "K03": 8.5, "K04": 7, "K05": 5, "K06": 7, "K07": 7, "K08": 6, "K09": 7, "K10": 5, "K11": 9, "K12": 7, "K13": 7, "K14": 10, "K15": 5 },
+      { "door_id": "6-4", "K01": 6, "K02": 5, "K03": 9, "K04": 7, "K05": 4, "K06": 6, "K07": 6, "K08": 5, "K09": 6, "K10": 4, "K11": 8, "K12": 8, "K13": 8, "K14": 9, "K15": 4 }
+    ],
+    "ridership_change_h29_vs_r03": [
+      { "station": "二条城前", "change_rate_percent": -47.42, "h29_total": 10348, "r03_total": 5441 },
+      { "station": "蹴 上", "change_rate_percent": -40.39, "h29_total": 11839, "r03_total": 7057 },
+      { "station": "東 山", "change_rate_percent": -39.97, "h29_total": 19336, "r03_total": 11608 },
+      { "station": "京 都", "change_rate_percent": -33.49, "h29_total": 125341, "r03_total": 83366 },
+      { "station": "烏丸御池 (連絡乗降)", "change_rate_percent": -33.27, "h29_total": 61675, "r03_total": 41155 },
+      { "station": "京都市役所前", "change_rate_percent": -31.11, "h29_total": 28240, "r03_total": 19454 },
+      { "station": "今 出 川", "change_rate_percent": -29.02, "h29_total": 27761, "r03_total": 19705 },
+      { "station": "烏丸御池 (当駅乗降)", "change_rate_percent": -27.37, "h29_total": 37179, "r03_total": 27003 },
+      { "station": "四 条", "change_rate_percent": -27.17, "h29_total": 99307, "r03_total": 72324 },
+      { "station": "松 ヶ 崎", "change_rate_percent": -26.74, "h29_total": 11609, "r03_total": 8505 },
+      { "station": "国際会館", "change_rate_percent": -25.03, "h29_total": 25567, "r03_total": 19168 },
+      { "station": "竹 田", "change_rate_percent": -24.57, "h29_total": 19238, "r03_total": 14511 },
+      { "station": "三条京阪", "change_rate_percent": -23.17, "h29_total": 26816, "r03_total": 20604 },
+      { "station": "二 条", "change_rate_percent": -22.82, "h29_total": 20048, "r03_total": 15474 },
+      { "station": "山 科", "change_rate_percent": -19.51, "h29_total": 43689, "r03_total": 35165 },
+      { "station": "五 条", "change_rate_percent": -19.43, "h29_total": 14360, "r03_total": 11570 },
+      { "station": "六 地 蔵", "change_rate_percent": -19.01, "h29_total": 13297, "r03_total": 10769 },
+      { "station": "西大路御池", "change_rate_percent": -18.89, "h29_total": 12014, "r03_total": 9744 },
+      { "station": "鞍 馬 口", "change_rate_percent": -18.5, "h29_total": 10087, "r03_total": 8221 },
+      { "station": "北 山", "change_rate_percent": -18.42, "h29_total": 14482, "r03_total": 11815 },
+      { "station": "北 大 路", "change_rate_percent": -16.4, "h29_total": 30644, "r03_total": 25617 },
+      { "station": "太秦天神川", "change_rate_percent": -15.8, "h29_total": 16966, "r03_total": 14286 },
+      { "station": "丸 太 町", "change_rate_percent": -14.6, "h29_total": 22252, "r03_total": 19003 },
+      { "station": "小 野", "change_rate_percent": -14.26, "h29_total": 7286, "r03_total": 6247 },
+      { "station": "九 条", "change_rate_percent": -14.22, "h29_total": 5274, "r03_total": 4524 },
+      { "station": "東 野", "change_rate_percent": -13.97, "h29_total": 11869, "r03_total": 10211 },
+      { "station": "醍 醐", "change_rate_percent": -13.01, "h29_total": 13263, "r03_total": 11537 },
+      { "station": "御 陵", "change_rate_percent": -10.96, "h29_total": 8229, "r03_total": 7327 },
+      { "station": "椥 辻", "change_rate_percent": -10.95, "h29_total": 16821, "r03_total": 14979 },
+      { "station": "石 田", "change_rate_percent": -7.76, "h29_total": 6815, "r03_total": 6286 },
+      { "station": "くいな橋", "change_rate_percent": -5.81, "h29_total": 5884, "r03_total": 5542 },
+      { "station": "近鉄連絡", "change_rate_percent": -5.7, "h29_total": 32509, "r03_total": 30655 },
+      { "station": "十 条", "change_rate_percent": -3.08, "h29_total": 7104, "r03_total": 6885 }
+    ],
+    "school_schedules": [
+      {
+        "nearest_station": "北山",
+        "school_name": "京都府立大学",
+        "type": "University",
+        "period_1_end": "10:20",
+        "period_2_end": "12:00",
+        "period_3_end": "14:20",
+        "period_4_end": "16:00",
+        "period_5_end": "17:40"
+      },
+      {
+        "nearest_station": "北大路",
+        "school_name": "大谷大学",
+        "type": "University",
+        "period_1_end": "10:20",
+        "period_2_end": "12:10",
+        "period_3_end": "14:40",
+        "period_4_end": "16:10",
+        "period_5_end": "-"
+      },
+      {
+        "nearest_station": "北大路",
+        "school_name": "佛教大学",
+        "type": "University",
+        "note": "バス移動時間を加算",
+        "period_1_end": "10:30",
+        "period_2_end": "12:10",
+        "period_3_end": "14:20",
+        "period_4_end": "16:00",
+        "period_5_end": "-"
+      },
+      {
+        "nearest_station": "今出川",
+        "school_name": "同志社大学",
+        "type": "University",
+        "period_1_end": "10:30",
+        "period_2_end": "12:15",
+        "period_3_end": "14:40",
+        "period_4_end": "16:25",
+        "period_5_end": "-"
+      },
+      {
+        "nearest_station": "今出川",
+        "school_name": "同志社女子大学",
+        "type": "University",
+        "period_1_end": "11:00",
+        "period_2_end": "12:30",
+        "period_3_end": "14:45",
+        "period_4_end": "16:30",
+        "period_5_end": "18:15"
+      },
+      {
+        "nearest_station": "丸太町",
+        "school_name": "平安女学院大学",
+        "type": "University",
+        "period_1_end": "10:20",
+        "period_2_end": "12:05",
+        "period_3_end": "14:30",
+        "period_4_end": "16:15",
+        "period_5_end": "18:00"
+      },
+      {
+        "nearest_station": "丸太町",
+        "school_name": "京都大(医学部等)",
+        "type": "University",
+        "period_1_end": "10:15",
+        "period_2_end": "12:00",
+        "period_3_end": "14:45",
+        "period_4_end": "16:30",
+        "period_5_end": "18:15"
+      },
+      {
+        "nearest_station": "太秦天神川",
+        "school_name": "京都先端科学大",
+        "type": "University",
+        "period_1_end": "10:20/10:30",
+        "period_2_end": "12:00/12:10",
+        "period_3_end": "14:10/14:30",
+        "period_4_end": "15:50/16:10",
+        "period_5_end": "-/17:50",
+        "note": "春学期/秋学期で変動あり"
+      },
+      {
+        "nearest_station": "くいな橋",
+        "school_name": "龍谷大学(深草)",
+        "type": "University",
+        "period_1_end": "10:45",
+        "period_2_end": "12:30",
+        "period_3_end": "15:00",
+        "period_4_end": "16:45",
+        "period_5_end": "18:25"
+      },
+      {
+        "nearest_station": "京都",
+        "school_name": "京都女子大学",
+        "type": "University",
+        "note": "バス移動時間を加算",
+        "period_1_end": "10:20",
+        "period_2_end": "12:05",
+        "period_3_end": "14:30",
+        "period_4_end": "16:15",
+        "period_5_end": "18:00"
+      },
+      {
+        "nearest_station": "北大路/鞍馬口",
+        "school_name": "京都教育大附属小",
+        "type": "Primary/Secondary",
+        "condition": "通常日",
+        "dismissal_time": "15:00頃"
+      },
+      {
+        "nearest_station": "北山",
+        "school_name": "ノートルダム学院小",
+        "type": "Primary/Secondary",
+        "condition": "通常(6時間)",
+        "dismissal_time": "15:10"
+      },
+      {
+        "nearest_station": "北大路",
+        "school_name": "立命館小学校",
+        "type": "Primary/Secondary",
+        "condition": "B日程(通常)",
+        "dismissal_time": "15:35"
+      },
+      {
+        "nearest_station": "国際会館",
+        "school_name": "同志社中学校",
+        "type": "Primary/Secondary",
+        "condition": "授業終了",
+        "dismissal_time": "15:20"
+      },
+      {
+        "nearest_station": "国際会館",
+        "school_name": "同志社高校",
+        "type": "Primary/Secondary",
+        "condition": "授業終了",
+        "dismissal_time": "15:10"
+      },
+      {
+        "nearest_station": "国際会館",
+        "school_name": "同志社小学校",
+        "type": "Primary/Secondary",
+        "condition": "通常",
+        "dismissal_time": "15:00"
+      }
+    ]
+  }

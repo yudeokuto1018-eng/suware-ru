@@ -1,0 +1,1403 @@
+[
+  {
+    "origin": "新宿",
+    "destination": "新百合ヶ丘",
+    "ticketless_express_fare": 450,
+    "standard_express_fare": 500,
+    "ic_base_fare": 324,
+    "ticket_base_fare": 330
+  },
+  {
+    "origin": "新宿",
+    "destination": "相模大野",
+    "ticketless_express_fare": 450,
+    "standard_express_fare": 500,
+    "ic_base_fare": 387,
+    "ticket_base_fare": 390
+  },
+  {
+    "origin": "新宿",
+    "destination": "本厚木",
+    "ticketless_express_fare": 600,
+    "standard_express_fare": 650,
+    "ic_base_fare": 513,
+    "ticket_base_fare": 520
+  },
+  {
+    "origin": "新宿",
+    "destination": "秦野",
+    "ticketless_express_fare": 700,
+    "standard_express_fare": 750,
+    "ic_base_fare": 692,
+    "ticket_base_fare": 700
+  },
+  {
+    "origin": "新宿",
+    "destination": "松田",
+    "ticketless_express_fare": 700,
+    "standard_express_fare": 750,
+    "ic_base_fare": 796,
+    "ticket_base_fare": 800
+  },
+  {
+    "origin": "新宿",
+    "destination": "駿河小山",
+    "ticketless_express_fare": 1560,
+    "standard_express_fare": 1610,
+    "ic_base_fare": null,
+    "ticket_base_fare": 1040
+  },
+  {
+    "origin": "新宿",
+    "destination": "御殿場",
+    "ticketless_express_fare": 1560,
+    "standard_express_fare": 1610,
+    "ic_base_fare": null,
+    "ticket_base_fare": 1310
+  },
+  {
+    "origin": "新百合ヶ丘",
+    "destination": "相模大野",
+    "ticketless_express_fare": 450,
+    "standard_express_fare": 500,
+    "ic_base_fare": 230,
+    "ticket_base_fare": 230
+  },
+  {
+    "origin": "新百合ヶ丘",
+    "destination": "本厚木",
+    "ticketless_express_fare": 450,
+    "standard_express_fare": 500,
+    "ic_base_fare": 324,
+    "ticket_base_fare": 330
+  },
+  {
+    "origin": "新百合ヶ丘",
+    "destination": "秦野",
+    "ticketless_express_fare": 600,
+    "standard_express_fare": 650,
+    "ic_base_fare": 472,
+    "ticket_base_fare": 480
+  },
+  {
+    "origin": "新百合ヶ丘",
+    "destination": "松田",
+    "ticketless_express_fare": 700,
+    "standard_express_fare": 750,
+    "ic_base_fare": 555,
+    "ticket_base_fare": 560
+  },
+  {
+    "origin": "新百合ヶ丘",
+    "destination": "駿河小山",
+    "ticketless_express_fare": 1560,
+    "standard_express_fare": 1610,
+    "ic_base_fare": null,
+    "ticket_base_fare": 800
+  },
+  {
+    "origin": "新百合ヶ丘",
+    "destination": "御殿場",
+    "ticketless_express_fare": 1560,
+    "standard_express_fare": 1610,
+    "ic_base_fare": null,
+    "ticket_base_fare": 1070
+  },
+  {
+    "origin": "相模大野",
+    "destination": "本厚木",
+    "ticketless_express_fare": 450,
+    "standard_express_fare": 500,
+    "ic_base_fare": 261,
+    "ticket_base_fare": 270
+  },
+  {
+    "origin": "相模大野",
+    "destination": "秦野",
+    "ticketless_express_fare": 450,
+    "standard_express_fare": 500,
+    "ic_base_fare": 387,
+    "ticket_base_fare": 390
+  },
+  {
+    "origin": "相模大野",
+    "destination": "松田",
+    "ticketless_express_fare": 600,
+    "standard_express_fare": 650,
+    "ic_base_fare": 472,
+    "ticket_base_fare": 480
+  },
+  {
+    "origin": "相模大野",
+    "destination": "駿河小山",
+    "ticketless_express_fare": 1460,
+    "standard_express_fare": 1510,
+    "ic_base_fare": null,
+    "ticket_base_fare": 720
+  },
+  {
+    "origin": "相模大野",
+    "destination": "御殿場",
+    "ticketless_express_fare": 1460,
+    "standard_express_fare": 1510,
+    "ic_base_fare": null,
+    "ticket_base_fare": 990
+  },
+  {
+    "origin": "本厚木",
+    "destination": "秦野",
+    "ticketless_express_fare": 450,
+    "standard_express_fare": 500,
+    "ic_base_fare": 261,
+    "ticket_base_fare": 270
+  },
+  {
+    "origin": "本厚木",
+    "destination": "松田",
+    "ticketless_express_fare": 450,
+    "standard_express_fare": 500,
+    "ic_base_fare": 356,
+    "ticket_base_fare": 360
+  },
+  {
+    "origin": "本厚木",
+    "destination": "駿河小山",
+    "ticketless_express_fare": 1310,
+    "standard_express_fare": 1360,
+    "ic_base_fare": null,
+    "ticket_base_fare": 600
+  },
+  {
+    "origin": "本厚木",
+    "destination": "御殿場",
+    "ticketless_express_fare": 1310,
+    "standard_express_fare": 1360,
+    "ic_base_fare": null,
+    "ticket_base_fare": 870
+  },
+  {
+    "origin": "秦野",
+    "destination": "松田",
+    "ticketless_express_fare": 450,
+    "standard_express_fare": 500,
+    "ic_base_fare": 230,
+    "ticket_base_fare": 230
+  },
+  {
+    "origin": "秦野",
+    "destination": "駿河小山",
+    "ticketless_express_fare": 1310,
+    "standard_express_fare": 1360,
+    "ic_base_fare": null,
+    "ticket_base_fare": 470
+  },
+  {
+    "origin": "秦野",
+    "destination": "御殿場",
+    "ticketless_express_fare": 1310,
+    "standard_express_fare": 1360,
+    "ic_base_fare": null,
+    "ticket_base_fare": 740
+  },
+  {
+    "origin": "松田",
+    "destination": "駿河小山",
+    "ticketless_express_fare": null,
+    "standard_express_fare": 860,
+    "ic_base_fare": null,
+    "ticket_base_fare": 240
+  },
+  {
+    "origin": "松田",
+    "destination": "御殿場",
+    "ticketless_express_fare": null,
+    "standard_express_fare": 860,
+    "ic_base_fare": null,
+    "ticket_base_fare": 510
+  },
+  {
+    "origin": "駿河小山",
+    "destination": "御殿場",
+    "ticketless_express_fare": null,
+    "standard_express_fare": 860,
+    "ic_base_fare": null,
+    "ticket_base_fare": 240
+  },
+
+  {
+    "origin": "新宿",
+    "destination": "新百合ヶ丘",
+    "ticketless_express_fare": 450,
+    "standard_express_fare": 500,
+    "ic_base_fare": 324,
+    "ticket_base_fare": 330
+  },
+  {
+    "origin": "新宿",
+    "destination": "相模大野",
+    "ticketless_express_fare": 450,
+    "standard_express_fare": 500,
+    "ic_base_fare": 387,
+    "ticket_base_fare": 390
+  },
+  {
+    "origin": "新宿",
+    "destination": "大和",
+    "ticketless_express_fare": 600,
+    "standard_express_fare": 650,
+    "ic_base_fare": 472,
+    "ticket_base_fare": 480
+  },
+  {
+    "origin": "新宿",
+    "destination": "藤沢",
+    "ticketless_express_fare": 700,
+    "standard_express_fare": 750,
+    "ic_base_fare": 607,
+    "ticket_base_fare": 610
+  },
+  {
+    "origin": "新宿",
+    "destination": "片瀬江ノ島",
+    "ticketless_express_fare": 700,
+    "standard_express_fare": 750,
+    "ic_base_fare": 649,
+    "ticket_base_fare": 650
+  },
+  {
+    "origin": "新百合ヶ丘",
+    "destination": "相模大野",
+    "ticketless_express_fare": 450,
+    "standard_express_fare": 500,
+    "ic_base_fare": 230,
+    "ticket_base_fare": 230
+  },
+  {
+    "origin": "新百合ヶ丘",
+    "destination": "大和",
+    "ticketless_express_fare": 450,
+    "standard_express_fare": 500,
+    "ic_base_fare": 293,
+    "ticket_base_fare": 300
+  },
+  {
+    "origin": "新百合ヶ丘",
+    "destination": "藤沢",
+    "ticketless_express_fare": 450,
+    "standard_express_fare": 500,
+    "ic_base_fare": 429,
+    "ticket_base_fare": 430
+  },
+  {
+    "origin": "新百合ヶ丘",
+    "destination": "片瀬江ノ島",
+    "ticketless_express_fare": 600,
+    "standard_express_fare": 650,
+    "ic_base_fare": 472,
+    "ticket_base_fare": 480
+  },
+  {
+    "origin": "相模大野",
+    "destination": "大和",
+    "ticketless_express_fare": 450,
+    "standard_express_fare": 500,
+    "ic_base_fare": 199,
+    "ticket_base_fare": 200
+  },
+  {
+    "origin": "相模大野",
+    "destination": "藤沢",
+    "ticketless_express_fare": 450,
+    "standard_express_fare": 500,
+    "ic_base_fare": 324,
+    "ticket_base_fare": 330
+  },
+  {
+    "origin": "相模大野",
+    "destination": "片瀬江ノ島",
+    "ticketless_express_fare": 450,
+    "standard_express_fare": 500,
+    "ic_base_fare": 356,
+    "ticket_base_fare": 360
+  },
+  {
+    "origin": "大和",
+    "destination": "藤沢",
+    "ticketless_express_fare": 450,
+    "standard_express_fare": 500,
+    "ic_base_fare": 261,
+    "ticket_base_fare": 270
+  },
+  {
+    "origin": "大和",
+    "destination": "片瀬江ノ島",
+    "ticketless_express_fare": 450,
+    "standard_express_fare": 500,
+    "ic_base_fare": 293,
+    "ticket_base_fare": 300
+  },
+  {
+    "origin": "藤沢",
+    "destination": "片瀬江ノ島",
+    "ticketless_express_fare": 450,
+    "standard_express_fare": 500,
+    "ic_base_fare": 167,
+    "ticket_base_fare": 170
+  },
+  {
+    "origin": "北千住",
+    "destination": "成城学園前",
+    "ticketless_express_fare": 660,
+    "standard_express_fare": 710,
+    "ic_base_fare": 451,
+    "ticket_base_fare": 460
+  },
+  {
+    "origin": "北千住",
+    "destination": "相模大野",
+    "ticketless_express_fare": 660,
+    "standard_express_fare": 710,
+    "ic_base_fare": 608,
+    "ticket_base_fare": 620
+  },
+  {
+    "origin": "北千住",
+    "destination": "藤沢",
+    "ticketless_express_fare": 910,
+    "standard_express_fare": 960,
+    "ic_base_fare": 859,
+    "ticket_base_fare": 870
+  },
+  {
+    "origin": "北千住",
+    "destination": "片瀬江ノ島",
+    "ticketless_express_fare": 910,
+    "standard_express_fare": 960,
+    "ic_base_fare": 901,
+    "ticket_base_fare": 910
+  },
+  {
+    "origin": "大手町",
+    "destination": "成城学園前",
+    "ticketless_express_fare": 660,
+    "standard_express_fare": 710,
+    "ic_base_fare": 408,
+    "ticket_base_fare": 410
+  },
+  {
+    "origin": "大手町",
+    "destination": "相模大野",
+    "ticketless_express_fare": 660,
+    "standard_express_fare": 710,
+    "ic_base_fare": 565,
+    "ticket_base_fare": 570
+  },
+  {
+    "origin": "大手町",
+    "destination": "藤沢",
+    "ticketless_express_fare": 910,
+    "standard_express_fare": 960,
+    "ic_base_fare": 816,
+    "ticket_base_fare": 820
+  },
+  {
+    "origin": "大手町",
+    "destination": "片瀬江ノ島",
+    "ticketless_express_fare": 910,
+    "standard_express_fare": 960,
+    "ic_base_fare": 858,
+    "ticket_base_fare": 860
+  },
+  {
+    "origin": "霞ヶ関",
+    "destination": "成城学園前",
+    "ticketless_express_fare": 660,
+    "standard_express_fare": 710,
+    "ic_base_fare": 408,
+    "ticket_base_fare": 410
+  },
+  {
+    "origin": "霞ヶ関",
+    "destination": "相模大野",
+    "ticketless_express_fare": 660,
+    "standard_express_fare": 710,
+    "ic_base_fare": 565,
+    "ticket_base_fare": 570
+  },
+  {
+    "origin": "霞ヶ関",
+    "destination": "藤沢",
+    "ticketless_express_fare": 910,
+    "standard_express_fare": 960,
+    "ic_base_fare": 816,
+    "ticket_base_fare": 820
+  },
+  {
+    "origin": "霞ヶ関",
+    "destination": "片瀬江ノ島",
+    "ticketless_express_fare": 910,
+    "standard_express_fare": 960,
+    "ic_base_fare": 858,
+    "ticket_base_fare": 860
+  },
+  {
+    "origin": "表参道",
+    "destination": "成城学園前",
+    "ticketless_express_fare": 660,
+    "standard_express_fare": 710,
+    "ic_base_fare": 377,
+    "ticket_base_fare": 380
+  },
+  {
+    "origin": "表参道",
+    "destination": "相模大野",
+    "ticketless_express_fare": 660,
+    "standard_express_fare": 710,
+    "ic_base_fare": 534,
+    "ticket_base_fare": 540
+  },
+  {
+    "origin": "表参道",
+    "destination": "藤沢",
+    "ticketless_express_fare": 910,
+    "standard_express_fare": 960,
+    "ic_base_fare": 785,
+    "ticket_base_fare": 790
+  },
+  {
+    "origin": "表参道",
+    "destination": "片瀬江ノ島",
+    "ticketless_express_fare": 910,
+    "standard_express_fare": 960,
+    "ic_base_fare": 827,
+    "ticket_base_fare": 830
+  },
+  {
+    "origin": "成城学園前",
+    "destination": "相模大野",
+    "ticketless_express_fare": 450,
+    "standard_express_fare": 500,
+    "ic_base_fare": 293,
+    "ticket_base_fare": 300
+  },
+  {
+    "origin": "成城学園前",
+    "destination": "藤沢",
+    "ticketless_express_fare": 600,
+    "standard_express_fare": 650,
+    "ic_base_fare": 513,
+    "ticket_base_fare": 520
+  },
+  {
+    "origin": "成城学園前",
+    "destination": "片瀬江ノ島",
+    "ticketless_express_fare": 600,
+    "standard_express_fare": 650,
+    "ic_base_fare": 555,
+    "ticket_base_fare": 560
+  },
+  {
+    "origin": "相模大野",
+    "destination": "藤沢",
+    "ticketless_express_fare": 450,
+    "standard_express_fare": 500,
+    "ic_base_fare": 324,
+    "ticket_base_fare": 330
+  },
+  {
+    "origin": "相模大野",
+    "destination": "片瀬江ノ島",
+    "ticketless_express_fare": 450,
+    "standard_express_fare": 500,
+    "ic_base_fare": 356,
+    "ticket_base_fare": 360
+  },
+  {
+    "origin": "藤沢",
+    "destination": "片瀬江ノ島",
+    "ticketless_express_fare": 450,
+    "standard_express_fare": 500,
+    "ic_base_fare": 167,
+    "ticket_base_fare": 170
+  },
+  {
+    "origin": "北千住",
+    "destination": "成城学園前",
+    "ticketless_express_fare": 660,
+    "standard_express_fare": 710,
+    "ic_base_fare": 451,
+    "ticket_base_fare": 460
+  },
+  {
+    "origin": "北千住",
+    "destination": "新百合ヶ丘",
+    "ticketless_express_fare": 660,
+    "standard_express_fare": 710,
+    "ic_base_fare": 545,
+    "ticket_base_fare": 560
+  },
+  {
+    "origin": "北千住",
+    "destination": "町田",
+    "ticketless_express_fare": 660,
+    "standard_express_fare": 710,
+    "ic_base_fare": 608,
+    "ticket_base_fare": 620
+  },
+  {
+    "origin": "北千住",
+    "destination": "相模大野",
+    "ticketless_express_fare": 660,
+    "standard_express_fare": 710,
+    "ic_base_fare": 608,
+    "ticket_base_fare": 620
+  },
+  {
+    "origin": "北千住",
+    "destination": "海老名",
+    "ticketless_express_fare": 810,
+    "standard_express_fare": 860,
+    "ic_base_fare": 724,
+    "ticket_base_fare": 740
+  },
+  {
+    "origin": "北千住",
+    "destination": "本厚木",
+    "ticketless_express_fare": 810,
+    "standard_express_fare": 860,
+    "ic_base_fare": 765,
+    "ticket_base_fare": 780
+  },
+  {
+    "origin": "北千住",
+    "destination": "伊勢原",
+    "ticketless_express_fare": 810,
+    "standard_express_fare": 860,
+    "ic_base_fare": 807,
+    "ticket_base_fare": 820
+  },
+  {
+    "origin": "北千住",
+    "destination": "小田原",
+    "ticketless_express_fare": 1160,
+    "standard_express_fare": 1210,
+    "ic_base_fare": 1100,
+    "ticket_base_fare": 1110
+  },
+  {
+    "origin": "北千住",
+    "destination": "箱根湯本",
+    "ticketless_express_fare": 1360,
+    "standard_express_fare": 1410,
+    "ic_base_fare": 1460,
+    "ticket_base_fare": 1470
+  },
+  {
+    "origin": "大手町",
+    "destination": "成城学園前",
+    "ticketless_express_fare": 660,
+    "standard_express_fare": 710,
+    "ic_base_fare": 408,
+    "ticket_base_fare": 410
+  },
+  {
+    "origin": "大手町",
+    "destination": "新百合ヶ丘",
+    "ticketless_express_fare": 660,
+    "standard_express_fare": 710,
+    "ic_base_fare": 502,
+    "ticket_base_fare": 510
+  },
+  {
+    "origin": "大手町",
+    "destination": "町田",
+    "ticketless_express_fare": 660,
+    "standard_express_fare": 710,
+    "ic_base_fare": 565,
+    "ticket_base_fare": 570
+  },
+  {
+    "origin": "大手町",
+    "destination": "相模大野",
+    "ticketless_express_fare": 660,
+    "standard_express_fare": 710,
+    "ic_base_fare": 565,
+    "ticket_base_fare": 570
+  },
+  {
+    "origin": "大手町",
+    "destination": "海老名",
+    "ticketless_express_fare": 810,
+    "standard_express_fare": 860,
+    "ic_base_fare": 681,
+    "ticket_base_fare": 690
+  },
+  {
+    "origin": "大手町",
+    "destination": "本厚木",
+    "ticketless_express_fare": 810,
+    "standard_express_fare": 860,
+    "ic_base_fare": 722,
+    "ticket_base_fare": 730
+  },
+  {
+    "origin": "大手町",
+    "destination": "伊勢原",
+    "ticketless_express_fare": 810,
+    "standard_express_fare": 860,
+    "ic_base_fare": 764,
+    "ticket_base_fare": 770
+  },
+  {
+    "origin": "大手町",
+    "destination": "小田原",
+    "ticketless_express_fare": 1160,
+    "standard_express_fare": 1210,
+    "ic_base_fare": 1057,
+    "ticket_base_fare": 1060
+  },
+  {
+    "origin": "大手町",
+    "destination": "箱根湯本",
+    "ticketless_express_fare": 1360,
+    "standard_express_fare": 1410,
+    "ic_base_fare": 1417,
+    "ticket_base_fare": 1420
+  },
+  {
+    "origin": "霞ヶ関",
+    "destination": "成城学園前",
+    "ticketless_express_fare": 660,
+    "standard_express_fare": 710,
+    "ic_base_fare": 408,
+    "ticket_base_fare": 410
+  },
+  {
+    "origin": "霞ヶ関",
+    "destination": "新百合ヶ丘",
+    "ticketless_express_fare": 660,
+    "standard_express_fare": 710,
+    "ic_base_fare": 502,
+    "ticket_base_fare": 510
+  },
+  {
+    "origin": "霞ヶ関",
+    "destination": "町田",
+    "ticketless_express_fare": 660,
+    "standard_express_fare": 710,
+    "ic_base_fare": 565,
+    "ticket_base_fare": 570
+  },
+  {
+    "origin": "霞ヶ関",
+    "destination": "相模大野",
+    "ticketless_express_fare": 660,
+    "standard_express_fare": 710,
+    "ic_base_fare": 565,
+    "ticket_base_fare": 570
+  },
+  {
+    "origin": "霞ヶ関",
+    "destination": "海老名",
+    "ticketless_express_fare": 810,
+    "standard_express_fare": 860,
+    "ic_base_fare": 681,
+    "ticket_base_fare": 690
+  },
+  {
+    "origin": "霞ヶ関",
+    "destination": "本厚木",
+    "ticketless_express_fare": 810,
+    "standard_express_fare": 860,
+    "ic_base_fare": 722,
+    "ticket_base_fare": 730
+  },
+  {
+    "origin": "霞ヶ関",
+    "destination": "伊勢原",
+    "ticketless_express_fare": 810,
+    "standard_express_fare": 860,
+    "ic_base_fare": 764,
+    "ticket_base_fare": 770
+  },
+  {
+    "origin": "霞ヶ関",
+    "destination": "小田原",
+    "ticketless_express_fare": 1160,
+    "standard_express_fare": 1210,
+    "ic_base_fare": 1057,
+    "ticket_base_fare": 1060
+  },
+  {
+    "origin": "霞ヶ関",
+    "destination": "箱根湯本",
+    "ticketless_express_fare": 1360,
+    "standard_express_fare": 1410,
+    "ic_base_fare": 1417,
+    "ticket_base_fare": 1420
+  },
+  {
+    "origin": "表参道",
+    "destination": "成城学園前",
+    "ticketless_express_fare": 660,
+    "standard_express_fare": 710,
+    "ic_base_fare": 377,
+    "ticket_base_fare": 380
+  },
+  {
+    "origin": "表参道",
+    "destination": "新百合ヶ丘",
+    "ticketless_express_fare": 660,
+    "standard_express_fare": 710,
+    "ic_base_fare": 471,
+    "ticket_base_fare": 480
+  },
+  {
+    "origin": "表参道",
+    "destination": "町田",
+    "ticketless_express_fare": 660,
+    "standard_express_fare": 710,
+    "ic_base_fare": 534,
+    "ticket_base_fare": 540
+  },
+  {
+    "origin": "表参道",
+    "destination": "相模大野",
+    "ticketless_express_fare": 660,
+    "standard_express_fare": 710,
+    "ic_base_fare": 534,
+    "ticket_base_fare": 540
+  },
+  {
+    "origin": "表参道",
+    "destination": "海老名",
+    "ticketless_express_fare": 810,
+    "standard_express_fare": 860,
+    "ic_base_fare": 650,
+    "ticket_base_fare": 660
+  },
+  {
+    "origin": "表参道",
+    "destination": "本厚木",
+    "ticketless_express_fare": 810,
+    "standard_express_fare": 860,
+    "ic_base_fare": 691,
+    "ticket_base_fare": 700
+  },
+  {
+    "origin": "表参道",
+    "destination": "伊勢原",
+    "ticketless_express_fare": 810,
+    "standard_express_fare": 860,
+    "ic_base_fare": 733,
+    "ticket_base_fare": 740
+  },
+  {
+    "origin": "表参道",
+    "destination": "小田原",
+    "ticketless_express_fare": 1160,
+    "standard_express_fare": 1210,
+    "ic_base_fare": 1026,
+    "ticket_base_fare": 1030
+  },
+  {
+    "origin": "表参道",
+    "destination": "箱根湯本",
+    "ticketless_express_fare": 1360,
+    "standard_express_fare": 1410,
+    "ic_base_fare": 1030,
+    "ticket_base_fare": 1390
+  },
+  {
+    "origin": "成城学園前",
+    "destination": "新百合ヶ丘",
+    "ticketless_express_fare": 450,
+    "standard_express_fare": 500,
+    "ic_base_fare": 230,
+    "ticket_base_fare": 230
+  },
+  {
+    "origin": "成城学園前",
+    "destination": "町田",
+    "ticketless_express_fare": 450,
+    "standard_express_fare": 500,
+    "ic_base_fare": 293,
+    "ticket_base_fare": 300
+  },
+  {
+    "origin": "成城学園前",
+    "destination": "相模大野",
+    "ticketless_express_fare": 450,
+    "standard_express_fare": 500,
+    "ic_base_fare": 293,
+    "ticket_base_fare": 300
+  },
+  {
+    "origin": "成城学園前",
+    "destination": "海老名",
+    "ticketless_express_fare": 450,
+    "standard_express_fare": 500,
+    "ic_base_fare": 387,
+    "ticket_base_fare": 390
+  },
+  {
+    "origin": "成城学園前",
+    "destination": "本厚木",
+    "ticketless_express_fare": 450,
+    "standard_express_fare": 500,
+    "ic_base_fare": 429,
+    "ticket_base_fare": 430
+  },
+  {
+    "origin": "成城学園前",
+    "destination": "伊勢原",
+    "ticketless_express_fare": 600,
+    "standard_express_fare": 650,
+    "ic_base_fare": 472,
+    "ticket_base_fare": 480
+  },
+  {
+    "origin": "成城学園前",
+    "destination": "小田原",
+    "ticketless_express_fare": 700,
+    "standard_express_fare": 750,
+    "ic_base_fare": 743,
+    "ticket_base_fare": 750
+  },
+  {
+    "origin": "成城学園前",
+    "destination": "箱根湯本",
+    "ticketless_express_fare": 900,
+    "standard_express_fare": 950,
+    "ic_base_fare": 1103,
+    "ticket_base_fare": 1110
+  },
+  {
+    "origin": "新百合ヶ丘",
+    "destination": "町田",
+    "ticketless_express_fare": 450,
+    "standard_express_fare": 500,
+    "ic_base_fare": 230,
+    "ticket_base_fare": 230
+  },
+  {
+    "origin": "新百合ヶ丘",
+    "destination": "海老名",
+    "ticketless_express_fare": 450,
+    "standard_express_fare": 500,
+    "ic_base_fare": 293,
+    "ticket_base_fare": 300
+  },
+  {
+    "origin": "新百合ヶ丘",
+    "destination": "本厚木",
+    "ticketless_express_fare": 450,
+    "standard_express_fare": 500,
+    "ic_base_fare": 324,
+    "ticket_base_fare": 330
+  },
+  {
+    "origin": "新百合ヶ丘",
+    "destination": "伊勢原",
+    "ticketless_express_fare": 450,
+    "standard_express_fare": 500,
+    "ic_base_fare": 387,
+    "ticket_base_fare": 390
+  },
+  {
+    "origin": "新百合ヶ丘",
+    "destination": "小田原",
+    "ticketless_express_fare": 700,
+    "standard_express_fare": 750,
+    "ic_base_fare": 649,
+    "ticket_base_fare": 650
+  },
+  {
+    "origin": "新百合ヶ丘",
+    "destination": "箱根湯本",
+    "ticketless_express_fare": 900,
+    "standard_express_fare": 950,
+    "ic_base_fare": 1009,
+    "ticket_base_fare": 1010
+  },
+  {
+    "origin": "町田",
+    "destination": "海老名",
+    "ticketless_express_fare": 450,
+    "standard_express_fare": 500,
+    "ic_base_fare": 230,
+    "ticket_base_fare": 230
+  },
+  {
+    "origin": "町田",
+    "destination": "本厚木",
+    "ticketless_express_fare": 450,
+    "standard_express_fare": 500,
+    "ic_base_fare": 261,
+    "ticket_base_fare": 270
+  },
+  {
+    "origin": "町田",
+    "destination": "伊勢原",
+    "ticketless_express_fare": 450,
+    "standard_express_fare": 500,
+    "ic_base_fare": 324,
+    "ticket_base_fare": 330
+  },
+  {
+    "origin": "町田",
+    "destination": "小田原",
+    "ticketless_express_fare": 700,
+    "standard_express_fare": 750,
+    "ic_base_fare": 607,
+    "ticket_base_fare": 610
+  },
+  {
+    "origin": "町田",
+    "destination": "箱根湯本",
+    "ticketless_express_fare": 900,
+    "standard_express_fare": 950,
+    "ic_base_fare": 967,
+    "ticket_base_fare": 970
+  },
+  {
+    "origin": "相模大野",
+    "destination": "伊勢原",
+    "ticketless_express_fare": 450,
+    "standard_express_fare": 500,
+    "ic_base_fare": 293,
+    "ticket_base_fare": 300
+  },
+  {
+    "origin": "相模大野",
+    "destination": "小田原",
+    "ticketless_express_fare": 700,
+    "standard_express_fare": 750,
+    "ic_base_fare": 555,
+    "ticket_base_fare": 560
+  },
+  {
+    "origin": "相模大野",
+    "destination": "箱根湯本",
+    "ticketless_express_fare": 900,
+    "standard_express_fare": 950,
+    "ic_base_fare": 915,
+    "ticket_base_fare": 920
+  },
+  {
+    "origin": "海老名",
+    "destination": "本厚木",
+    "ticketless_express_fare": 450,
+    "standard_express_fare": 500,
+    "ic_base_fare": 136,
+    "ticket_base_fare": 140
+  },
+  {
+    "origin": "海老名",
+    "destination": "小田原",
+    "ticketless_express_fare": 600,
+    "standard_express_fare": 650,
+    "ic_base_fare": 472,
+    "ticket_base_fare": 480
+  },
+  {
+    "origin": "海老名",
+    "destination": "箱根湯本",
+    "ticketless_express_fare": 800,
+    "standard_express_fare": 850,
+    "ic_base_fare": 832,
+    "ticket_base_fare": 840
+  },
+  {
+    "origin": "本厚木",
+    "destination": "伊勢原",
+    "ticketless_express_fare": 450,
+    "standard_express_fare": 500,
+    "ic_base_fare": 199,
+    "ticket_base_fare": 200
+  },
+  {
+    "origin": "本厚木",
+    "destination": "小田原",
+    "ticketless_express_fare": 600,
+    "standard_express_fare": 650,
+    "ic_base_fare": 472,
+    "ticket_base_fare": 480
+  },
+  {
+    "origin": "本厚木",
+    "destination": "箱根湯本",
+    "ticketless_express_fare": 800,
+    "standard_express_fare": 850,
+    "ic_base_fare": 832,
+    "ticket_base_fare": 840
+  },
+  {
+    "origin": "伊勢原",
+    "destination": "小田原",
+    "ticketless_express_fare": 450,
+    "standard_express_fare": 500,
+    "ic_base_fare": 387,
+    "ticket_base_fare": 390
+  },
+  {
+    "origin": "伊勢原",
+    "destination": "箱根湯本",
+    "ticketless_express_fare": 650,
+    "standard_express_fare": 700,
+    "ic_base_fare": 747,
+    "ticket_base_fare": 750
+  },
+  {
+    "origin": "小田原",
+    "destination": "箱根湯本",
+    "ticketless_express_fare": null,
+    "standard_express_fare": 200,
+    "ic_base_fare": 360,
+    "ticket_base_fare": 360
+  },
+  {
+    "origin": "新宿",
+    "destination": "新百合ヶ丘",
+    "ticketless_express_fare": 450,
+    "standard_express_fare": 500,
+    "ic_base_fare": 324,
+    "ticket_base_fare": 330
+  },
+  {
+    "origin": "新宿",
+    "destination": "町田",
+    "ticketless_express_fare": 450,
+    "standard_express_fare": 500,
+    "ic_base_fare": 387,
+    "ticket_base_fare": 390
+  },
+  {
+    "origin": "新宿",
+    "destination": "相模大野",
+    "ticketless_express_fare": 450,
+    "standard_express_fare": 500,
+    "ic_base_fare": 387,
+    "ticket_base_fare": 390
+  },
+  {
+    "origin": "新宿",
+    "destination": "海老名",
+    "ticketless_express_fare": 600,
+    "standard_express_fare": 650,
+    "ic_base_fare": 513,
+    "ticket_base_fare": 520
+  },
+  {
+    "origin": "新宿",
+    "destination": "本厚木",
+    "ticketless_express_fare": 600,
+    "standard_express_fare": 650,
+    "ic_base_fare": 513,
+    "ticket_base_fare": 520
+  },
+  {
+    "origin": "新宿",
+    "destination": "伊勢原",
+    "ticketless_express_fare": 700,
+    "standard_express_fare": 750,
+    "ic_base_fare": 607,
+    "ticket_base_fare": 610
+  },
+  {
+    "origin": "新宿",
+    "destination": "秦野",
+    "ticketless_express_fare": 700,
+    "standard_express_fare": 750,
+    "ic_base_fare": 692,
+    "ticket_base_fare": 700
+  },
+  {
+    "origin": "新宿",
+    "destination": "小田原",
+    "ticketless_express_fare": 950,
+    "standard_express_fare": 1000,
+    "ic_base_fare": 901,
+    "ticket_base_fare": 910
+  },
+  {
+    "origin": "新宿",
+    "destination": "箱根湯本",
+    "ticketless_express_fare": 1150,
+    "standard_express_fare": 1200,
+    "ic_base_fare": 1261,
+    "ticket_base_fare": 1270
+  },
+  {
+    "origin": "新百合ヶ丘",
+    "destination": "町田",
+    "ticketless_express_fare": 450,
+    "standard_express_fare": 500,
+    "ic_base_fare": 230,
+    "ticket_base_fare": 230
+  },
+  {
+    "origin": "新百合ヶ丘",
+    "destination": "相模大野",
+    "ticketless_express_fare": 450,
+    "standard_express_fare": 500,
+    "ic_base_fare": 230,
+    "ticket_base_fare": 230
+  },
+  {
+    "origin": "新百合ヶ丘",
+    "destination": "海老名",
+    "ticketless_express_fare": 450,
+    "standard_express_fare": 500,
+    "ic_base_fare": 293,
+    "ticket_base_fare": 300
+  },
+  {
+    "origin": "新百合ヶ丘",
+    "destination": "本厚木",
+    "ticketless_express_fare": 450,
+    "standard_express_fare": 500,
+    "ic_base_fare": 324,
+    "ticket_base_fare": 330
+  },
+  {
+    "origin": "新百合ヶ丘",
+    "destination": "伊勢原",
+    "ticketless_express_fare": 450,
+    "standard_express_fare": 500,
+    "ic_base_fare": 387,
+    "ticket_base_fare": 390
+  },
+  {
+    "origin": "新百合ヶ丘",
+    "destination": "秦野",
+    "ticketless_express_fare": 600,
+    "standard_express_fare": 650,
+    "ic_base_fare": 472,
+    "ticket_base_fare": 480
+  },
+  {
+    "origin": "新百合ヶ丘",
+    "destination": "小田原",
+    "ticketless_express_fare": 700,
+    "standard_express_fare": 750,
+    "ic_base_fare": 649,
+    "ticket_base_fare": 650
+  },
+  {
+    "origin": "新百合ヶ丘",
+    "destination": "箱根湯本",
+    "ticketless_express_fare": 900,
+    "standard_express_fare": 950,
+    "ic_base_fare": 1009,
+    "ticket_base_fare": 1010
+  },
+  {
+    "origin": "町田",
+    "destination": "相模大野",
+    "ticketless_express_fare": 450,
+    "standard_express_fare": 500,
+    "ic_base_fare": 136,
+    "ticket_base_fare": 140
+  },
+  {
+    "origin": "町田",
+    "destination": "海老名",
+    "ticketless_express_fare": 450,
+    "standard_express_fare": 500,
+    "ic_base_fare": 230,
+    "ticket_base_fare": 230
+  },
+  {
+    "origin": "町田",
+    "destination": "本厚木",
+    "ticketless_express_fare": 450,
+    "standard_express_fare": 500,
+    "ic_base_fare": 261,
+    "ticket_base_fare": 270
+  },
+  {
+    "origin": "町田",
+    "destination": "伊勢原",
+    "ticketless_express_fare": 450,
+    "standard_express_fare": 500,
+    "ic_base_fare": 324,
+    "ticket_base_fare": 330
+  },
+  {
+    "origin": "町田",
+    "destination": "秦野",
+    "ticketless_express_fare": 450,
+    "standard_express_fare": 500,
+    "ic_base_fare": 387,
+    "ticket_base_fare": 390
+  },
+  {
+    "origin": "町田",
+    "destination": "小田原",
+    "ticketless_express_fare": 700,
+    "standard_express_fare": 750,
+    "ic_base_fare": 607,
+    "ticket_base_fare": 610
+  },
+  {
+    "origin": "町田",
+    "destination": "箱根湯本",
+    "ticketless_express_fare": 900,
+    "standard_express_fare": 950,
+    "ic_base_fare": 967,
+    "ticket_base_fare": 970
+  },
+  {
+    "origin": "相模大野",
+    "destination": "本厚木",
+    "ticketless_express_fare": 450,
+    "standard_express_fare": 500,
+    "ic_base_fare": 261,
+    "ticket_base_fare": 270
+  },
+  {
+    "origin": "相模大野",
+    "destination": "秦野",
+    "ticketless_express_fare": 450,
+    "standard_express_fare": 500,
+    "ic_base_fare": 387,
+    "ticket_base_fare": 390
+  },
+  {
+    "origin": "相模大野",
+    "destination": "小田原",
+    "ticketless_express_fare": 700,
+    "standard_express_fare": 750,
+    "ic_base_fare": 555,
+    "ticket_base_fare": 560
+  },
+  {
+    "origin": "相模大野",
+    "destination": "箱根湯本",
+    "ticketless_express_fare": 900,
+    "standard_express_fare": 950,
+    "ic_base_fare": 915,
+    "ticket_base_fare": 920
+  },
+  {
+    "origin": "海老名",
+    "destination": "本厚木",
+    "ticketless_express_fare": 450,
+    "standard_express_fare": 500,
+    "ic_base_fare": 136,
+    "ticket_base_fare": 140
+  },
+  {
+    "origin": "海老名",
+    "destination": "伊勢原",
+    "ticketless_express_fare": 450,
+    "standard_express_fare": 500,
+    "ic_base_fare": 230,
+    "ticket_base_fare": 230
+  },
+  {
+    "origin": "海老名",
+    "destination": "秦野",
+    "ticketless_express_fare": 450,
+    "standard_express_fare": 500,
+    "ic_base_fare": 293,
+    "ticket_base_fare": 300
+  },
+  {
+    "origin": "海老名",
+    "destination": "小田原",
+    "ticketless_express_fare": 600,
+    "standard_express_fare": 650,
+    "ic_base_fare": 472,
+    "ticket_base_fare": 480
+  },
+  {
+    "origin": "海老名",
+    "destination": "箱根湯本",
+    "ticketless_express_fare": 800,
+    "standard_express_fare": 850,
+    "ic_base_fare": 832,
+    "ticket_base_fare": 840
+  },
+  {
+    "origin": "本厚木",
+    "destination": "伊勢原",
+    "ticketless_express_fare": 450,
+    "standard_express_fare": 500,
+    "ic_base_fare": 199,
+    "ticket_base_fare": 200
+  },
+  {
+    "origin": "本厚木",
+    "destination": "秦野",
+    "ticketless_express_fare": 450,
+    "standard_express_fare": 500,
+    "ic_base_fare": 261,
+    "ticket_base_fare": 270
+  },
+  {
+    "origin": "本厚木",
+    "destination": "小田原",
+    "ticketless_express_fare": 600,
+    "standard_express_fare": 650,
+    "ic_base_fare": 472,
+    "ticket_base_fare": 480
+  },
+  {
+    "origin": "本厚木",
+    "destination": "箱根湯本",
+    "ticketless_express_fare": 800,
+    "standard_express_fare": 850,
+    "ic_base_fare": 832,
+    "ticket_base_fare": 840
+  },
+  {
+    "origin": "伊勢原",
+    "destination": "秦野",
+    "ticketless_express_fare": 450,
+    "standard_express_fare": 500,
+    "ic_base_fare": 230,
+    "ticket_base_fare": 230
+  },
+  {
+    "origin": "伊勢原",
+    "destination": "小田原",
+    "ticketless_express_fare": 450,
+    "standard_express_fare": 500,
+    "ic_base_fare": 387,
+    "ticket_base_fare": 390
+  },
+  {
+    "origin": "伊勢原",
+    "destination": "箱根湯本",
+    "ticketless_express_fare": 650,
+    "standard_express_fare": 700,
+    "ic_base_fare": 747,
+    "ticket_base_fare": 750
+  },
+  {
+    "origin": "秦野",
+    "destination": "小田原",
+    "ticketless_express_fare": 450,
+    "standard_express_fare": 500,
+    "ic_base_fare": 293,
+    "ticket_base_fare": 300
+  },
+  {
+    "origin": "秦野",
+    "destination": "箱根湯本",
+    "ticketless_express_fare": 650,
+    "standard_express_fare": 700,
+    "ic_base_fare": 653,
+    "ticket_base_fare": 660
+  },
+  {
+    "origin": "小田原",
+    "destination": "箱根湯本",
+    "ticketless_express_fare": null,
+    "standard_express_fare": 200,
+    "ic_base_fare": 360,
+    "ticket_base_fare": 360
+  }
+]
